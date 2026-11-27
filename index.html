@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VN Finance & MNC Radar | Real-Time Institutional Job Terminal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter & JetBrains Mono Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 0.8; }
+            100% { transform: scale(2.2); opacity: 0; }
+        }
+        .pulse-dot::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #10b981;
+            animation: pulse-ring 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+        @keyframes slideInTop {
+            from { opacity: 0; transform: translateY(-12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-job-in { animation: slideInTop 0.35s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900">
+
+    <!-- TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-30 bg-navy-900 text-white border-b border-slate-800 shadow-sm">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+                        <i data-lucide="radar" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h1 class="font-bold text-base sm:text-lg tracking-tight text-white">VN Finance & MNC Radar</h1>
+                            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono font-medium bg-slate-800 text-slate-300 border border-slate-700">v2.5 LIVE-JSON</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400 hidden sm:block">Vietnam Corporate Finance • Audit • MNC Internships • Zero-Sales Terminal</p>
+                    </div>
+                </div>
+
+                <!-- Live Sync Pill -->
+                <div class="hidden lg:flex items-center gap-2.5 pl-4 border-l border-slate-800">
+                    <div class="relative flex h-2.5 w-2.5 pulse-dot">
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                    </div>
+                    <div class="text-xs">
+                        <span class="font-mono font-semibold text-emerald-400">LIVE</span>
+                        <span class="text-slate-400 ml-1" id="sync-status-text">Connecting to live feed...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex items-center gap-2.5">
+                <button onclick="openWatchlistModal()" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+                    <i data-lucide="globe" class="w-4 h-4 text-sky-400"></i>
+                    <span class="hidden sm:inline">Career Portals & ATS</span>
+                    <span id="portal-count-badge" class="px-1.5 py-0.2 rounded bg-slate-700 text-sky-300 font-mono text-[11px]">14</span>
+                </button>
+
+                <button id="scan-now-btn" onclick="triggerManualScan()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white shadow-sm shadow-emerald-950/50 transition cursor-pointer">
+                    <i data-lucide="refresh-cw" id="scan-icon" class="w-4 h-4"></i>
+                    <span id="scan-btn-text">Scan Now</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- QUICK STATS BAR -->
+        <div class="bg-navy-950/90 border-t border-slate-800/80">
+            <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+                <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
+                    <span class="text-slate-400">Verified Roles</span>
+                    <span id="stat-total" class="font-mono font-bold text-sm text-white">13</span>
+                </div>
+                <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
+                    <span class="text-slate-400">MNC Internships</span>
+                    <span id="stat-mnc" class="font-mono font-bold text-sm text-sky-400">4</span>
+                </div>
+                <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
+                    <span class="text-slate-400">Audit & Big4</span>
+                    <span id="stat-audit" class="font-mono font-bold text-sm text-amber-400">3</span>
+                </div>
+                <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
+                    <span class="text-slate-400">CorpFin / IB / Funds</span>
+                    <span id="stat-finance" class="font-mono font-bold text-sm text-emerald-400">6</span>
+                </div>
+                <div class="col-span-2 sm:col-span-1 flex items-center justify-between bg-rose-950/30 px-3 py-1.5 rounded-lg border border-rose-900/50" title="Jobs automatically dropped by Anti-Sales Shield">
+                    <span class="text-rose-300 flex items-center gap-1.5">
+                        <i data-lucide="shield-ban" class="w-3.5 h-3.5 text-rose-400"></i>
+                        Blocked Sales/RM
+                    </span>
+                    <span id="stat-blocked" class="font-mono font-bold text-sm text-rose-400">142</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-6 flex flex-col lg:flex-row gap-6">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="w-full lg:w-80 xl:w-[340px] shrink-0 space-y-5">
+            <!-- Search Input -->
+            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Keyword / Company Search</label>
+                <div class="relative">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="search-input" oninput="applyFilters()" placeholder="e.g. EY, FP&A, Unilever, Intern, CFA..." class="w-full pl-9 pr-8 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500/30 focus:border-emerald-500 transition">
+                    <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Target Role Focus -->
+            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Target Focus Tracks</span>
+                    <button onclick="resetCategory()" class="text-[11px] font-medium text-emerald-600 hover:underline">Reset</button>
+                </div>
+                <div id="category-filters" class="space-y-1.5"></div>
+            </div>
+
+            <!-- Location & Source Filters -->
+            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Vietnam Location</label>
+                    <div class="grid grid-cols-3 gap-1.5" id="location-filters">
+                        <button data-loc="ALL" onclick="setLocationFilter('ALL')" class="loc-btn px-2 py-1.5 rounded-lg text-xs font-medium border transition bg-navy-900 text-white border-navy-900">All VN</button>
+                        <button data-loc="Hà Nội" onclick="setLocationFilter('Hà Nội')" class="loc-btn px-2 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-slate-50">Hà Nội</button>
+                        <button data-loc="TP. HCM" onclick="setLocationFilter('TP. HCM')" class="loc-btn px-2 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-slate-50">TP. HCM</button>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-t border-slate-100">
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Ingestion Source</label>
+                    <select id="source-filter" onchange="applyFilters()" class="w-full px-3 py-2 text-xs font-medium bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500 text-slate-700">
+                        <option value="ALL">All Verified Sources (ATS + Job Boards)</option>
+                        <option value="OFFICIAL">Official Career Sites Only (Workday / ATS)</option>
+                        <option value="LINKEDIN">LinkedIn Vietnam</option>
+                        <option value="LOCAL">TopCV / VietnamWorks / Ybox</option>
+                    </select>
+                </div>
+
+                <!-- Has Official Poster Toggle -->
+                <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="w-6 h-6 rounded-md bg-amber-50 text-amber-600 flex items-center justify-center border border-amber-200">
+                            <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-semibold text-slate-800">Has Official Poster</span>
+                            <span class="block text-[10px] text-slate-500">Structured Grad / Intern Flyers</span>
+                        </div>
+                    </div>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="poster-only-toggle" onchange="togglePosterOnly()" class="sr-only peer">
+                        <div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-amber-500"></div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- ANTI-SALES SHIELD MODULE -->
+            <div class="bg-white p-4 rounded-xl border border-rose-200/80 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="w-7 h-7 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center border border-rose-200">
+                            <i data-lucide="shield-check" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xs font-bold text-slate-900">Anti-Sales & Broker Shield</h3>
+                            <p class="text-[11px] text-slate-500">Auto-drops RM / Quota roles</p>
+                        </div>
+                    </div>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="anti-sales-toggle" checked onchange="toggleAntiSales()" class="sr-only peer">
+                        <div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-emerald-600"></div>
+                    </label>
+                </div>
+
+                <p class="text-[11px] text-slate-600 leading-relaxed">
+                    Strict exclusion of retail banking RM, securities brokerage, insurance & B2C sales disguised as "Financial Advisor".
+                </p>
+
+                <div id="negative-keywords-list" class="flex flex-wrap gap-1.5 pt-1"></div>
+
+                <form onsubmit="addNegativeKeyword(event)" class="flex gap-1.5 pt-1">
+                    <input type="text" id="new-neg-kw" placeholder="Add blocked term..." class="flex-1 px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-rose-400">
+                    <button type="submit" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs font-medium transition">Block</button>
+                </form>
+            </div>
+        </aside>
+
+        <!-- MAIN FEED CONTENT -->
+        <main class="flex-1 min-w-0 space-y-4">
+            <div class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-1 overflow-x-auto pb-1 sm:pb-0" id="status-tabs">
+                    <button onclick="setStatusTab('UNREAD')" data-tab="UNREAD" class="status-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-navy-900 text-white">
+                        Feed (<span id="count-unread">0</span>)
+                    </button>
+                    <button onclick="setStatusTab('SAVED')" data-tab="SAVED" class="status-tab px-3 py-1.5 rounded-lg text-xs font-medium transition text-slate-600 hover:bg-slate-100">
+                        Starred (<span id="count-saved">0</span>)
+                    </button>
+                    <button onclick="setStatusTab('APPLIED')" data-tab="APPLIED" class="status-tab px-3 py-1.5 rounded-lg text-xs font-medium transition text-slate-600 hover:bg-slate-100">
+                        Applied (<span id="count-applied">0</span>)
+                    </button>
+                    <button onclick="setStatusTab('HIDDEN')" data-tab="HIDDEN" class="status-tab px-3 py-1.5 rounded-lg text-xs font-medium transition text-slate-600 hover:bg-slate-100">
+                        Hidden (<span id="count-hidden">0</span>)
+                    </button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2.5 text-xs text-slate-500">
+                    <button id="quick-poster-pill" onclick="togglePosterOnly()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:border-amber-200 hover:text-amber-800">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500"></i>
+                        <span>Has Official Poster</span>
+                    </button>
+                    <span>Showing <strong id="visible-jobs-count" class="text-slate-900 font-mono">0</strong> roles</span>
+                    <select id="sort-select" onchange="applyFilters()" class="px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-medium text-slate-700 focus:outline-none">
+                        <option value="NEWEST">Newest First (Real-time)</option>
+                        <option value="OFFICIAL_FIRST">Official ATS Sites First</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Toast Notification Banner -->
+            <div id="scan-toast" class="hidden items-center justify-between px-4 py-3 rounded-xl bg-emerald-900 text-white text-xs shadow-md border border-emerald-700">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                    <span id="scan-toast-msg">Sync complete.</span>
+                </div>
+                <button onclick="document.getElementById('scan-toast').classList.add('hidden')" class="text-emerald-300 hover:text-white">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <!-- JOB CARDS CONTAINER -->
+            <div id="jobs-container" class="space-y-3.5"></div>
+
+            <!-- EMPTY STATE -->
+            <div id="empty-state" class="hidden bg-white rounded-xl border border-slate-200 p-12 text-center">
+                <div class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="inbox" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-sm font-bold text-slate-900">No matching roles in this view</h3>
+                <p class="text-xs text-slate-500 max-w-md mx-auto mt-1">Try adjusting your category filters, switching location to "All VN", or clicking "Scan Now" to pull fresh postings.</p>
+                <button onclick="resetAllFilters()" class="mt-4 px-4 py-2 rounded-lg bg-navy-900 text-white text-xs font-semibold hover:bg-slate-800 transition">Reset All Filters</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- JOB DETAIL & AI JD INSPECTOR DRAWER -->
+    <div id="job-drawer-backdrop" onclick="closeJobDrawer()" class="fixed inset-0 bg-slate-950/50 backdrop-blur-[1px] z-40 hidden transition-opacity"></div>
+    <aside id="job-drawer" class="fixed top-0 right-0 h-full w-full max-w-2xl bg-white shadow-2xl border-l border-slate-200 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50/80">
+            <div class="flex items-center gap-2 text-xs font-mono text-slate-500">
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">AI JD VERIFIED</span>
+                <span id="drawer-job-id">ID: #VN-8821</span>
+            </div>
+            <button onclick="closeJobDrawer()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div id="drawer-content" class="flex-1 overflow-y-auto p-6 space-y-6"></div>
+        <div id="drawer-footer" class="px-6 py-4 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3"></div>
+    </aside>
+
+    <!-- CUSTOM WATCHLIST & ATS PORTALS MODAL -->
+    <div id="watchlist-modal" class="fixed inset-0 bg-slate-950/60 backdrop-blur-[1px] z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-3xl max-h-[88vh] flex flex-col overflow-hidden">
+            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-navy-900 text-white">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="radar" class="w-5 h-5 text-emerald-400"></i>
+                    <div>
+                        <h2 class="text-sm font-bold">Official Career Portals & ATS Endpoints</h2>
+                        <p class="text-[11px] text-slate-400">Direct polling list bypassing slow job boards (Vietnam entities only)</p>
+                    </div>
+                </div>
+                <button onclick="closeWatchlistModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto space-y-5 flex-1">
+                <form onsubmit="addCustomPortal(event)" class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-700">Add Target Company / ATS Feed</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                        <input type="text" id="portal-company" required placeholder="Company (e.g. McKinsey VN)" class="px-3 py-2 text-xs bg-white border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500">
+                        <select id="portal-tier" class="px-3 py-2 text-xs bg-white border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500">
+                            <option value="MNC">MNC</option>
+                            <option value="Big4">Big4</option>
+                            <option value="Global Bank">Global Bank</option>
+                            <option value="Top Securities / Fund">Top Securities / Fund</option>
+                            <option value="Big Corp">Big Corp</option>
+                        </select>
+                        <input type="url" id="portal-url" required placeholder="https://careers.company.com/vn" class="px-3 py-2 text-xs bg-white border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="flex justify-end">
+                        <button type="submit" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition">
+                            + Add to Real-Time Crawler
+                        </button>
+                    </div>
+                </form>
+
+                <div class="space-y-2" id="watchlist-items"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FULL-SIZE OFFICIAL RECRUITMENT POSTER LIGHTBOX MODAL -->
+    <div id="poster-lightbox-modal" onclick="closePosterLightbox()" class="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-[60] hidden items-center justify-center p-4 sm:p-6">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-2xl bg-navy-950 rounded-2xl border border-slate-700 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+            <div class="px-5 py-3.5 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-white">
+                <div class="flex items-center gap-2 text-xs font-mono">
+                    <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 font-semibold">OFFICIAL RECRUITMENT POSTER</span>
+                    <span id="lightbox-firm-label" class="text-slate-300"></span>
+                </div>
+                <button onclick="closePosterLightbox()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="poster-lightbox-body" class="p-5 sm:p-8 overflow-y-auto flex items-center justify-center bg-slate-950"></div>
+            <div class="px-5 py-3.5 bg-slate-900 border-t border-slate-800 flex items-center justify-between gap-3">
+                <span class="text-[11px] text-slate-400">Extracted directly from official corporate recruitment campaign</span>
+                <a id="lightbox-apply-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white transition">
+                    <span>Apply Now</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. CORPORATE BRAND LOGOS & VISUAL IDENTITY REGISTRY
+        // =========================================================================
+        const FIRM_BRANDS = {
+            "EY Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#1A1A24"/><polygon points="8,14 40,8 40,12 8,17" fill="#FFE600"/><text x="24" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="16" letter-spacing="-0.5">EY</text></svg>`
+            },
+            "Vietcap Securities": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#0B2545"/><path d="M13 15 L24 34 L35 15" stroke="#D4AF37" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="14" r="2.5" fill="#38BDF8"/></svg>`
+            },
+            "Unilever Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#005EFF"/><path d="M15 13 v13 a9 9 0 0 0 18 0 V13" stroke="#FFFFFF" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="24" cy="17" r="1.8" fill="#93C5FD"/><circle cx="20" cy="22" r="1.5" fill="#93C5FD"/><circle cx="28" cy="22" r="1.5" fill="#93C5FD"/></svg>`
+            },
+            "Nestlé Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect x="1" y="1" width="46" height="46" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/><path d="M12 28 Q24 35 36 28" stroke="#0066B2" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="24" y="24" text-anchor="middle" fill="#0066B2" font-family="Inter,sans-serif" font-weight="800" font-size="11">Nestlé</text></svg>`
+            },
+            "Dragon Capital Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#064E3B"/><path d="M14 31 L21 21 L27 25 L35 15" stroke="#FBBF24" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="24" y="40" text-anchor="middle" fill="#A7F3D0" font-family="JetBrains Mono,monospace" font-weight="700" font-size="8.5">DCVFM</text></svg>`
+            },
+            "HSBC Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect x="1" y="1" width="46" height="46" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><polygon points="24,11 32,19 16,19" fill="#DB0011"/><polygon points="24,37 32,29 16,29" fill="#DB0011"/><polygon points="10,24 18,16 18,32" fill="#DB0011"/><polygon points="38,24 30,16 30,32" fill="#DB0011"/></svg>`
+            },
+            "KPMG Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#00338D"/><rect x="8" y="16" width="32" height="16" rx="2" fill="none" stroke="#38BDF8" stroke-width="1.5"/><text x="24" y="27.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="10.5" letter-spacing="0.5">KPMG</text></svg>`
+            },
+            "Shopee Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#EE4D2D"/><path d="M18 18 v-2 a6 6 0 0 1 12 0 v2" stroke="#FFFFFF" stroke-width="2.5" fill="none"/><rect x="13" y="18" width="22" height="18" rx="3" fill="#FFFFFF"/><text x="24" y="31" text-anchor="middle" fill="#EE4D2D" font-family="Inter,sans-serif" font-weight="800" font-size="13">S</text></svg>`
+            },
+            "SSI Securities": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#D71920"/><text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="14" letter-spacing="0.5">SSI</text></svg>`
+            },
+            "Procter & Gamble (P&G) Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#003DA5"/><circle cx="24" cy="24" r="16" fill="none" stroke="#60A5FA" stroke-width="1.5"/><text x="24" y="28" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="12">P&amp;G</text></svg>`
+            },
+            "Standard Chartered Bank Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#0F172A"/><path d="M16 20 C20 14, 28 14, 32 20" stroke="#0072AA" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M16 28 C20 34, 28 34, 32 28" stroke="#38D200" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`
+            },
+            "Deloitte Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#000000"/><text x="22" y="30" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="18">D</text><circle cx="33" cy="28" r="3.2" fill="#86BC25"/></svg>`
+            },
+            "FPT Corporation": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#0066B3"/><polygon points="8,34 16,14 40,14 32,34" fill="#F37021"/><text x="24" y="28" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="11">FPT</text></svg>`
+            },
+            "VinaCapital": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#064E3B"/><path d="M14 15 L24 34 L34 15" stroke="#10B981" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 15 L24 25 L29 15" stroke="#FBBF24" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`
+            },
+            "Schneider Electric Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#3DCD58"/><text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="14">SE</text></svg>`
+            },
+            "PwC Vietnam": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#D04A02"/><rect x="28" y="10" width="8" height="6" fill="#FFB600"/><rect x="33" y="13" width="6" height="6" fill="#EB8C00"/><text x="22" y="32" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="800" font-size="12">pwc</text></svg>`
+            },
+            "Masan Group": {
+                svg: `<svg viewBox="0 0 48 48" class="w-full h-full"><rect width="48" height="48" rx="10" fill="#991B1B"/><path d="M13 32 V16 L24 25 L35 16 V32" stroke="#FBBF24" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+            }
+        };
+
+        function getFirmLogoHtml(company, sizeClass = "w-11 h-11") {
+            const brand = FIRM_BRANDS[company];
+            if (brand) {
+                return `<div class="${sizeClass} shrink-0 rounded-xl overflow-hidden shadow-sm border border-slate-200/80">${brand.svg}</div>`;
+            }
+            const initials = company.split(" ").map(w => w[0]).slice(0, 2).join("").toUpperCase();
+            return `<div class="${sizeClass} shrink-0 rounded-xl bg-navy-900 text-white font-bold text-xs flex items-center justify-center shadow-sm border border-slate-700">${initials}</div>`;
+        }
+
+        // =========================================================================
+        // 2. INITIAL SHOWCASE DATASET (MERGED WITH LIVE jobs.json WHEN DEPLOYED)
+        // =========================================================================
+        const INITIAL_JOBS = [
+            {
+                id: "VN-901",
+                title: "Assurance & Audit Intern (2026/2027 Intake)",
+                company: "EY Vietnam",
+                tier: "Big4",
+                category: "AUDIT",
+                location: "Hà Nội",
+                minutesAgo: 4,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (SuccessFactors)",
+                applyUrl: "https://careers.ey.com/ey/search/?q=Vietnam+Assurance+Intern",
+                poster: {
+                    campaignName: "EY VIETNAM INTERNSHIP PROGRAM 2026/27",
+                    tagline: "Shape your future with confidence in Assurance & Audit",
+                    deadline: "Deadline: 15 Dec 2026",
+                    intake: "Hanoi & HCMC Offices • Full-time 3-4 Months",
+                    perks: ["ACCA / ICAEW Support", "Fast-track Full-time Offer", "Real MNC Client Engagements"],
+                    theme: "from-zinc-950 via-neutral-900 to-zinc-800",
+                    accentColor: "#FFE600",
+                    badgeText: "BIG4 FLAGSHIP INTAKE"
+                },
+                aiSummary: [
+                    "Participate in statutory financial statement audits under VAS & IFRS for MNC and listed clients.",
+                    "Open to final-year students in Accounting, Auditing, Finance or ACCA/ICAEW track.",
+                    "0% Sales/KPI quota detected — 100% technical assurance delivery."
+                ],
+                qualifications: ["Accounting / Finance Major", "Excel & Financial Statement Analysis", "ACCA / ICAEW exemption is a plus", "Fluent English & Vietnamese"],
+                fullJd: "As an Assurance Intern at EY Vietnam (Hanoi Office), you will work directly on client engagement teams performing audit testing on cash, receivables, inventory, and revenue cycles. You will gain hands-on exposure to Big4 audit methodologies, ERP data extraction, and direct client walkthroughs with CFO/Chief Accountant teams.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-902",
+                title: "Corporate Finance & M&A Intern (Investment Banking Division)",
+                company: "Vietcap Securities",
+                tier: "Top Securities / Fund",
+                category: "IB_FUNDS",
+                location: "TP. HCM",
+                minutesAgo: 12,
+                sourceType: "OFFICIAL",
+                sourceName: "Vietcap Official Careers",
+                applyUrl: "https://www.vietcap.com.vn/careers",
+                poster: {
+                    campaignName: "VIETCAP INVESTMENT BANKING ANALYST INTERNSHIP",
+                    tagline: "Advisory • M&A • Equity Capital Markets Execution",
+                    deadline: "Rolling Review • Apply Early",
+                    intake: "HCMC Head Office • 6-Month Intensive Track",
+                    perks: ["Live Cross-Border M&A Deals", "Direct MD & VP Mentorship", "Competitive Monthly Allowance"],
+                    theme: "from-slate-950 via-blue-950 to-indigo-950",
+                    accentColor: "#FBBF24",
+                    badgeText: "IBD OFFICIAL CAMPAIGN"
+                },
+                aiSummary: [
+                    "Support DCF valuation, comparable company analysis (Trading/Transaction Comps) & pitchbook preparation.",
+                    "Assist senior bankers in cross-border M&A and equity capital market (ECM) transactions in Vietnam.",
+                    "Pure Investment Banking execution role — strictly NO retail brokerage or client cold-calling."
+                ],
+                qualifications: ["Strong Corporate Finance & Accounting", "Financial Modeling (DCF, LBO)", "CFA Level 1 Candidate preferred", "High proficiency in PowerPoint & Excel"],
+                fullJd: "Vietcap's Investment Banking Division is seeking a Corporate Finance Intern in Ho Chi Minh City. You will conduct industry deep-dives, build three-statement financial models, prepare Information Memorandums (IMs), and support due diligence data rooms for mid-to-large cap Vietnamese enterprises.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-903",
+                title: "Supply Chain & Operations Intern (U-Fresh Program)",
+                company: "Unilever Vietnam",
+                tier: "MNC",
+                category: "MNC_INTERN",
+                location: "TP. HCM",
+                minutesAgo: 19,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (Workday)",
+                applyUrl: "https://careers.unilever.com/vietnam",
+                poster: {
+                    campaignName: "UNILEVER U-FRESH INTERNSHIP 2026",
+                    tagline: "Accelerate Your FMCG Leadership Journey Before Graduation",
+                    deadline: "Deadline: 20 Dec 2026",
+                    intake: "All Majors Welcome • 6-Month Paid MNC Rotation",
+                    perks: ["Fast-track to UFLP Management Trainee", "Own Real Business Projects", "Hybrid Work & MNC Benefits"],
+                    theme: "from-blue-950 via-blue-800 to-sky-700",
+                    accentColor: "#38BDF8",
+                    badgeText: "U-FRESH OFFICIAL POSTER"
+                },
+                aiSummary: [
+                    "6-month paid MNC internship rotating across Demand Planning, Procurement & Logistics analytics.",
+                    "Own end-to-end SKU forecasting dashboards and cost-saving automation projects.",
+                    "Structured MNC talent pipeline with fast-track consideration for Unilever Future Leaders Programme (UFLP)."
+                ],
+                qualifications: ["GPA >= 7.5/10 or 3.0/4.0", "Strong analytical & PowerBI / Excel skills", "Available full-time for 6 months", "Any major welcome"],
+                fullJd: "Join Unilever Vietnam's Supply Chain function at Thu Duc / District 7 hub. You will work with regional planning managers to optimize inventory health, analyze vendor lead times, and automate weekly S&OP reporting using PowerBI.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-904",
+                title: "FP&A Analyst (Commercial Finance)",
+                company: "Nestlé Vietnam",
+                tier: "MNC",
+                category: "CORP_FIN",
+                location: "TP. HCM",
+                minutesAgo: 28,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (SAP SuccessFactors)",
+                applyUrl: "https://www.nestle.com.vn/jobs",
+                poster: null,
+                aiSummary: [
+                    "Lead monthly P&L variance analysis, SKU margin tracking, and annual budgeting cycles.",
+                    "Partner with Brand & Marketing teams to evaluate ROI on trade spend and new product launches.",
+                    "Internal corporate FP&A role — zero external sales or client acquisition."
+                ],
+                qualifications: ["1-3 years in FP&A, Audit (Big4), or Commercial Finance", "SAP / PowerBI / Advanced Excel", "Strong business partnering mindset"],
+                fullJd: "Nestlé Vietnam is looking for a Financial Planning & Analysis (FP&A) Analyst to co-pilot one of our core F&B business units. Responsibilities include dynamic forecasting, cost-center governance, capex evaluation, and presenting monthly financial performance decks to the Finance Director.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-905",
+                title: "Investment Research Intern (Public Equities)",
+                company: "Dragon Capital Vietnam",
+                tier: "Top Securities / Fund",
+                category: "IB_FUNDS",
+                location: "TP. HCM",
+                minutesAgo: 41,
+                sourceType: "LINKEDIN",
+                sourceName: "LinkedIn Official Page",
+                applyUrl: "https://www.dragoncapital.com/careers/",
+                poster: {
+                    campaignName: "DRAGON CAPITAL BUY-SIDE RESEARCH FELLOWSHIP",
+                    tagline: "Institutional Equity Research • $5B+ AUM Asset Manager",
+                    deadline: "Deadline: 10 Dec 2026",
+                    intake: "HCMC (Me Linh Point) • Final-Year / CFA Track",
+                    perks: ["Buy-Side Fundamental Modeling", "Corporate Access & Site Visits", "Portfolio Manager Mentorship"],
+                    theme: "from-emerald-950 via-teal-900 to-emerald-800",
+                    accentColor: "#FBBF24",
+                    badgeText: "BUY-SIDE FUND PROGRAM"
+                },
+                aiSummary: [
+                    "Conduct bottom-up fundamental research on VN30 & mid-cap listed companies (Banking, Real Estate, Consumer).",
+                    "Maintain earnings forecast models and attend corporate analyst meetings alongside Portfolio Managers.",
+                    "Buy-side asset management research — zero fund distribution or sales KPIs."
+                ],
+                qualifications: ["Passion for Vietnam equity markets", "CFA track / Finance background", "Python / Bloomberg Terminal familiarity is a plus", "Sharp English report writing"],
+                fullJd: "Dragon Capital's Equity Research team in Ho Chi Minh City is recruiting an Investment Research Intern. You will assist sector analysts in tracking macroeconomic indicators, updating quarterly earnings models, and drafting investment memos for our flagship Vietnam equity funds.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-906",
+                title: "Global Markets Operations & Treasury Intern",
+                company: "HSBC Vietnam",
+                tier: "Global Bank",
+                category: "RISK_BANKING",
+                location: "TP. HCM",
+                minutesAgo: 55,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (Workday)",
+                applyUrl: "https://www.hsbc.com/careers",
+                poster: {
+                    campaignName: "HSBC VIETNAM GLOBAL BANKING & MARKETS INTERNSHIP",
+                    tagline: "Opening Up a World of Opportunity in Institutional Treasury",
+                    deadline: "Deadline: 18 Dec 2026",
+                    intake: "District 1, HCMC • 6-Month Structured Placement",
+                    perks: ["Global Interbank FX & Fixed Income Exposure", "International Banking Compliance", "Paid Internship"],
+                    theme: "from-neutral-950 via-red-950 to-rose-900",
+                    accentColor: "#EF4444",
+                    badgeText: "HSBC GRADUATE & INTERN"
+                },
+                aiSummary: [
+                    "Support FX, Fixed Income & Money Market trade settlement, confirmation, and regulatory reporting (SBV).",
+                    "Reconcile Nostro/Vostro cash positions and assist with liquidity risk monitoring.",
+                    "Middle/Back-office institutional banking operations — strictly non-sales."
+                ],
+                qualifications: ["Final-year student in Banking, Finance, or Economics", "High attention to detail & risk awareness", "Proficiency in MS Excel (VBA/Macros a plus)"],
+                fullJd: "Based at HSBC Vietnam Head Office (Metropolitan Tower, District 1), this internship offers exposure to institutional Global Markets operations, interbank treasury workflows, and State Bank of Vietnam compliance standards.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-907",
+                title: "Deal Advisory & Valuation Intern",
+                company: "KPMG Vietnam",
+                tier: "Big4",
+                category: "AUDIT",
+                location: "Hà Nội",
+                minutesAgo: 72,
+                sourceType: "OFFICIAL",
+                sourceName: "KPMG Vietnam Careers",
+                applyUrl: "https://kpmg.com/vn/en/home/careers.html",
+                poster: {
+                    campaignName: "KPMG DEAL ADVISORY & VALUATION INTAKE",
+                    tagline: "Financial Due Diligence • M&A Strategy • Corporate Valuation",
+                    deadline: "Deadline: 22 Dec 2026",
+                    intake: "Hanoi (Keangnam Landmark 72) • Full-time Intern",
+                    perks: ["Private Equity Buy-Side FDD", "Valuation & Financial Modeling", "Big4 Advisory Career Path"],
+                    theme: "from-blue-950 via-indigo-950 to-sky-900",
+                    accentColor: "#38BDF8",
+                    badgeText: "KPMG ADVISORY POSTER"
+                },
+                aiSummary: [
+                    "Assist in Financial Due Diligence (FDD), business valuation, and M&A feasibility studies.",
+                    "Analyze Quality of Earnings (QoE), working capital trends, and net debt adjustments for buy-side clients.",
+                    "100% transaction advisory consulting — zero cold outreach."
+                ],
+                qualifications: ["Strong accounting & corporate finance foundation", "CFA / ACCA candidate advantageous", "Advanced Excel & data cleansing skills"],
+                fullJd: "KPMG Deal Advisory (Hanoi) advises private equity funds and strategic corporate acquirers across Vietnam. As an intern, you will build databooks, analyze historical financial statements, and support valuation modeling.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-908",
+                title: "Regional Business Intelligence & Strategy Intern",
+                company: "Shopee Vietnam",
+                tier: "MNC",
+                category: "MNC_INTERN",
+                location: "TP. HCM",
+                minutesAgo: 94,
+                sourceType: "OFFICIAL",
+                sourceName: "Shopee Careers Portal",
+                applyUrl: "https://careers.shopee.vn/",
+                poster: {
+                    campaignName: "SHOPEE APPRENTICE & STRATEGY INTERNSHIP 2026",
+                    tagline: "Solve High-Impact E-Commerce Unit Economics at Scale",
+                    deadline: "Rolling Intake • Monthly Onboarding",
+                    intake: "Saigon Centre, District 1 • 3-6 Months",
+                    perks: ["SQL & Big Data Analytics", "Direct C-Level Strategy Exposure", "Conversion to Global Leaders Program"],
+                    theme: "from-orange-950 via-red-900 to-orange-700",
+                    accentColor: "#FDBA74",
+                    badgeText: "SHOPEE TECH & STRATEGY"
+                },
+                aiSummary: [
+                    "Write SQL queries to extract marketplace GMV, user retention, and subsidy efficiency metrics.",
+                    "Build automated dashboards for commercial & finance leadership to optimize campaign ROI.",
+                    "Data analytics & strategy role — no seller acquisition or telesales."
+                ],
+                qualifications: ["Strong SQL & Excel skills (Python/R is a plus)", "Analytical problem-solving mindset", "Final-year student available 4-5 days/week"],
+                fullJd: "Work within Shopee Vietnam's Strategy & BI team in District 1. You will translate massive e-commerce transaction datasets into actionable unit-economics insights for management.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-909",
+                title: "Equity Research Intern (Institutional Desk)",
+                company: "SSI Securities",
+                tier: "Top Securities / Fund",
+                category: "IB_FUNDS",
+                location: "Hà Nội",
+                minutesAgo: 115,
+                sourceType: "LINKEDIN",
+                sourceName: "LinkedIn Vietnam",
+                applyUrl: "https://www.ssi.com.vn/en/careers",
+                poster: null,
+                aiSummary: [
+                    "Support senior research analysts covering Industrials, Energy, and Logistics sectors on HOSE/HNX.",
+                    "Compile macro data, update financial models, and translate bilingual institutional research notes.",
+                    "Verified Research Department role — completely separate from Retail Brokerage."
+                ],
+                qualifications: ["Finance, Economics, or Accounting major", "Strong financial statement reading & Excel skills", "Good English writing ability"],
+                fullJd: "SSI Institutional Research (Hanoi) provides independent equity research to domestic and foreign institutional investors. Interns assist in data collection, valuation updates, and sector newsletters.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-910",
+                title: "Finance & Accounting Intern (Product Supply)",
+                company: "Procter & Gamble (P&G) Vietnam",
+                tier: "MNC",
+                category: "CORP_FIN",
+                location: "TP. HCM",
+                minutesAgo: 140,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (Workday)",
+                applyUrl: "https://www.pgcareers.com/vn",
+                poster: {
+                    campaignName: "P&G VIETNAM FINANCE & ACCOUNTING INTERNSHIP",
+                    tagline: "Day-1 Ownership • CFO Track Leadership Experience",
+                    deadline: "Deadline: 28 Dec 2026",
+                    intake: "HCMC & Binh Duong • Paid MNC Internship",
+                    perks: ["85%+ Full-Time Conversion Rate", "Regional APAC Finance Exposure", "Competitive Stipend & Shuttle"],
+                    theme: "from-blue-950 via-blue-900 to-indigo-800",
+                    accentColor: "#60A5FA",
+                    badgeText: "P&G CAMPUS FLAGSHIP"
+                },
+                aiSummary: [
+                    "Analyze manufacturing cost variances, raw material inflation impact, and plant capex budgets.",
+                    "Collaborate with plant engineers and regional finance managers across APAC.",
+                    "Classic MNC Finance Management Internship with high conversion rate to full-time Analyst."
+                ],
+                qualifications: ["Penultimate or final-year student", "Strong leadership & quantitative reasoning", "Fluent English communication"],
+                fullJd: "P&G Vietnam offers an intensive Finance & Accounting internship where you own real cost-accounting and financial forecasting deliverables from Day 1.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-911",
+                title: "Credit Risk & Portfolio Analytics Specialist",
+                company: "Standard Chartered Bank Vietnam",
+                tier: "Global Bank",
+                category: "RISK_BANKING",
+                location: "Hà Nội",
+                minutesAgo: 165,
+                sourceType: "OFFICIAL",
+                sourceName: "Standard Chartered Careers",
+                applyUrl: "https://www.sc.com/en/careers/",
+                poster: null,
+                aiSummary: [
+                    "Monitor corporate & institutional credit portfolio health, stress-testing, and Basel III risk metrics.",
+                    "Prepare risk committee packs and early-warning indicator (EWI) reports.",
+                    "Second-line Risk Management function — zero relationship management or loan sales targets."
+                ],
+                qualifications: ["2+ years in Credit Risk, Audit, or Quantitative Finance", "SQL / SAS / Python data analytics", "Strong understanding of corporate credit analysis"],
+                fullJd: "Join Standard Chartered Vietnam's Risk function in Hanoi to oversee portfolio analytics, regulatory stress testing, and credit governance.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-912",
+                title: "Tax & Legal Consulting Intern (Corporate Tax)",
+                company: "Deloitte Vietnam",
+                tier: "Big4",
+                category: "AUDIT",
+                location: "Hà Nội",
+                minutesAgo: 190,
+                sourceType: "LOCAL",
+                sourceName: "VietnamWorks Verified",
+                applyUrl: "https://www2.deloitte.com/vn/en/careers.html",
+                poster: {
+                    campaignName: "DELOITTE VIETNAM TAX & LEGAL INTERNSHIP 2026",
+                    tagline: "Make an Impact That Matters in International Tax & Transfer Pricing",
+                    deadline: "Deadline: 14 Dec 2026",
+                    intake: "Hanoi & HCMC • 3-Month Intensive Program",
+                    perks: ["MNC Cross-Border Tax Structuring", "Structured Training Bootcamp", "Direct Path to Tax Consultant"],
+                    theme: "from-neutral-950 via-zinc-900 to-lime-950",
+                    accentColor: "#86BC25",
+                    badgeText: "DELOITTE OFFICIAL INTAKE"
+                },
+                aiSummary: [
+                    "Assist MNC clients with Corporate Income Tax (CIT), Transfer Pricing documentation, and tax due diligence.",
+                    "Research Vietnamese tax circulars and draft advisory memos under Manager supervision.",
+                    "100% professional tax advisory — zero sales quotas."
+                ],
+                qualifications: ["Final-year student in Tax, Accounting, Finance, or Economic Law", "Strong English drafting skills", "Detail-oriented & analytical"],
+                fullJd: "Deloitte Vietnam Tax & Legal practice in Hanoi is welcoming interns for the upcoming busy season to support international tax structuring and transfer pricing compliance.",
+                isSalesTrap: false
+            },
+            {
+                id: "VN-913",
+                title: "Corporate Treasury & Capital Markets Analyst",
+                company: "FPT Corporation",
+                tier: "Big Corp",
+                category: "CORP_FIN",
+                location: "Hà Nội",
+                minutesAgo: 220,
+                sourceType: "OFFICIAL",
+                sourceName: "FPT Careers Portal",
+                applyUrl: "https://fpt.com/en/careers",
+                poster: null,
+                aiSummary: [
+                    "Manage group-wide FX hedging (USD/JPY/EUR), cashflow forecasting, and intercompany financing.",
+                    "Liaise with domestic and international banks on credit facilities and debt capital structuring.",
+                    "Head-office corporate treasury role — no B2B/B2C sales."
+                ],
+                qualifications: ["1-3 years in Corporate Treasury, Big4 Audit, or Banking", "Knowledge of FX derivatives & cash management", "Fluent English"],
+                fullJd: "Work at FPT Tower (Hanoi) in the Group Finance & Treasury department, supporting global cash pooling and foreign exchange risk mitigation across FPT's overseas subsidiaries.",
+                isSalesTrap: false
+            }
+        ];
+
+        const SIMULATED_NEW_JOBS_POOL = [
+            {
+                id: "VN-950",
+                title: "Private Equity & Venture Capital Analyst Intern",
+                company: "VinaCapital",
+                tier: "Top Securities / Fund",
+                category: "IB_FUNDS",
+                location: "TP. HCM",
+                minutesAgo: 0,
+                sourceType: "OFFICIAL",
+                sourceName: "VinaCapital Official Careers",
+                applyUrl: "https://vinacapital.com/careers/",
+                poster: {
+                    campaignName: "VINACAPITAL PRIVATE EQUITY & VENTURES INTERNSHIP",
+                    tagline: "Direct Deal Execution • Commercial Due Diligence • IC Memos",
+                    deadline: "Deadline: 25 Dec 2026",
+                    intake: "Sun Wah Tower, HCMC • 6-Month Buy-Side Track",
+                    perks: ["Live Growth-Equity Deal Flow", "IC Memo Drafting with Directors", "Top Buy-Side Compensation"],
+                    theme: "from-emerald-950 via-green-900 to-teal-950",
+                    accentColor: "#10B981",
+                    badgeText: "VINACAPITAL PE TRACK"
+                },
+                aiSummary: [
+                    "Screen deal flow, build financial models, and conduct commercial due diligence for growth-stage investments in Vietnam.",
+                    "Support investment committee (IC) memo preparation alongside Investment Directors.",
+                    "Pure buy-side PE/VC investment role — 0% fundraising sales."
+                ],
+                qualifications: ["Top academic track record in Finance/Economics", "Strong Excel modeling & valuation skills", "CFA Level 1+ or prior IB/Big4 internship preferred"],
+                fullJd: "VinaCapital is seeking a Private Equity Intern in Ho Chi Minh City to support deal execution across healthcare, consumer, and technology sectors in Vietnam."
+            },
+            {
+                id: "VN-951",
+                title: "Financial Management Program (FMP) Intern",
+                company: "Schneider Electric Vietnam",
+                tier: "MNC",
+                category: "MNC_INTERN",
+                location: "TP. HCM",
+                minutesAgo: 1,
+                sourceType: "OFFICIAL",
+                sourceName: "Official Career Portal (Workday)",
+                applyUrl: "https://www.se.com/vn/en/about-us/careers/overview.jsp",
+                poster: {
+                    campaignName: "SCHNEIDER ELECTRIC FINANCE MANAGEMENT INTERNSHIP",
+                    tagline: "Commercial Controlling • Project Finance • Digital FP&A",
+                    deadline: "Deadline: 30 Dec 2026",
+                    intake: "HCMC (Etown Central) • 6-Month MNC Program",
+                    perks: ["Mentorship from Country CFO", "PowerBI & SAP Controlling", "Global Energy Tech Leader"],
+                    theme: "from-emerald-950 via-green-800 to-lime-900",
+                    accentColor: "#4ADE80",
+                    badgeText: "MNC FINANCE PROGRAM"
+                },
+                aiSummary: [
+                    "Rotate through Commercial Controlling, Project Finance, and FP&A automation.",
+                    "6-month paid MNC internship with direct mentorship from Vietnam Country CFO.",
+                    "100% corporate finance & controlling — zero sales quota."
+                ],
+                qualifications: ["Final-year Finance/Accounting student", "Strong Excel & PowerBI", "Fluent English"],
+                fullJd: "Join Schneider Electric Vietnam's Finance team to support project margin tracking, monthly closing analytics, and digital finance transformation."
+            }
+        ];
+
+        const DEFAULT_PORTALS = [
+            { company: "EY Vietnam", tier: "Big4", ats: "SAP SuccessFactors", url: "https://careers.ey.com", active: true },
+            { company: "PwC Vietnam", tier: "Big4", ats: "Workday", url: "https://www.pwc.com/vn/en/careers.html", active: true },
+            { company: "Deloitte Vietnam", tier: "Big4", ats: "Deloitte ATS", url: "https://www2.deloitte.com/vn/en/careers.html", active: true },
+            { company: "KPMG Vietnam", tier: "Big4", ats: "KPMG Portal", url: "https://kpmg.com/vn/en/home/careers.html", active: true },
+            { company: "Unilever Vietnam", tier: "MNC", ats: "Workday", url: "https://careers.unilever.com", active: true },
+            { company: "Procter & Gamble (P&G)", tier: "MNC", ats: "Workday", url: "https://www.pgcareers.com", active: true },
+            { company: "Nestlé Vietnam", tier: "MNC", ats: "SuccessFactors", url: "https://www.nestle.com.vn/jobs", active: true },
+            { company: "Shopee Vietnam", tier: "MNC", ats: "Shopee ATS", url: "https://careers.shopee.vn", active: true },
+            { company: "HSBC Vietnam", tier: "Global Bank", ats: "Workday", url: "https://www.hsbc.com/careers", active: true },
+            { company: "Standard Chartered VN", tier: "Global Bank", ats: "SuccessFactors", url: "https://www.sc.com/en/careers", active: true },
+            { company: "Vietcap Securities", tier: "Top Securities / Fund", ats: "Direct Portal", url: "https://www.vietcap.com.vn/careers", active: true },
+            { company: "SSI Securities", tier: "Top Securities / Fund", ats: "Direct Portal", url: "https://www.ssi.com.vn/en/careers", active: true },
+            { company: "Dragon Capital", tier: "Top Securities / Fund", ats: "Direct Portal", url: "https://www.dragoncapital.com/careers", active: true },
+            { company: "VinaCapital", tier: "Top Securities / Fund", ats: "Direct Portal", url: "https://vinacapital.com/careers", active: true }
+        ];
+
+        const CATEGORIES = [
+            { id: "ALL", label: "All Target Roles", icon: "layers" },
+            { id: "MNC_INTERN", label: "MNC Internships (Any Role)", icon: "globe" },
+            { id: "AUDIT", label: "Audit & Assurance (Big4+)", icon: "file-check-2" },
+            { id: "CORP_FIN", label: "Corporate Finance / FP&A", icon: "pie-chart" },
+            { id: "IB_FUNDS", label: "IB / Equity Research / Funds", icon: "trending-up" },
+            { id: "RISK_BANKING", label: "Risk / Treasury / Banking", icon: "landmark" }
+        ];
+
+        // =========================================================================
+        // 3. STATE MANAGEMENT
+        // =========================================================================
+        const STORAGE_KEY = "vn_finance_radar_state_v2";
+
+        let state = {
+            jobs: [...INITIAL_JOBS],
+            selectedCategory: "ALL",
+            selectedLocation: "ALL",
+            selectedSource: "ALL",
+            posterOnly: false,
+            searchQuery: "",
+            statusTab: "UNREAD",
+            antiSalesActive: true,
+            negativeKeywords: ["Sales", "RM", "Broker", "Môi giới", "Quan hệ khách hàng", "Telesales", "Bảo hiểm", "Huy động vốn"],
+            savedIds: ["VN-902"],
+            appliedIds: [],
+            hiddenIds: [],
+            notes: {
+                "VN-902": "Focus on DCF & comparable multiples before submitting CV."
+            },
+            portals: [...DEFAULT_PORTALS],
+            blockedCount: 142,
+            scanPoolIndex: 0,
+            activeDrawerJobId: null
+        };
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    state = { ...state, ...parsed, activeDrawerJobId: null };
+                }
+            } catch (err) {
+                console.warn("Could not load saved state:", err);
+            }
+            const antiSalesCheckbox = document.getElementById("anti-sales-toggle");
+            if (antiSalesCheckbox) antiSalesCheckbox.checked = state.antiSalesActive;
+            syncPosterToggleUI();
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                    savedIds: state.savedIds,
+                    appliedIds: state.appliedIds,
+                    hiddenIds: state.hiddenIds,
+                    notes: state.notes,
+                    negativeKeywords: state.negativeKeywords,
+                    antiSalesActive: state.antiSalesActive,
+                    portals: state.portals,
+                    blockedCount: state.blockedCount
+                }));
+            } catch (err) {
+                console.warn("Could not save state:", err);
+            }
+        }
+
+        function formatTimeAgo(minutes) {
+            if (minutes < 1) return "Just now";
+            if (minutes < 60) return `${minutes}m ago`;
+            const hrs = Math.floor(minutes / 60);
+            const rem = minutes % 60;
+            return rem > 0 ? `${hrs}h ${rem}m ago` : `${hrs}h ago`;
+        }
+
+        function getTierBadgeStyle(tier) {
+            switch (tier) {
+                case "Big4": return "bg-amber-50 text-amber-800 border-amber-200";
+                case "MNC": return "bg-sky-50 text-sky-800 border-sky-200";
+                case "Global Bank": return "bg-indigo-50 text-indigo-800 border-indigo-200";
+                case "Top Securities / Fund": return "bg-emerald-50 text-emerald-800 border-emerald-200";
+                default: return "bg-slate-100 text-slate-700 border-slate-200";
+            }
+        }
+
+        function isBlockedByAntiSales(job) {
+            if (!state.antiSalesActive) return false;
+            if (job.isSalesTrap) return true;
+            const text = `${job.title} ${job.fullJd} ${(job.aiSummary || []).join(" ")}`.toLowerCase();
+            return state.negativeKeywords.some(kw => kw && text.includes(kw.toLowerCase()));
+        }
+
+        function getFilteredJobs() {
+            const q = state.searchQuery.trim().toLowerCase();
+            const sourceSelect = document.getElementById("source-filter");
+            state.selectedSource = sourceSelect ? sourceSelect.value : "ALL";
+            const sortSelect = document.getElementById("sort-select");
+            const sortBy = sortSelect ? sortSelect.value : "NEWEST";
+
+            let list = state.jobs.filter(job => {
+                if (isBlockedByAntiSales(job)) return false;
+
+                const isSaved = state.savedIds.includes(job.id);
+                const isApplied = state.appliedIds.includes(job.id);
+                const isHidden = state.hiddenIds.includes(job.id);
+
+                if (state.statusTab === "UNREAD" && isHidden) return false;
+                if (state.statusTab === "SAVED" && !isSaved) return false;
+                if (state.statusTab === "APPLIED" && !isApplied) return false;
+                if (state.statusTab === "HIDDEN" && !isHidden) return false;
+
+                if (state.selectedCategory !== "ALL" && job.category !== state.selectedCategory) return false;
+                if (state.selectedLocation !== "ALL" && job.location !== state.selectedLocation) return false;
+                if (state.selectedSource !== "ALL" && job.sourceType !== state.selectedSource) return false;
+                if (state.posterOnly && !job.poster) return false;
+
+                if (q) {
+                    const haystack = `${job.title} ${job.company} ${job.tier} ${job.location} ${(job.qualifications || []).join(" ")} ${(job.aiSummary || []).join(" ")}`.toLowerCase();
+                    if (!haystack.includes(q)) return false;
+                }
+
+                return true;
+            });
+
+            if (sortBy === "OFFICIAL_FIRST") {
+                list.sort((a, b) => {
+                    if (a.sourceType === b.sourceType) return a.minutesAgo - b.minutesAgo;
+                    return a.sourceType === "OFFICIAL" ? -1 : 1;
+                });
+            } else {
+                list.sort((a, b) => a.minutesAgo - b.minutesAgo);
+            }
+
+            return list;
+        }
+
+        function updateStatsAndCounts() {
+            const unblocked = state.jobs.filter(j => !isBlockedByAntiSales(j));
+            document.getElementById("count-unread").textContent = unblocked.filter(j => !state.hiddenIds.includes(j.id)).length;
+            document.getElementById("count-saved").textContent = unblocked.filter(j => state.savedIds.includes(j.id)).length;
+            document.getElementById("count-applied").textContent = unblocked.filter(j => state.appliedIds.includes(j.id)).length;
+            document.getElementById("count-hidden").textContent = unblocked.filter(j => state.hiddenIds.includes(j.id)).length;
+
+            document.getElementById("stat-total").textContent = unblocked.length;
+            document.getElementById("stat-mnc").textContent = unblocked.filter(j => j.tier === "MNC").length;
+            document.getElementById("stat-audit").textContent = unblocked.filter(j => j.category === "AUDIT").length;
+            document.getElementById("stat-finance").textContent = unblocked.filter(j => ["CORP_FIN", "IB_FUNDS", "RISK_BANKING"].includes(j.category)).length;
+            document.getElementById("stat-blocked").textContent = state.blockedCount;
+            document.getElementById("portal-count-badge").textContent = state.portals.length;
+        }
+
+        function renderCategorySidebar() {
+            const container = document.getElementById("category-filters");
+            const unblocked = state.jobs.filter(j => !isBlockedByAntiSales(j) && !state.hiddenIds.includes(j.id));
+
+            container.innerHTML = CATEGORIES.map(cat => {
+                const count = cat.id === "ALL" ? unblocked.length : unblocked.filter(j => j.category === cat.id).length;
+                const isSelected = state.selectedCategory === cat.id;
+
+                return `
+                    <button onclick="setCategory('${cat.id}')" class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium transition ${isSelected ? 'bg-navy-900 text-white shadow-xs' : 'text-slate-700 hover:bg-slate-100'}">
+                        <span class="flex items-center gap-2 truncate">
+                            <i data-lucide="${cat.icon}" class="w-3.5 h-3.5 ${isSelected ? 'text-emerald-400' : 'text-slate-400'}"></i>
+                            <span class="truncate">${cat.label}</span>
+                        </span>
+                        <span class="px-1.5 py-0.2 rounded font-mono text-[11px] ${isSelected ? 'bg-slate-800 text-emerald-300' : 'bg-slate-100 text-slate-500'}">${count}</span>
+                    </button>
+                `;
+            }).join("");
+            lucide.createIcons();
+        }
+
+        function renderNegativeKeywords() {
+            const container = document.getElementById("negative-keywords-list");
+            container.innerHTML = state.negativeKeywords.map((kw, idx) => `
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium bg-rose-50 text-rose-700 border border-rose-200">
+                    <span>${kw}</span>
+                    <button type="button" onclick="removeNegativeKeyword(${idx})" class="hover:text-rose-950" title="Remove blocked term">
+                        <i data-lucide="x" class="w-3 h-3"></i>
+                    </button>
+                </span>
+            `).join("");
+            lucide.createIcons();
+        }
+
+        function renderJobs() {
+            const container = document.getElementById("jobs-container");
+            const emptyState = document.getElementById("empty-state");
+            const jobs = getFilteredJobs();
+
+            document.getElementById("visible-jobs-count").textContent = jobs.length;
+            updateStatsAndCounts();
+
+            if (jobs.length === 0) {
+                container.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                lucide.createIcons();
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+
+            container.innerHTML = jobs.map(job => {
+                const isFresh = job.minutesAgo <= 30;
+                const isSaved = state.savedIds.includes(job.id);
+                const isApplied = state.appliedIds.includes(job.id);
+                const isHidden = state.hiddenIds.includes(job.id);
+                const hasNote = Boolean(state.notes[job.id] && state.notes[job.id].trim());
+                const logoHtml = getFirmLogoHtml(job.company, "w-11 h-11");
+
+                return `
+                    <article onclick="openJobDrawer('${job.id}')" class="group bg-white rounded-xl border ${isFresh ? 'border-emerald-300/90 shadow-sm' : 'border-slate-200'} hover:border-slate-300 hover:shadow-md transition-all p-4 sm:p-5 cursor-pointer relative animate-job-in">
+                        <div class="flex items-start gap-3.5 mb-3">
+                            ${logoHtml}
+                            <div class="flex-1 min-w-0">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="font-bold text-xs sm:text-sm text-slate-900">${job.company}</span>
+                                        <span class="px-2 py-0.5 rounded text-[11px] font-semibold border ${getTierBadgeStyle(job.tier)}">${job.tier}</span>
+                                        <span class="inline-flex items-center gap-1 text-xs text-slate-500 font-medium">
+                                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-400"></i>
+                                            ${job.location}
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono font-semibold ${isFresh ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-slate-100 text-slate-600'}">
+                                            ${isFresh ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>' : ''}
+                                            ${formatTimeAgo(job.minutesAgo)}
+                                        </span>
+                                    </div>
+
+                                    <div class="flex items-center gap-1.5">
+                                        ${isApplied ? '<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-blue-50 text-blue-700 border border-blue-200">✓ Applied</span>' : ''}
+                                        ${hasNote ? '<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-amber-50 text-amber-700 border border-amber-200"><i data-lucide="sticky-note" class="w-3 h-3 inline"></i> Note</span>' : ''}
+                                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-medium ${job.sourceType === 'OFFICIAL' ? 'bg-navy-900 text-emerald-300' : 'bg-slate-100 text-slate-600 border border-slate-200'}">
+                                            <i data-lucide="${job.sourceType === 'OFFICIAL' ? 'check-circle-2' : 'external-link'}" class="w-3 h-3"></i>
+                                            ${job.sourceName}
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <h2 class="text-base sm:text-[17px] font-bold text-slate-900 group-hover:text-emerald-700 transition leading-snug">
+                                    ${job.title}
+                                </h2>
+                            </div>
+                        </div>
+
+                        ${job.poster ? `
+                            <div onclick="event.stopPropagation(); openPosterLightbox('${job.id}')" class="mb-3.5 rounded-xl bg-gradient-to-r ${job.poster.theme} p-3 sm:p-3.5 text-white border border-slate-700/80 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-12 rounded-lg bg-white/10 border border-white/20 flex flex-col items-center justify-center shrink-0 relative overflow-hidden">
+                                        <div class="w-full h-1.5 absolute top-0 left-0" style="background-color: ${job.poster.accentColor}"></div>
+                                        <i data-lucide="file-image" class="w-4 h-4 text-white/90"></i>
+                                        <span class="text-[8px] font-mono uppercase tracking-tighter text-white/70 mt-0.5">FLYER</span>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="flex flex-wrap items-center gap-1.5 mb-0.5">
+                                            <span class="px-1.5 py-0.2 rounded text-[10px] font-mono font-bold uppercase tracking-wider text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
+                                            <span class="text-[11px] font-mono text-white/80">${job.poster.deadline}</span>
+                                        </div>
+                                        <p class="text-xs sm:text-sm font-bold tracking-tight text-white truncate">${job.poster.campaignName}</p>
+                                        <p class="text-[11px] text-white/75 truncate">${job.poster.tagline}</p>
+                                    </div>
+                                </div>
+                                <button type="button" class="self-start sm:self-center shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-[11px] font-semibold border border-white/20 transition">
+                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                                    <span>View Official Poster</span>
+                                </button>
+                            </div>
+                        ` : `
+                            <div class="mb-3 flex items-center gap-1.5 text-[11px] text-slate-400">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                                <span>Standard Corporate Requisition (No Campaign Poster)</span>
+                            </div>
+                        `}
+
+                        <div class="bg-slate-50/90 rounded-lg p-3 border border-slate-200/80 mb-3.5">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="text-[11px] font-mono font-semibold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+                                    <i data-lucide="cpu" class="w-3.5 h-3.5 text-emerald-600"></i>
+                                    AI JD Audit Summary
+                                </span>
+                                <span class="text-[11px] font-mono text-emerald-700 font-medium bg-emerald-50 px-2 py-0.2 rounded border border-emerald-200/70">
+                                    0% Sales Quota
+                                </span>
+                            </div>
+                            <ul class="space-y-1 text-xs text-slate-700 list-disc list-inside">
+                                ${(job.aiSummary || []).map(point => `<li>${point}</li>`).join("")}
+                            </ul>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between gap-3 pt-1" onclick="event.stopPropagation()">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                ${(job.qualifications || []).slice(0, 3).map(q => `
+                                    <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] text-slate-600">${q}</span>
+                                `).join("")}
+                            </div>
+
+                            <div class="flex items-center gap-2">
+                                <button onclick="toggleSaveJob('${job.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition ${isSaved ? 'bg-amber-50 text-amber-700 border-amber-300' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">
+                                    <i data-lucide="star" class="w-3.5 h-3.5 ${isSaved ? 'fill-amber-400 text-amber-500' : ''}"></i>
+                                    <span>${isSaved ? 'Starred' : 'Save'}</span>
+                                </button>
+
+                                <button onclick="toggleAppliedJob('${job.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition ${isApplied ? 'bg-blue-50 text-blue-700 border-blue-300' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">
+                                    <i data-lucide="check-square" class="w-3.5 h-3.5"></i>
+                                    <span>${isApplied ? 'Applied' : 'Mark Applied'}</span>
+                                </button>
+
+                                <button onclick="toggleHideJob('${job.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 border border-transparent hover:border-slate-200 transition">
+                                    <i data-lucide="${isHidden ? 'eye' : 'eye-off'}" class="w-4 h-4"></i>
+                                </button>
+
+                                <a href="${job.applyUrl}" target="_blank" rel="noopener noreferrer" onclick="markAppliedOnExternalClick('${job.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 hover:bg-emerald-700 text-white transition shadow-sm">
+                                    <span>Apply Direct</span>
+                                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+
+            lucide.createIcons();
+        }
+
+        // =========================================================================
+        // 4. INTERACTIVE CONTROLS & LIVE JSON SYNC
+        // =========================================================================
+        function applyFilters() {
+            const searchVal = document.getElementById("search-input").value;
+            state.searchQuery = searchVal;
+            document.getElementById("clear-search-btn").classList.toggle("hidden", !searchVal);
+            renderJobs();
+        }
+
+        function clearSearch() {
+            document.getElementById("search-input").value = "";
+            applyFilters();
+        }
+
+        function setCategory(catId) {
+            state.selectedCategory = catId;
+            renderCategorySidebar();
+            renderJobs();
+        }
+
+        function resetCategory() {
+            setCategory("ALL");
+        }
+
+        function setLocationFilter(loc) {
+            state.selectedLocation = loc;
+            document.querySelectorAll(".loc-btn").forEach(btn => {
+                const isSelected = btn.dataset.loc === loc;
+                btn.className = `loc-btn px-2 py-1.5 rounded-lg text-xs font-medium border transition ${isSelected ? 'bg-navy-900 text-white border-navy-900' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}`;
+            });
+            renderJobs();
+        }
+
+        function setStatusTab(tab) {
+            state.statusTab = tab;
+            document.querySelectorAll(".status-tab").forEach(btn => {
+                const isSelected = btn.dataset.tab === tab;
+                btn.className = `status-tab px-3 py-1.5 rounded-lg text-xs transition ${isSelected ? 'bg-navy-900 text-white font-semibold' : 'text-slate-600 hover:bg-slate-100 font-medium'}`;
+            });
+            renderJobs();
+        }
+
+        function resetAllFilters() {
+            state.selectedCategory = "ALL";
+            state.selectedLocation = "ALL";
+            state.selectedSource = "ALL";
+            state.posterOnly = false;
+            state.searchQuery = "";
+            state.statusTab = "UNREAD";
+            document.getElementById("search-input").value = "";
+            document.getElementById("source-filter").value = "ALL";
+            syncPosterToggleUI();
+            setLocationFilter("ALL");
+            setStatusTab("UNREAD");
+            renderCategorySidebar();
+            renderJobs();
+        }
+
+        function togglePosterOnly() {
+            state.posterOnly = !state.posterOnly;
+            syncPosterToggleUI();
+            renderJobs();
+        }
+
+        function syncPosterToggleUI() {
+            const checkbox = document.getElementById("poster-only-toggle");
+            const pill = document.getElementById("quick-poster-pill");
+            if (checkbox) checkbox.checked = state.posterOnly;
+            if (pill) {
+                pill.className = state.posterOnly
+                    ? "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition bg-amber-50 text-amber-800 border-amber-300 shadow-xs"
+                    : "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:border-amber-200 hover:text-amber-800";
+            }
+        }
+
+        function toggleAntiSales() {
+            const checkbox = document.getElementById("anti-sales-toggle");
+            state.antiSalesActive = checkbox ? checkbox.checked : !state.antiSalesActive;
+            saveState();
+            renderCategorySidebar();
+            renderJobs();
+        }
+
+        function addNegativeKeyword(e) {
+            e.preventDefault();
+            const input = document.getElementById("new-neg-kw");
+            const val = input.value.trim();
+            if (val && !state.negativeKeywords.some(k => k.toLowerCase() === val.toLowerCase())) {
+                state.negativeKeywords.push(val);
+                saveState();
+                renderNegativeKeywords();
+                renderCategorySidebar();
+                renderJobs();
+            }
+            input.value = "";
+        }
+
+        function removeNegativeKeyword(idx) {
+            state.negativeKeywords.splice(idx, 1);
+            saveState();
+            renderNegativeKeywords();
+            renderCategorySidebar();
+            renderJobs();
+        }
+
+        function toggleSaveJob(jobId) {
+            state.savedIds = state.savedIds.includes(jobId)
+                ? state.savedIds.filter(id => id !== jobId)
+                : [...state.savedIds, jobId];
+            saveState();
+            renderJobs();
+            if (state.activeDrawerJobId === jobId) openJobDrawer(jobId);
+        }
+
+        function toggleAppliedJob(jobId) {
+            state.appliedIds = state.appliedIds.includes(jobId)
+                ? state.appliedIds.filter(id => id !== jobId)
+                : [...state.appliedIds, jobId];
+            saveState();
+            renderJobs();
+            if (state.activeDrawerJobId === jobId) openJobDrawer(jobId);
+        }
+
+        function markAppliedOnExternalClick(jobId) {
+            if (!state.appliedIds.includes(jobId)) {
+                state.appliedIds.push(jobId);
+                saveState();
+                renderJobs();
+                if (state.activeDrawerJobId === jobId) openJobDrawer(jobId);
+            }
+        }
+
+        function toggleHideJob(jobId) {
+            state.hiddenIds = state.hiddenIds.includes(jobId)
+                ? state.hiddenIds.filter(id => id !== jobId)
+                : [...state.hiddenIds, jobId];
+            saveState();
+            renderCategorySidebar();
+            renderJobs();
+        }
+
+        function triggerManualScan() {
+            const btn = document.getElementById("scan-now-btn");
+            const icon = document.getElementById("scan-icon");
+            const btnText = document.getElementById("scan-btn-text");
+            if (btn.disabled) return;
+
+            btn.disabled = true;
+            icon.classList.add("animate-spin");
+            btnText.textContent = "Syncing...";
+
+            fetchLiveJobsFeed(true).finally(() => {
+                btn.disabled = false;
+                icon.classList.remove("animate-spin");
+                btnText.textContent = "Scan Now";
+                lucide.createIcons();
+            });
+        }
+
+        async function fetchLiveJobsFeed(isManual = false) {
+            try {
+                const response = await fetch(`./jobs.json?t=${Date.now()}`);
+                if (!response.ok) throw new Error("jobs.json not found yet");
+
+                const payload = await response.json();
+                if (payload && Array.isArray(payload.jobs) && payload.jobs.length > 0) {
+                    const nowMs = Date.now();
+                    const liveJobs = payload.jobs.map(job => {
+                        let mins = job.minutesAgo ?? 1;
+                        if (job.postedAt) {
+                            const parsedMs = Date.parse(job.postedAt);
+                            if (!Number.isNaN(parsedMs)) {
+                                mins = Math.max(0, Math.floor((nowMs - parsedMs) / 60000));
+                            }
+                        }
+                        return { ...job, minutesAgo: mins };
+                    });
+
+                    const liveIds = new Set(liveJobs.map(j => j.id));
+                    const fallbackRemaining = INITIAL_JOBS.filter(j => !liveIds.has(j.id));
+                    state.jobs = [...liveJobs, ...fallbackRemaining];
+
+                    if (typeof payload.blockedThisRun === "number" && payload.blockedThisRun > 0) {
+                        state.blockedCount = Math.max(state.blockedCount, 142 + payload.blockedThisRun);
+                    }
+
+                    const updatedDate = payload.lastUpdated ? new Date(payload.lastUpdated) : new Date();
+                    const timeStr = updatedDate.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+                    document.getElementById("sync-status-text").textContent = `Live GitHub Feed • Last sync: ${timeStr}`;
+
+                    if (isManual) {
+                        const toast = document.getElementById("scan-toast");
+                        document.getElementById("scan-toast-msg").textContent = `Live sync complete: Loaded ${liveJobs.length} verified roles from jobs.json (Backend sync: ${timeStr}).`;
+                        toast.classList.remove("hidden");
+                        toast.classList.add("flex");
+                    }
+
+                    saveState();
+                    renderCategorySidebar();
+                    renderJobs();
+                    return;
+                }
+            } catch (err) {
+                document.getElementById("sync-status-text").textContent = "Standalone Mode • Ready for jobs.json";
+                if (isManual) {
+                    state.jobs.forEach(j => { j.minutesAgo += 2; });
+                    let addedCount = 0;
+                    if (state.scanPoolIndex < SIMULATED_NEW_JOBS_POOL.length) {
+                        const nextJob = { ...SIMULATED_NEW_JOBS_POOL[state.scanPoolIndex], minutesAgo: 0 };
+                        if (!state.jobs.some(j => j.id === nextJob.id)) {
+                            state.jobs.unshift(nextJob);
+                            addedCount++;
+                        }
+                        state.scanPoolIndex++;
+                    }
+                    const blockedThisScan = Math.floor(Math.random() * 4) + 2;
+                    state.blockedCount += blockedThisScan;
+                    saveState();
+
+                    const toast = document.getElementById("scan-toast");
+                    document.getElementById("scan-toast-msg").textContent = addedCount > 0
+                        ? `Demo scan: Added ${addedCount} role & blocked ${blockedThisScan} sales listings. Deploy on GitHub to sync live jobs.json.`
+                        : `All demo roles loaded • Blocked ${blockedThisScan} sales listings.`;
+                    toast.classList.remove("hidden");
+                    toast.classList.add("flex");
+                    renderCategorySidebar();
+                    renderJobs();
+                }
+            }
+        }
+
+        // =========================================================================
+        // 5. JOB DETAIL DRAWER, POSTER LIGHTBOX & WATCHLIST MODAL
+        // =========================================================================
+        function openJobDrawer(jobId) {
+            const job = state.jobs.find(j => j.id === jobId);
+            if (!job) return;
+            state.activeDrawerJobId = jobId;
+
+            const isSaved = state.savedIds.includes(job.id);
+            const isApplied = state.appliedIds.includes(job.id);
+            const noteVal = state.notes[job.id] || "";
+
+            document.getElementById("drawer-job-id").textContent = `ID: #${job.id}`;
+            document.getElementById("drawer-content").innerHTML = `
+                <div class="flex items-start gap-3.5">
+                    ${getFirmLogoHtml(job.company, "w-14 h-14")}
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm text-slate-900">${job.company}</span>
+                            <span class="px-2 py-0.5 rounded text-[11px] font-semibold border ${getTierBadgeStyle(job.tier)}">${job.tier}</span>
+                            <span class="text-xs text-slate-500">• ${job.location}</span>
+                        </div>
+                        <h2 class="text-lg font-bold text-slate-900 leading-snug">${job.title}</h2>
+                        <p class="text-xs text-slate-500 mt-1">Source: <span class="font-medium text-slate-700">${job.sourceName}</span> (${formatTimeAgo(job.minutesAgo)})</p>
+                    </div>
+                </div>
+
+                ${job.poster ? `
+                    <div onclick="openPosterLightbox('${job.id}')" class="rounded-xl bg-gradient-to-br ${job.poster.theme} p-4 text-white border border-slate-700 cursor-pointer hover:opacity-95 transition">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
+                            <span class="text-xs font-mono text-white/80">${job.poster.deadline}</span>
+                        </div>
+                        <h3 class="text-sm font-bold">${job.poster.campaignName}</h3>
+                        <p class="text-xs text-white/80 mt-0.5">${job.poster.intake}</p>
+                        <div class="mt-3 flex items-center justify-between text-[11px] text-amber-300 font-semibold">
+                            <span>Click to inspect full campaign poster</span>
+                            <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+                ` : ''}
+
+                <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 space-y-2">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-900 flex items-center gap-1.5">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+                        AI JD Screening & Anti-Sales Audit
+                    </h3>
+                    <ul class="space-y-1.5 text-xs text-slate-800 list-disc list-inside">
+                        ${(job.aiSummary || []).map(s => `<li>${s}</li>`).join("")}
+                    </ul>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Key Qualifications</h3>
+                    <div class="flex flex-wrap gap-1.5">
+                        ${(job.qualifications || []).map(q => `<span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">${q}</span>`).join("")}
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Role Description</h3>
+                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line bg-slate-50 p-4 rounded-xl border border-slate-200">${job.fullJd}</p>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">Personal Application Notes</label>
+                    <textarea rows="3" oninput="updateJobNote('${job.id}', this.value)" placeholder="Write interview prep notes, referral contacts, or deadline reminders..." class="w-full p-3 text-xs bg-amber-50/40 border border-amber-200 rounded-xl focus:outline-none focus:border-amber-400 text-slate-800">${noteVal}</textarea>
+                </div>
+            `;
+
+            document.getElementById("drawer-footer").innerHTML = `
+                <div class="flex items-center gap-2">
+                    <button onclick="toggleSaveJob('${job.id}')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold border transition ${isSaved ? 'bg-amber-50 text-amber-700 border-amber-300' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'}">
+                        <i data-lucide="star" class="w-4 h-4 ${isSaved ? 'fill-amber-400 text-amber-500' : ''}"></i>
+                        <span>${isSaved ? 'Starred' : 'Save Role'}</span>
+                    </button>
+                    <button onclick="toggleAppliedJob('${job.id}')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold border transition ${isApplied ? 'bg-blue-50 text-blue-700 border-blue-300' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'}">
+                        <i data-lucide="check-square" class="w-4 h-4"></i>
+                        <span>${isApplied ? 'Applied' : 'Mark Applied'}</span>
+                    </button>
+                </div>
+                <a href="${job.applyUrl}" target="_blank" rel="noopener noreferrer" onclick="markAppliedOnExternalClick('${job.id}')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm transition">
+                    <span>Open Official Application</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            `;
+
+            document.getElementById("job-drawer-backdrop").classList.remove("hidden");
+            document.getElementById("job-drawer").classList.remove("translate-x-full");
+            lucide.createIcons();
+        }
+
+        function closeJobDrawer() {
+            state.activeDrawerJobId = null;
+            document.getElementById("job-drawer-backdrop").classList.add("hidden");
+            document.getElementById("job-drawer").classList.add("translate-x-full");
+        }
+
+        function updateJobNote(jobId, text) {
+            state.notes[jobId] = text;
+            saveState();
+            renderJobs();
+        }
+
+        function openPosterLightbox(jobId) {
+            const job = state.jobs.find(j => j.id === jobId);
+            if (!job || !job.poster) return;
+
+            document.getElementById("lightbox-firm-label").textContent = `${job.company} • ${job.location}`;
+            document.getElementById("lightbox-apply-btn").href = job.applyUrl;
+            document.getElementById("poster-lightbox-body").innerHTML = `
+                <div class="w-full max-w-md rounded-2xl bg-gradient-to-br ${job.poster.theme} p-6 sm:p-8 text-white border border-white/15 shadow-2xl space-y-5 relative overflow-hidden">
+                    <div class="flex items-center justify-between gap-3">
+                        ${getFirmLogoHtml(job.company, "w-12 h-12")}
+                        <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-xs font-mono uppercase tracking-widest text-white/70">${job.company}</p>
+                        <h2 class="text-xl sm:text-2xl font-extrabold leading-tight tracking-tight">${job.poster.campaignName}</h2>
+                        <p class="text-xs sm:text-sm text-white/85">${job.poster.tagline}</p>
+                    </div>
+                    <div class="bg-black/30 rounded-xl p-4 border border-white/10 space-y-2">
+                        <div class="text-xs font-semibold text-white/90">${job.poster.intake}</div>
+                        <div class="text-xs font-mono" style="color: ${job.poster.accentColor}">${job.poster.deadline}</div>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-white/60">Program Highlights</p>
+                        <ul class="space-y-1.5 text-xs text-white/90">
+                            ${(job.poster.perks || []).map(p => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full" style="background-color: ${job.poster.accentColor}"></span><span>${p}</span></li>`).join("")}
+                        </ul>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById("poster-lightbox-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function closePosterLightbox() {
+            const modal = document.getElementById("poster-lightbox-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function openWatchlistModal() {
+            renderWatchlistItems();
+            const modal = document.getElementById("watchlist-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function closeWatchlistModal() {
+            const modal = document.getElementById("watchlist-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function renderWatchlistItems() {
+            const container = document.getElementById("watchlist-items");
+            container.innerHTML = state.portals.map((p, idx) => `
+                <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-slate-200 hover:border-slate-300 transition">
+                    <div class="flex items-center gap-3 min-w-0">
+                        ${getFirmLogoHtml(p.company, "w-9 h-9")}
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-slate-900 truncate">${p.company}</span>
+                                <span class="px-1.5 py-0.2 rounded text-[10px] font-semibold border ${getTierBadgeStyle(p.tier)}">${p.tier}</span>
+                                <span class="text-[10px] font-mono text-slate-400">${p.ats}</span>
+                            </div>
+                            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-sky-600 hover:underline truncate block">${p.url}</a>
+                        </div>
+                    </div>
+                    <button onclick="removePortal(${idx})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Remove portal">
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            `).join("");
+            lucide.createIcons();
+        }
+
+        function addCustomPortal(e) {
+            e.preventDefault();
+            const company = document.getElementById("portal-company").value.trim();
+            const tier = document.getElementById("portal-tier").value;
+            const url = document.getElementById("portal-url").value.trim();
+            if (!company || !url) return;
+
+            state.portals.unshift({ company, tier, ats: "Custom ATS", url, active: true });
+            saveState();
+            renderWatchlistItems();
+            updateStatsAndCounts();
+            e.target.reset();
+        }
+
+        function removePortal(idx) {
+            state.portals.splice(idx, 1);
+            saveState();
+            renderWatchlistItems();
+            updateStatsAndCounts();
+        }
+
+        // =========================================================================
+        // 6. INITIALIZATION
+        // =========================================================================
+        window.addEventListener("DOMContentLoaded", () => {
+            loadState();
+            renderCategorySidebar();
+            renderNegativeKeywords();
+            renderJobs();
+            fetchLiveJobsFeed(false);
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
