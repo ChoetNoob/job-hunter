@@ -19,7 +19,7 @@ except ImportError:
 # ==============================================================================
 OUTPUT_FILE = "jobs.json"
 MAX_JOBS_KEEP = 1500
-LOOKBACK_HOURS = 720  # 30 days lookback for initial archive fill
+LOOKBACK_HOURS = 720  # 30 days lookback
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -82,7 +82,6 @@ VN_BIG_CORP = [
     "petrovietnam", "evn", "viettel", "vnpt", "mobifone", "cmc", "sungroup", "sun group"
 ]
 
-# Direct ATS JSON Endpoints (Never blocked by GitHub Actions IP!)
 WORKDAY_ENDPOINTS = [
     {"company": "Unilever Vietnam", "tier": "MNC", "url": "https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs", "base": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals"},
     {"company": "PwC Vietnam", "tier": "Big4", "url": "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs", "base": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers"},
@@ -232,29 +231,23 @@ def analyze_with_gemini(title: str, company: str, description: str) -> dict:
             "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
         }
 
-    prompt = f"""
-You are a strict Vietnam institutional finance recruiter filter.
-Evaluate this job posting:
-Title: {title}
-Company: {company}
-Description: {description[:2500]}
-
-Rules:
-1. If this role is retail banking Relationship Manager (RM), securities broker (môi giới), insurance sales, telesales, or customer acquisition with sales KPIs -> set "keep": false.
-2. Otherwise, if it is a legitimate MNC/BigCorp internship, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or bank risk/treasury role in Vietnam -> set "keep": true.
-3. Return ONLY valid JSON with keys:
-   - "keep": boolean
-   - "summary": array of 3 concise bullet strings in English explaining the role & confirming 0% sales quota
-   - "qualifications": array of 3-4 short skill tags (e.g. "DCF Modeling", "ACCA/CFA", "SQL & Excel")
-"""
+    prompt = (
+        "You are a strict Vietnam institutional finance recruiter filter.\n"
+        f"Title: {title}\nCompany: {company}\nDescription: {description[:2500]}\n"
+        "Rules: If retail banking RM, broker, insurance sales, telesales, or customer acquisition with sales KPIs -> keep=false. "
+        "Otherwise if legitimate MNC/BigCorp intern, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or risk/treasury in Vietnam -> keep=true. "
+        'Return ONLY valid JSON: {"keep": true, "summary": ["bullet 1", "bullet 2", "bullet 3"], "qualifications": ["tag 1", "tag 2", "tag 3"]}'
+    )
     try:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
         resp = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=12)
         data = resp.json()
-        raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
-        cleaned = re.sub(r"^
-```json|```$", "", raw_text.strip(), flags=re.MULTILINE).strip()
-        parsed = json.loads(cleaned)
+        raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if raw_text.startswith("
+```"):
+            lines = raw_text.splitlines()
+            raw_text = "\n".join(lines[1:-1]).strip()
+        parsed = json.loads(raw_text)
         return {
             "keep": bool(parsed.get("keep", True)),
             "summary": parsed.get("summary", [])[:3],
@@ -288,7 +281,7 @@ def send_telegram_alert(job: dict):
     )
     try:
         requests.post(
-            f"https://api.telegram.org/bot{bot_token}/sendMessage",
+            f"[https://api.telegram.org/bot](https://api.telegram.org/bot){bot_token}/sendMessage",
             json={"chat_id": chat_id, "text": msg, "parse_mode": "Markdown", "disable_web_page_preview": True},
             timeout=10
         )
@@ -343,7 +336,7 @@ def scrape_smartrecruiters_direct() -> list:
     results = []
     for sr in SMARTRECRUITERS_COMPANIES:
         try:
-            url = f"https://api.smartrecruiters.com/v1/companies/{sr['slug']}/postings?limit=50"
+            url = f"[https://api.smartrecruiters.com/v1/companies/](https://api.smartrecruiters.com/v1/companies/){sr['slug']}/postings?limit=50"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
                 continue
@@ -354,7 +347,7 @@ def scrape_smartrecruiters_direct() -> list:
                 if not is_vietnam_location(loc_str, title):
                     continue
                 job_uuid = item.get("id", "")
-                apply_url = f"https://jobs.smartrecruiters.com/{sr['slug']}/{job_uuid}"
+                apply_url = f"[https://jobs.smartrecruiters.com/](https://jobs.smartrecruiters.com/){sr['slug']}/{job_uuid}"
                 results.append({
                     "title": title,
                     "company": sr["company"],
@@ -375,7 +368,7 @@ def scrape_lever_direct() -> list:
     results = []
     for lv in LEVER_COMPANIES:
         try:
-            url = f"https://api.lever.co/v0/postings/{lv['slug']}?mode=json"
+            url = f"[https://api.lever.co/v0/postings/](https://api.lever.co/v0/postings/){lv['slug']}?mode=json"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
                 continue
@@ -403,18 +396,16 @@ def scrape_lever_direct() -> list:
 
 
 def scrape_linkedin_guest_api() -> list:
-    """Queries LinkedIn's public guest search endpoint directly without login."""
     results = []
     for query in LINKEDIN_GUEST_QUERIES:
         try:
             encoded_q = quote_plus(query)
-            url = f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords={encoded_q}&location=Vietnam&start=0"
+            url = f"[https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=](https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=){encoded_q}&location=Vietnam&start=0"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
                 time.sleep(1.5)
                 continue
             html = resp.text
-            # Parse cards via regex to avoid heavy dependencies
             cards = re.findall(r'<li[^>]*>(.*?)</li>', html, flags=re.DOTALL)
             for card in cards:
                 title_m = re.search(r'class="base-search-card__title[^"]*"[^>]*>(.*?)</h3>', card, flags=re.DOTALL)
@@ -445,7 +436,7 @@ def scrape_linkedin_guest_api() -> list:
                     "sourceName": "LinkedIn Vietnam",
                     "description": f"{title} at {company} ({loc}) sourced via LinkedIn Vietnam."
                 })
-            time.sleep(random.uniform(0.8, 1.6))
+            time.sleep(random.uniform(0.8, 1.5))
         except Exception as e:
             print(f"[WARN] LinkedIn Guest '{query}' skipped: {e}")
     print(f"[INFO] LinkedIn Guest API returned {len(results)} raw VN roles.")
@@ -453,20 +444,19 @@ def scrape_linkedin_guest_api() -> list:
 
 
 def scrape_google_news_career_rss() -> list:
-    """X-Ray RSS search across official career sites in Vietnam (never rate-limited)."""
     results = []
     rss_queries = [
         'site:myworkdayjobs.com "Vietnam" (Intern OR Finance OR Analyst)',
         'site:careers.ey.com "Vietnam"',
-        'site:kpmg.com/vn "Intern" OR "Finance"',
-        'site:deloitte.com/vn "Intern" OR "Tax" OR "Audit"',
+        'site:[kpmg.com/vn](https://kpmg.com/vn) "Intern" OR "Finance"',
+        'site:[deloitte.com/vn](https://deloitte.com/vn) "Intern" OR "Tax" OR "Audit"',
         'site:vietcap.com.vn "careers" OR "tuyển dụng"',
         'site:dragoncapital.com "careers"',
         'site:vinacapital.com "careers"'
     ]
     for q in rss_queries:
         try:
-            rss_url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=VN&ceid=VN:en"
+            rss_url = f"[https://news.google.com/rss/search?q=](https://news.google.com/rss/search?q=){quote_plus(q)}&hl=en-US&gl=VN&ceid=VN:en"
             resp = requests.get(rss_url, headers=HEADERS, timeout=10)
             if resp.status_code != 200:
                 continue
@@ -520,7 +510,6 @@ def run_scraper():
     raw_candidates.extend(scrape_linkedin_guest_api())
     raw_candidates.extend(scrape_google_news_career_rss())
 
-    # Optional fallback to JobSpy if available
     if scrape_jobs is not None:
         for q in ["Finance Intern", "Audit Intern", "Corporate Finance", "Investment Banking"]:
             try:
