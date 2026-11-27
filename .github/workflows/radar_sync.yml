@@ -1,0 +1,45 @@
+name: VN Finance & MNC Radar Auto-Sync
+on:
+schedule:
+# Runs automatically every 15 minutes 24/7
+- cron: '*/15 * * * *'
+workflow_dispatch:
+# Allows manual 1-click trigger from GitHub Actions tab
+permissions:
+contents: write
+jobs:
+scrape-and-update:
+runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install scraper dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests python-jobspy pandas
+
+      - name: Run Vietnam Finance & MNC Scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python scraper.py
+
+      - name: Commit and push updated jobs.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "VN Finance Radar Bot"
+          git add jobs.json
+          if git diff --staged --quiet; then
+            echo "No new job updates to commit."
+          else
+            git commit -m "chore(radar): auto-sync verified VN finance & MNC roles"
+            git push
+          fi
