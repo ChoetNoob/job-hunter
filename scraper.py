@@ -14,12 +14,9 @@ try:
 except ImportError:
     scrape_jobs = None
 
-# ==============================================================================
-# 1. CONFIGURATION & ACCUMULATIVE ARCHIVE SETTINGS
-# ==============================================================================
 OUTPUT_FILE = "jobs.json"
 MAX_JOBS_KEEP = 1500
-LOOKBACK_HOURS = 720  # 30 days lookback
+LOOKBACK_HOURS = 720
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -36,9 +33,6 @@ NEGATIVE_KEYWORDS = [
     "chuyên viên quan hệ khách hàng", "khách hàng cá nhân"
 ]
 
-# ==============================================================================
-# 2. 105+ INSTITUTIONAL & CORPORATE DIRECTORY (MNC, BIG4, FINANCE, VN BIG CORP)
-# ==============================================================================
 BIG4_FIRMS = ["ey", "ernst & young", "pwc", "deloitte", "kpmg", "grant thornton", "mazars", "bdo", "rsm"]
 
 GLOBAL_BANKS = [
@@ -83,20 +77,20 @@ VN_BIG_CORP = [
 ]
 
 WORKDAY_ENDPOINTS = [
-    {"company": "Unilever Vietnam", "tier": "MNC", "url": "https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs", "base": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals"},
-    {"company": "PwC Vietnam", "tier": "Big4", "url": "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs", "base": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers"},
-    {"company": "HSBC Vietnam", "tier": "Global Bank", "url": "https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs", "base": "https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers"},
-    {"company": "Schneider Electric Vietnam", "tier": "MNC", "url": "https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs", "base": "https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers"},
-    {"company": "AstraZeneca Vietnam", "tier": "MNC", "url": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs", "base": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers"},
-    {"company": "Sanofi Vietnam", "tier": "MNC", "url": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs", "base": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers"},
-    {"company": "Abbott Vietnam", "tier": "MNC", "url": "https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs", "base": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers"},
-    {"company": "Intel Products Vietnam", "tier": "MNC", "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs", "base": "https://intel.wd1.myworkdayjobs.com/en-US/External"},
-    {"company": "Citibank Vietnam", "tier": "Global Bank", "url": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs", "base": "https://citi.wd5.myworkdayjobs.com/en-US/2"},
-    {"company": "GSK Vietnam", "tier": "MNC", "url": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs", "base": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers"},
-    {"company": "Coca-Cola Beverages VN", "tier": "MNC", "url": "https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs", "base": "https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers"},
-    {"company": "Nike Vietnam", "tier": "MNC", "url": "https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs", "base": "https://nike.wd1.myworkdayjobs.com/en-US/nke"},
-    {"company": "Maersk Vietnam", "tier": "MNC", "url": "https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs", "base": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers"},
-    {"company": "LEGO Manufacturing VN", "tier": "MNC", "url": "https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs", "base": "https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External"},
+    {"company": "Unilever Vietnam", "tier": "MNC", "url": "[https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs](https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)", "base": "[https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals](https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals)"},
+    {"company": "PwC Vietnam", "tier": "Big4", "url": "[https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs](https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)", "base": "[https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers)"},
+    {"company": "HSBC Vietnam", "tier": "Global Bank", "url": "[https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs](https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs)", "base": "[https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers](https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers)"},
+    {"company": "Schneider Electric Vietnam", "tier": "MNC", "url": "[https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs](https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs)", "base": "[https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers](https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers)"},
+    {"company": "AstraZeneca Vietnam", "tier": "MNC", "url": "[https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs](https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs)", "base": "[https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers)"},
+    {"company": "Sanofi Vietnam", "tier": "MNC", "url": "[https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs](https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs)", "base": "[https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers](https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers)"},
+    {"company": "Abbott Vietnam", "tier": "MNC", "url": "[https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs](https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)", "base": "[https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers)"},
+    {"company": "Intel Products Vietnam", "tier": "MNC", "url": "[https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs](https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs)", "base": "[https://intel.wd1.myworkdayjobs.com/en-US/External](https://intel.wd1.myworkdayjobs.com/en-US/External)"},
+    {"company": "Citibank Vietnam", "tier": "Global Bank", "url": "[https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs](https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs)", "base": "[https://citi.wd5.myworkdayjobs.com/en-US/2](https://citi.wd5.myworkdayjobs.com/en-US/2)"},
+    {"company": "GSK Vietnam", "tier": "MNC", "url": "[https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs](https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)", "base": "[https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers)"},
+    {"company": "Coca-Cola Beverages VN", "tier": "MNC", "url": "[https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs](https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs)", "base": "[https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers](https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers)"},
+    {"company": "Nike Vietnam", "tier": "MNC", "url": "[https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs](https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs)", "base": "[https://nike.wd1.myworkdayjobs.com/en-US/nke](https://nike.wd1.myworkdayjobs.com/en-US/nke)"},
+    {"company": "Maersk Vietnam", "tier": "MNC", "url": "[https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs](https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs)", "base": "[https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers](https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers)"},
+    {"company": "LEGO Manufacturing VN", "tier": "MNC", "url": "[https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs](https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs)", "base": "[https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External](https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External)"},
 ]
 
 SMARTRECRUITERS_COMPANIES = [
@@ -220,49 +214,43 @@ def is_relevant_target(title: str, company: str, tier: str) -> bool:
 
 def analyze_with_gemini(title: str, company: str, description: str) -> dict:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    default_res = {
+        "keep": True,
+        "summary": [
+            f"Verified {title} opening at {company} in Vietnam.",
+            "Passed rule-based Anti-Sales & Broker keyword screening.",
+            "Review full role scope and requirements on the official application link."
+        ],
+        "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
+    }
     if not api_key or not description:
-        return {
-            "keep": True,
-            "summary": [
-                f"Verified {title} opening at {company} in Vietnam.",
-                "Passed rule-based Anti-Sales & Broker keyword screening.",
-                "Review full role scope and requirements on the official application link."
-            ],
-            "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
-        }
+        return default_res
 
     prompt = (
-        "You are a strict Vietnam institutional finance recruiter filter.\n"
-        f"Title: {title}\nCompany: {company}\nDescription: {description[:2500]}\n"
-        "Rules: If retail banking RM, broker, insurance sales, telesales, or customer acquisition with sales KPIs -> keep=false. "
+        "You are a strict Vietnam institutional finance recruiter filter. "
+        f"Title: {title} | Company: {company} | Description: {description[:2000]}. "
+        "If retail banking RM, broker, insurance sales, telesales, or customer acquisition with sales KPIs -> keep=false. "
         "Otherwise if legitimate MNC/BigCorp intern, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or risk/treasury in Vietnam -> keep=true. "
-        'Return ONLY valid JSON: {"keep": true, "summary": ["bullet 1", "bullet 2", "bullet 3"], "qualifications": ["tag 1", "tag 2", "tag 3"]}'
+        "Return ONLY raw JSON without markdown fences: "
+        '{"keep": true, "summary": ["bullet 1", "bullet 2", "bullet 3"], "qualifications": ["tag 1", "tag 2", "tag 3"]}'
     )
     try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
+        url = f"[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=){api_key}"
         resp = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=12)
         data = resp.json()
         raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if raw_text.startswith("
-```"):
-            lines = raw_text.splitlines()
-            raw_text = "\n".join(lines[1:-1]).strip()
+        start_idx = raw_text.find("{")
+        end_idx = raw_text.rfind("}")
+        if start_idx != -1 and end_idx != -1:
+            raw_text = raw_text[start_idx:end_idx + 1]
         parsed = json.loads(raw_text)
         return {
             "keep": bool(parsed.get("keep", True)),
-            "summary": parsed.get("summary", [])[:3],
-            "qualifications": parsed.get("qualifications", [])[:4]
+            "summary": parsed.get("summary", default_res["summary"])[:3],
+            "qualifications": parsed.get("qualifications", default_res["qualifications"])[:4]
         }
     except Exception:
-        return {
-            "keep": True,
-            "summary": [
-                f"Role: {title} at {company}.",
-                "Passed Anti-Sales & Broker keyword filter.",
-                "Click Apply Direct for official portal details."
-            ],
-            "qualifications": ["Finance / Audit", "Analytical Skills", "English"]
-        }
+        return default_res
 
 
 def send_telegram_alert(job: dict):
@@ -289,9 +277,6 @@ def send_telegram_alert(job: dict):
         pass
 
 
-# ==============================================================================
-# 3. MULTI-SOURCE SCRAPERS (WORKDAY + SMARTRECRUITERS + LEVER + LINKEDIN GUEST)
-# ==============================================================================
 def scrape_workday_direct() -> list:
     results = []
     for ep in WORKDAY_ENDPOINTS:
@@ -305,23 +290,18 @@ def scrape_workday_direct() -> list:
             )
             if resp.status_code != 200:
                 continue
-            data = resp.json()
-            postings = data.get("jobPostings", [])
-            for p in postings:
+            for p in resp.json().get("jobPostings", []):
                 title = p.get("title", "").strip()
                 loc = p.get("locationsText", "Vietnam")
                 ext_path = p.get("externalPath", "")
-                if not title or not ext_path:
+                if not title or not ext_path or not is_vietnam_location(loc, title):
                     continue
-                if not is_vietnam_location(loc, title):
-                    continue
-                full_url = ep["base"] + ext_path
                 results.append({
                     "title": title,
                     "company": ep["company"],
                     "tier": ep["tier"],
                     "location": loc,
-                    "applyUrl": full_url,
+                    "applyUrl": ep["base"] + ext_path,
                     "sourceType": "OFFICIAL",
                     "sourceName": "Official Workday ATS",
                     "description": f"Official Workday requisition at {ep['company']} ({loc})."
@@ -347,13 +327,12 @@ def scrape_smartrecruiters_direct() -> list:
                 if not is_vietnam_location(loc_str, title):
                     continue
                 job_uuid = item.get("id", "")
-                apply_url = f"[https://jobs.smartrecruiters.com/](https://jobs.smartrecruiters.com/){sr['slug']}/{job_uuid}"
                 results.append({
                     "title": title,
                     "company": sr["company"],
                     "tier": sr["tier"],
                     "location": loc_str or "Vietnam",
-                    "applyUrl": apply_url,
+                    "applyUrl": f"[https://jobs.smartrecruiters.com/](https://jobs.smartrecruiters.com/){sr['slug']}/{job_uuid}",
                     "sourceType": "OFFICIAL",
                     "sourceName": "Official SmartRecruiters ATS",
                     "description": f"Official SmartRecruiters posting at {sr['company']} ({loc_str})."
@@ -403,10 +382,9 @@ def scrape_linkedin_guest_api() -> list:
             url = f"[https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=](https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=){encoded_q}&location=Vietnam&start=0"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
-                time.sleep(1.5)
+                time.sleep(1.2)
                 continue
-            html = resp.text
-            cards = re.findall(r'<li[^>]*>(.*?)</li>', html, flags=re.DOTALL)
+            cards = re.findall(r'<li[^>]*>(.*?)</li>', resp.text, flags=re.DOTALL)
             for card in cards:
                 title_m = re.search(r'class="base-search-card__title[^"]*"[^>]*>(.*?)</h3>', card, flags=re.DOTALL)
                 comp_m = re.search(r'class="hidden-nested-link"[^>]*>(.*?)</a>', card, flags=re.DOTALL)
@@ -436,7 +414,7 @@ def scrape_linkedin_guest_api() -> list:
                     "sourceName": "LinkedIn Vietnam",
                     "description": f"{title} at {company} ({loc}) sourced via LinkedIn Vietnam."
                 })
-            time.sleep(random.uniform(0.8, 1.5))
+            time.sleep(random.uniform(0.7, 1.3))
         except Exception as e:
             print(f"[WARN] LinkedIn Guest '{query}' skipped: {e}")
     print(f"[INFO] LinkedIn Guest API returned {len(results)} raw VN roles.")
