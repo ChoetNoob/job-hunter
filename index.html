@@ -183,9 +183,13 @@
                             <span>Chỉ LinkedIn Vietnam</span>
                             <span id="src-count-linkedin" class="font-mono text-[11px] text-slate-500">0</span>
                         </button>
-                        <button data-src="LOCAL" onclick="setSourceFilter('LOCAL')" class="src-btn w-full flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-700 border-slate-200 hover:bg-slate-50">
-                            <span>VietnamWorks / Job Boards</span>
-                            <span id="src-count-local" class="font-mono text-[11px] text-slate-500">0</span>
+                        <button data-src="INDEED" onclick="setSourceFilter('INDEED')" class="src-btn w-full flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-700 border-slate-200 hover:bg-slate-50">
+                            <span>Chỉ Indeed Vietnam</span>
+                            <span id="src-count-indeed" class="font-mono text-[11px] text-slate-500">0</span>
+                        </button>
+                        <button data-src="VIETNAMWORKS" onclick="setSourceFilter('VIETNAMWORKS')" class="src-btn w-full flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-700 border-slate-200 hover:bg-slate-50">
+                            <span>Chỉ VietnamWorks</span>
+                            <span id="src-count-vnw" class="font-mono text-[11px] text-slate-500">0</span>
                         </button>
                     </div>
                 </div>
@@ -681,10 +685,19 @@
             if (cat === "BIZ_ACCOUNT" || t.includes("business") || t.includes("account") || t.includes("commercial")) score += 14;
             if (t.includes("intern") || t.includes("trainee") || t.includes("thực tập")) score += 6;
             if (job.location === "Hà Nội" || job.location === "TP. HCM") score += 6;
-            if (job.sourceType === "OFFICIAL") score += 6;
+            if (resolveJobSourceType(job) === "OFFICIAL") score += 6;
             if (job.altUrl) score += 2;
             if (job.minutesAgo <= 1440) score += 3;
             return Math.min(99, score);
+        }
+
+        function resolveJobSourceType(job) {
+            const url = (job.applyUrl || "").toLowerCase();
+            const src = (job.sourceName || "").toLowerCase();
+            if (url.includes("vietnamworks.com") || src.includes("vietnamworks") || job.sourceType === "LOCAL") return "VIETNAMWORKS";
+            if (url.includes("indeed.com") || src.includes("indeed")) return "INDEED";
+            if (url.includes("linkedin.com") || src.includes("linkedin")) return "LINKEDIN";
+            return job.sourceType || "OFFICIAL";
         }
 
         function getFilteredJobs() {
@@ -706,7 +719,115 @@
 
                 if (state.selectedCategory !== "ALL" && resolveInternCategory(job) !== state.selectedCategory) return false;
                 if (state.selectedLocation !== "ALL" && job.location !== state.selectedLocation) return false;
-                if (state.selectedSource !== "ALL" && job.sourceType !== state.selectedSource) return false;
+                if (state.selectedSource !== "ALL" && resolveJobSourceType(job) !== state.selectedSource) return false;
+
+                if (state.selectedTimeHours !== "ALL") {
+                    const maxMinutes = Number(state.selectedTimeHours) * 60;
+                    if (job.minutesAgo > maxMinutes) return false;
+                }
+
+                if (q) {
+                    const haystack = `${job.title} ${job.company} ${job.tier} ${job.location} ${(job.qualifications || []).join(" ")} ${(job.aiSummary || []).join(" ")}`.toLowerCase();
+                    if (!haystack.includes(q)) return false;
+                }
+
+                return true;
+            });
+
+            if (sortBy === "BEST_FIT") {
+                list.sort((a, b) => {
+                    const diff = computeFitScore(b) - computeFitScore(a);
+                    return diff !== 0 ? diff : a.minutesAgo - b.minutesAgo;
+                });
+            } else if (sortBy === "OFFICIAL_FIRST") {
+                list.sort((a, b) => {
+                    const srcA = resolveJobSourceType(a);
+                    const srcB = resolveJobSourceType(b);
+                    if (srcA === srcB) return a.minutesAgo - b.minutesAgo;
+                    return srcA === "OFFICIAL" ? -1 : 1;
+                });
+            } else {
+                list.sort((a, b) => a.minutesAgo - b.minutesAgo);
+            }
+
+            return list;
+        }
+
+        function updateStatsAndCounts() {
+            const unblocked = state.jobs.filter(j => !isBlockedByAntiSales(j));
+            const activeFeed = unblocked.filter(j => !state.hiddenIds.includes(j.id));
+
+            document.getElementById("count-unread").textContent = activeFeed.length;
+            document.getElementById("count-saved").textContent = unblocked.filter(j => state.savedIds.includes(j.id)).length;
+            document.getElementById("count-applied").textContent = unblocked.filter(j => state.appliedIds.includes(j.id)).length;
+            document.getElementById("count-hidden").textContent = unblocked.filter(j => state.hiddenIds.includes(j.id)).length;
+
+            document.getElementById("stat-total").textContent = activeFeed.length;
+            document.getElementById("stat-mnc").textContent = activeFeed.filter(j => resolveInternCategory(j) === "BIZ_ACCOUNT").length;
+            document.getElementById("stat-audit").textContent = activeFeed.filter(j => resolveInternCategory(j) === "CORP_FIN").length;
+            document.getElementById("stat-finance").textContent = activeFeed.filter(j => ["AUDIT", "IB_FUNDS", "RISK_BANKING"].includes(resolveInternCategory(j))).length;
+            document.getElementById("stat-blocked").textContent = state.blockedCount + (state.jobs.length - unblocked.length);
+            document.getElementById("portal-count-badge").textContent = state.portals.length;
+
+            // Location counters
+            const elLocAll = document.getElementById("loc-count-all");
+            const elLocHn = document.getElementById("loc-count-hn");
+            const elLocHcm = document.getElementById("loc-count-hcm");
+            if (elLocAll) elLocAll.textContent = activeFeed.length;
+            if (elLocHn) elLocHn.textContent = activeFeed.filter(j => j.location === "Hà Nội").length;
+            if (elLocHcm) elLocHcm.textContent = activeFeed.filter(j => j.location === "TP. HCM").length;
+
+            // Source counters
+            const elSrcAll = document.getElementById("src-count-all");
+            const elSrcOff = document.getElementById("src-count-official");
+            const elSrcLi = document.getElementById("src-count-linkedin");
+            const elSrcIn = document.getElementById("src-count-indeed");
+            const elSrcVnw = document.getElementById("src-count-vnw");
+            if (elSrcAll) elSrcAll.textContent = activeFeed.length;
+            if (elSrcOff) elSrcOff.textContent = activeFeed.filter(j => resolveJobSourceType(j) === "OFFICIAL").length;
+            if (elSrcLi) elSrcLi.textContent = activeFeed.filter(j => resolveJobSourceType(j) === "LINKEDIN").length;
+            if (elSrcIn) elSrcIn.textContent = activeFeed.filter(j => resolveJobSourceType(j) === "INDEED").length;
+            if (elSrcVnw) elSrcVnw.textContent = activeFeed.filter(j => resolveJobSourceType(j) === "VIETNAMWORKS").length;
+        }
+
+        function getEffectiveSourceType(job) {
+            const url = (job.applyUrl || "").toLowerCase();
+            const srcName = (job.sourceName || "").toLowerCase();
+            if (job.sourceType === "OFFICIAL") return "OFFICIAL";
+            if (url.includes("linkedin.com")) return "LINKEDIN";
+            if (url.includes("indeed.com")) return "INDEED";
+            if (job.sourceType === "INDEED" || srcName === "indeed vietnam") return "INDEED";
+            if (job.sourceType === "LINKEDIN") return "LINKEDIN";
+            return "LOCAL";
+        }
+
+        function getEffectiveSourceName(job) {
+            const url = (job.applyUrl || "").toLowerCase();
+            if (url.includes("linkedin.com")) return "LinkedIn Vietnam";
+            if (url.includes("indeed.com")) return "Indeed Vietnam";
+            return job.sourceName || "Official Career Portal";
+        }
+
+        function getFilteredJobs() {
+            const q = state.searchQuery.trim().toLowerCase();
+            const sortSelect = document.getElementById("sort-select");
+            const sortBy = sortSelect ? sortSelect.value : "BEST_FIT";
+
+            let list = state.jobs.filter(job => {
+                if (isBlockedByAntiSales(job)) return false;
+
+                const isSaved = state.savedIds.includes(job.id);
+                const isApplied = state.appliedIds.includes(job.id);
+                const isHidden = state.hiddenIds.includes(job.id);
+
+                if (state.statusTab === "UNREAD" && isHidden) return false;
+                if (state.statusTab === "SAVED" && !isSaved) return false;
+                if (state.statusTab === "APPLIED" && !isApplied) return false;
+                if (state.statusTab === "HIDDEN" && !isHidden) return false;
+
+                if (state.selectedCategory !== "ALL" && resolveInternCategory(job) !== state.selectedCategory) return false;
+                if (state.selectedLocation !== "ALL" && job.location !== state.selectedLocation) return false;
+                if (state.selectedSource !== "ALL" && getEffectiveSourceType(job) !== state.selectedSource) return false;
 
                 if (state.selectedTimeHours !== "ALL") {
                     const maxMinutes = Number(state.selectedTimeHours) * 60;
@@ -766,11 +887,13 @@
             const elSrcAll = document.getElementById("src-count-all");
             const elSrcOff = document.getElementById("src-count-official");
             const elSrcLi = document.getElementById("src-count-linkedin");
+            const elSrcIn = document.getElementById("src-count-indeed");
             const elSrcLoc = document.getElementById("src-count-local");
             if (elSrcAll) elSrcAll.textContent = activeFeed.length;
-            if (elSrcOff) elSrcOff.textContent = activeFeed.filter(j => j.sourceType === "OFFICIAL").length;
-            if (elSrcLi) elSrcLi.textContent = activeFeed.filter(j => j.sourceType === "LINKEDIN").length;
-            if (elSrcLoc) elSrcLoc.textContent = activeFeed.filter(j => j.sourceType === "LOCAL").length;
+            if (elSrcOff) elSrcOff.textContent = activeFeed.filter(j => getEffectiveSourceType(j) === "OFFICIAL").length;
+            if (elSrcLi) elSrcLi.textContent = activeFeed.filter(j => getEffectiveSourceType(j) === "LINKEDIN").length;
+            if (elSrcIn) elSrcIn.textContent = activeFeed.filter(j => getEffectiveSourceType(j) === "INDEED").length;
+            if (elSrcLoc) elSrcLoc.textContent = activeFeed.filter(j => getEffectiveSourceType(j) === "LOCAL").length;
         }
 
         function renderCategorySidebar() {
@@ -861,9 +984,9 @@
                                     <div class="flex items-center gap-1.5">
                                         ${isApplied ? '<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-blue-50 text-blue-700 border border-blue-200">✓ Applied</span>' : ''}
                                         ${hasNote ? '<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-amber-50 text-amber-700 border border-amber-200"><i data-lucide="sticky-note" class="w-3 h-3 inline"></i> Note</span>' : ''}
-                                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-medium ${job.sourceType === 'OFFICIAL' ? 'bg-navy-900 text-emerald-300' : 'bg-slate-100 text-slate-600 border border-slate-200'}">
-                                            <i data-lucide="${job.sourceType === 'OFFICIAL' ? 'check-circle-2' : 'external-link'}" class="w-3 h-3"></i>
-                                            ${job.sourceName}
+                                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-medium ${getEffectiveSourceType(job) === 'OFFICIAL' ? 'bg-navy-900 text-emerald-300' : 'bg-slate-100 text-slate-600 border border-slate-200'}">
+                                            <i data-lucide="${getEffectiveSourceType(job) === 'OFFICIAL' ? 'check-circle-2' : 'external-link'}" class="w-3 h-3"></i>
+                                            ${getEffectiveSourceName(job)}
                                         </span>
                                     </div>
                                 </div>
@@ -1161,7 +1284,15 @@
                                 mins = Math.max(0, Math.floor((nowMs - parsedMs) / 60000));
                             }
                         }
-                        return { ...job, minutesAgo: mins };
+                        const normSrc = resolveJobSourceType(job);
+                        const normName = normSrc === "INDEED"
+                            ? "Indeed Vietnam"
+                            : normSrc === "LINKEDIN"
+                                ? "LinkedIn Vietnam"
+                                : normSrc === "VIETNAMWORKS"
+                                    ? "VietnamWorks"
+                                    : (job.sourceName || "Official Career Portal");
+                        return { ...job, minutesAgo: mins, sourceType: normSrc, sourceName: normName };
                     });
 
                     // 100% REAL SCRAPED JOBS ONLY — NO FAKE INITIAL JOBS MERGED
@@ -1218,7 +1349,7 @@
                             <span class="text-xs text-slate-500">• ${job.location}</span>
                         </div>
                         <h2 class="text-lg font-bold text-slate-900 leading-snug">${job.title}</h2>
-                        <p class="text-xs text-slate-500 mt-1">Source: <span class="font-medium text-slate-700">${job.sourceName}</span> (${formatTimeAgo(job.minutesAgo)})</p>
+                        <p class="text-xs text-slate-500 mt-1">Source: <span class="font-medium text-slate-700">${getEffectiveSourceName(job)}</span> (${formatTimeAgo(job.minutesAgo)})</p>
                     </div>
                 </div>
 
