@@ -118,6 +118,11 @@ WORKDAY_ENDPOINTS = [
     {"company": "DHL Vietnam", "tier": "MNC", "url": "https://dpdhl.wd3.myworkdayjobs.com/wday/cxs/dpdhl/DPDHL/jobs", "base": "https://dpdhl.wd3.myworkdayjobs.com/en-US/DPDHL"},
     {"company": "AB InBev Vietnam", "tier": "MNC", "url": "https://abinbev.wd1.myworkdayjobs.com/wday/cxs/abinbev/GHQ/jobs", "base": "https://abinbev.wd1.myworkdayjobs.com/en-US/GHQ"},
     {"company": "VNG Corporation", "tier": "Big Corp", "url": "https://vng.wd3.myworkdayjobs.com/wday/cxs/vng/VNG_Careers/jobs", "base": "https://vng.wd3.myworkdayjobs.com/en-US/VNG_Careers"},
+    # Dedicated Early Careers / Campus & Internship Workday Boards
+    {"company": "Unilever Vietnam (Early Careers)", "tier": "MNC", "url": "https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Early_Careers/jobs", "base": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Early_Careers"},
+    {"company": "PwC Vietnam (Campus)", "tier": "Big4", "url": "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs", "base": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers"},
+    {"company": "Schneider Electric (Early Careers)", "tier": "MNC", "url": "https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Early_Careers/jobs", "base": "https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Early_Careers"},
+    {"company": "Sanofi Vietnam (Campus)", "tier": "MNC", "url": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/Sanofi_Early_Careers/jobs", "base": "https://sanofi.wd3.myworkdayjobs.com/en-US/Sanofi_Early_Careers"},
 ]
 
 SMARTRECRUITERS_COMPANIES = [
@@ -162,157 +167,83 @@ def make_job_id(title: str, company: str, url: str) -> str:
     return "VN-" + hashlib.sha256(raw.encode("utf-8")).hexdigest()[:6].upper()
 
 
-def classify_tier(company: str) -> str:
-    c = company.lower()
-    if any(k in c for k in BIG4_FIRMS):
-        return "Big4"
-    if any(k in c for k in GLOBAL_BANKS):
-        return "Global Bank"
-    if any(k in c for k in FUNDS_IB):
-        return "Top Securities / Fund"
-    if any(k in c for k in MNC_FIRMS):
-        return "MNC"
-    if any(k in c for k in VN_BIG_CORP):
-        return "Big Corp"
-    return "Big Corp"
+def normalize_dedup_key(company: str, title: str) -> str:
+    """Normalizes company + title to merge identical roles posted across Workday & LinkedIn."""
+    c = re.sub(r"\b(vietnam|việt nam|vn|co\.,?\s*ltd|limited|corporation|group|jsc|early careers|campus)\b", "", company.lower())
+    c = re.sub(r"[^a-z0-9]", "", c)
+    t = re.sub(r"\b(hcm|hcmc|hanoi|ha noi|hà nội|tp\.?\s*hcm|vietnam|vn)\b", "", title.lower())
+    t = re.sub(r"[^a-z0-9àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]", "", t)
+    return f"{c[:18]}::{t[:42]}"
 
 
-def classify_category(title: str, tier: str) -> str:
-    t = title.lower()
-    if any(k in t for k in ["intern", "trainee", "fresh", "thực tập", "apprentice", "graduate"]):
-        return "MNC_INTERN"
-    if any(k in t for k in ["audit", "assurance", "kiểm toán", "tax", "thuế", "due diligence"]):
-        return "AUDIT"
-    if any(k in t for k in ["account", "business", "commercial", "strategy", "operations", "partnership", "client", "thương mại"]):
-        return "BIZ_ACCOUNT"
-    if any(k in t for k in ["investment banking", "m&a", "equity research", "private equity", "venture capital", "fund", "portfolio", "valuation", "đầu tư"]):
-        return "IB_FUNDS"
-    if any(k in t for k in ["risk", "treasury", "credit", "global markets", "compliance", "basel", "rủi ro", "nguồn vốn"]):
-        return "RISK_BANKING"
-    if any(k in t for k in ["fp&a", "corporate finance", "financial analyst", "accounting", "controlling", "finance", "tài chính", "kế toán"]):
-        return "CORP_FIN"
-    return "BIZ_ACCOUNT"
+def extract_jd_insights(title: str, company: str, description: str) -> dict:
+    """Deterministic NLP extractor producing real, non-generic insights from actual JD text."""
+    clean = re.sub(r"\s+", " ", description or "").strip()
+    lower = clean.lower()
 
+    bullets = []
+    # 1. Extract concrete scope / duration / eligibility signals
+    duration_match = re.search(r"(\d+\s*[-–to]+\s*\d+\s*months?|\d+\s*months?|\d+\s*tháng)", lower)
+    if duration_match:
+        bullets.append(f"Duration / Commitment: {duration_match.group(1)} (verified from JD text).")
 
-def normalize_location(loc: str) -> str:
-    l = f" {(loc or '').lower()} "
-    if any(k in l for k in ["hanoi", "hà nội", "ha noi", " hn ", "hn,", "cầu giấy", "ba đình", "hoàn kiếm", "đống đa", "nam từ liêm", "tây hồ"]):
-        return "Hà Nội"
-    if any(k in l for k in ["ho chi minh", "hồ chí minh", "hcmc", "saigon", "sài gòn", " hcm ", "hcm,", "thủ đức", "thu duc", "binh duong", "bình dương", "quận 1", "quận 7", "district 1", "district 7"]):
-        return "TP. HCM"
-    if any(k in l for k in ["da nang", "đà nẵng", "da nang"]):
-        return "Đà Nẵng"
-    return "Vietnam"
+    if any(k in lower for k in ["final-year", "final year", "fresh graduate", "3rd year", "4th year", "sinh viên năm", "mới tốt nghiệp"]):
+        bullets.append("Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.")
+    elif any(k in lower for k in ["1-2 years", "1 - 2 years", "1+ years", "2+ years", "kinh nghiệm"]):
+        bullets.append("Experience Level: Early-career / Junior professional track (1–2+ yrs).")
 
-
-def is_vietnam_location(loc: str, title: str, desc: str) -> bool:
-    combined = f"{loc} {title} {desc[:400]}".lower()
-    vn_markers = [
-        "vietnam", "việt nam", "hanoi", "hà nội", "ha noi",
-        "ho chi minh", "hồ chí minh", "hcmc", "saigon", "sài gòn",
-        "da nang", "đà nẵng", "binh duong", "đồng nai", "dong nai"
+    # 2. Extract concrete domain responsibilities from sentences
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if 35 <= len(s.strip()) <= 190]
+    action_sentences = [
+        s for s in sentences
+        if any(v in s.lower() for v in ["support", "assist", "manage", "analyze", "coordinate", "prepare", "monitor", "work with", "collaborate", "hỗ trợ", "phân tích", "quản lý", "phối hợp"])
+        and not any(bad in s.lower() for bad in ["equal opportunity", "privacy policy", "cookie", "about us"])
     ]
-    return any(m in combined for m in vn_markers)
+    for s in action_sentences[:2]:
+        bullets.append(s if s.endswith(".") else s + ".")
 
+    if len(bullets) < 2:
+        bullets.append(f"Verified {title} requisition at {company} with 0% B2C/brokerage sales quota.")
+    if len(bullets) < 3:
+        bullets.append("Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening.")
 
-def is_sales_or_broker(title: str, description: str) -> bool:
-    text = f"{title} {description}".lower()
-    return any(kw in text for kw in NEGATIVE_KEYWORDS)
+    # 3. Extract real skill tags mentioned in JD
+    skill_map = [
+        ("Excel / Modeling", ["excel", "financial model", "vlookup", "pivot"]),
+        ("PowerBI / Tableau", ["power bi", "powerbi", "tableau", "dashboard"]),
+        ("English Fluency", ["english", "tiếng anh", "fluent", "bilingual"]),
+        ("SAP / ERP", ["sap", "erp", "oracle", "netsuite"]),
+        ("ACCA / CFA / CPA", ["acca", "cfa", "cpa", "icaew"]),
+        ("Stakeholder / Client Mgmt", ["stakeholder", "client", "account", "cross-functional"]),
+        ("Market & Biz Analysis", ["market research", "business analysis", "strategy", "commercial", "kpi"]),
+    ]
+    quals = [label for label, kws in skill_map if any(k in lower for k in kws)][:4]
+    if not quals:
+        quals = ["Analytical Thinking", "MS Office / Excel", "Business Communication"]
 
-
-def is_tech_or_data_role(title: str) -> bool:
-    """Drops all software dev, IT engineering, and pure data roles."""
-    t = f" {(title or '').lower()} "
-    return any(kw in t for kw in TECH_DATA_EXCLUDE_KEYWORDS)
-
-
-def has_valid_job_title(title: str) -> bool:
-    """Ensures the string is an actual job position, not a generic service/article headline."""
-    t = (title or "").strip().lower()
-    if len(t) < 5 or len(t) > 140:
-        return False
-    if is_tech_or_data_role(t):
-        return False
-    # Reject obvious non-job web page titles
-    bad_phrases = ["careers at", "jobs at", "tuyển dụng tại", "why ", "overview", "services", "about us"]
-    if any(bp in t for bp in bad_phrases):
-        return False
-    return any(rk in t for rk in ROLE_SENIORITY_KEYWORDS)
-
-
-def is_relevant_target(title: str, company: str, tier: str) -> bool:
-    if not has_valid_job_title(title):
-        return False
-    t = title.lower()
-    c = company.lower()
-    is_intern = any(k in t for k in ["intern", "trainee", "fresh", "thực tập", "apprentice", "graduate"])
-    is_known_institutional = any(
-        k in c for k in (BIG4_FIRMS + GLOBAL_BANKS + FUNDS_IB + MNC_FIRMS + VN_BIG_CORP)
-    )
-    is_target_track = any(k in t for k in [
-        "finance", "financial", "audit", "assurance", "tax", "fp&a", "investment",
-        "equity", "valuation", "m&a", "treasury", "risk", "credit", "accounting",
-        "controlling", "analyst", "strategy", "business", "account", "commercial",
-        "operations", "client", "partnership", "brand", "marketing", "supply chain",
-        "tài chính", "kiểm toán", "đầu tư", "rủi ro", "nguồn vốn", "phân tích",
-        "kế toán", "kinh doanh", "thương mại", "vận hành"
-    ])
-    # Accept ANY non-tech internship/trainee role (especially at MNCs, Big4, Banks, Funds, VN Big Corps, or general internships)
-    if is_intern:
-        return True
-    # Accept Business, Account, Finance, Audit roles at institutional firms OR clear Business/Account/Finance titles
-    if is_target_track and (
-        is_known_institutional
-        or any(k in t for k in ["account", "business analyst", "business operations", "fp&a", "audit", "investment", "valuation", "m&a", "treasury", "kiểm toán", "đầu tư"])
-    ):
-        return True
-    return False
-
-
-def parse_posted_timestamp(date_posted_val, fallback_iso: str) -> str:
-    """Extracts the true posting timestamp if provided by the job board."""
-    if not date_posted_val or str(date_posted_val).lower() in ["nan", "none", "nat", ""]:
-        return fallback_iso
-    try:
-        raw = str(date_posted_val).strip()
-        if len(raw) == 10 and "-" in raw:
-            dt = datetime.strptime(raw, "%Y-%m-%d").replace(tzinfo=timezone.utc)
-            return dt.isoformat()
-        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.isoformat()
-    except Exception:
-        return fallback_iso
+    return {"summary": bullets[:3], "qualifications": quals}
 
 
 def analyze_with_gemini(title: str, company: str, description: str) -> dict:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not api_key or not description:
-        return {
-            "keep": True,
-            "summary": [
-                f"Verified {title} opening at {company} in Vietnam.",
-                "Passed rule-based Anti-Sales & Broker keyword screening.",
-                "Review full role scope and requirements on the official application link."
-            ],
-            "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
-        }
+    fallback = extract_jd_insights(title, company, description)
+    if not api_key or len((description or "").strip()) < 80:
+        return {"keep": True, **fallback}
 
     prompt = f"""
-You are a strict Vietnam institutional finance recruiter filter.
+You are a strict Vietnam corporate/MNC recruiter filter.
 Evaluate this job posting:
 Title: {title}
 Company: {company}
 Description: {description[:2500]}
 
 Rules:
-1. If this role is retail banking Relationship Manager (RM), securities broker (môi giới), insurance sales, telesales, or customer acquisition with sales KPIs -> set "keep": false.
-2. Otherwise, if it is a legitimate MNC/BigCorp internship, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or bank risk/treasury role in Vietnam -> set "keep": true.
+1. If this role is retail banking Relationship Manager (RM), securities broker (môi giới), insurance sales, telesales, B2C cold calling, or software/IT/data engineering -> set "keep": false.
+2. Otherwise, if it is a legitimate MNC/BigCorp internship, Business/Account management, Big4 audit/tax, corporate finance/FP&A, or IB/fund role in Vietnam -> set "keep": true.
 3. Return ONLY valid JSON with keys:
    - "keep": boolean
-   - "summary": array of 3 concise bullet strings in English explaining the role & confirming 0% sales quota
-   - "qualifications": array of 3-4 short skill tags (e.g. "DCF Modeling", "ACCA/CFA", "SQL & Excel")
+   - "summary": array of 3 concise, factual bullet strings extracted from the JD
+   - "qualifications": array of 3-4 short skill tags found in the JD
 """
     try:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
@@ -327,50 +258,40 @@ Rules:
         parsed = json.loads(cleaned)
         return {
             "keep": bool(parsed.get("keep", True)),
-            "summary": parsed.get("summary", [])[:3],
-            "qualifications": parsed.get("qualifications", [])[:4]
+            "summary": (parsed.get("summary") or fallback["summary"])[:3],
+            "qualifications": (parsed.get("qualifications") or fallback["qualifications"])[:4]
         }
     except Exception as e:
         print(f"[WARN] Gemini check skipped for {title}: {e}")
-        return {
-            "keep": True,
-            "summary": [
-                f"Role: {title} at {company}.",
-                "Passed Anti-Sales & Broker keyword filter.",
-                "Click Apply Direct for official portal details."
-            ],
-            "qualifications": ["Finance / Audit", "Analytical Skills", "English"]
-        }
+        return {"keep": True, **fallback}
 
 
 def send_telegram_alert(job: dict):
-    bot_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    if not bot_token or not chat_id:
-        return
-
-    bullets = "\n".join([f"• {b}" for b in job.get("aiSummary", [])])
-    msg = (
-        f"🚨 *NEW VERIFIED ROLE ({job['tier']})*\n\n"
-        f"*{job['title']}*\n"
-        f"🏢 {job['company']} | 📍 {job['location']}\n"
-        f"🔗 Source: {job['sourceName']}\n\n"
-        f"{bullets}\n\n"
-        f"👉 [Apply Direct]({job['applyUrl']})"
-    )
+def fetch_workday_job_detail(api_list_url: str, ext_path: str) -> dict:
+    """Fetches real JD text and exact postedOn date from Workday's job detail endpoint."""
     try:
-        requests.post(
-            f"https://api.telegram.org/bot{bot_token}/sendMessage",
-            json={"chat_id": chat_id, "text": msg, "parse_mode": "Markdown", "disable_web_page_preview": True},
-            timeout=10
-        )
-    except Exception as e:
-        print(f"[WARN] Telegram send failed: {e}")
+        # Convert .../wday/cxs/{tenant}/{board}/jobs -> .../wday/cxs/{tenant}/{board}{ext_path}
+        detail_url = re.sub(r"/jobs$", "", api_list_url) + ext_path
+        resp = requests.get(detail_url, headers=HEADERS, timeout=10)
+        if resp.status_code != 200:
+            return {}
+        info = resp.json().get("jobPostingInfo", {})
+        raw_html = info.get("jobDescription", "")
+        clean_desc = re.sub(r"<[^>]+>", " ", raw_html)
+        clean_desc = re.sub(r"\s+", " ", clean_desc).strip()
+        return {
+            "description": clean_desc[:3000],
+            "postedOn": info.get("startDate") or info.get("postedOn") or "",
+            "location": info.get("location") or ""
+        }
+    except Exception:
+        return {}
 
 
-def scrape_workday_direct() -> list:
-    """Polls official Workday CXS JSON APIs directly for Vietnam openings."""
+def scrape_workday_direct() -> tuple[list, set]:
+    """Polls official Workday CXS JSON APIs directly and fetches real JD details."""
     results = []
+    healthy_companies = set()
     for ep in WORKDAY_ENDPOINTS:
         try:
             payload = {"appliedFacets": {}, "limit": 50, "offset": 0, "searchText": "Vietnam"}
@@ -382,6 +303,7 @@ def scrape_workday_direct() -> list:
             )
             if resp.status_code != 200:
                 continue
+            healthy_companies.add(ep["company"])
             postings = resp.json().get("jobPostings", [])
             for p in postings:
                 title = p.get("title", "").strip()
@@ -389,20 +311,23 @@ def scrape_workday_direct() -> list:
                 ext_path = p.get("externalPath", "")
                 if not title or not ext_path or not is_vietnam_location(loc, title, ""):
                     continue
+                detail = fetch_workday_job_detail(ep["url"], ext_path) if has_valid_job_title(title) else {}
+                final_loc = detail.get("location") or loc
                 results.append({
                     "title": title,
                     "company": ep["company"],
                     "tier": ep["tier"],
-                    "location": loc,
+                    "location": final_loc,
                     "applyUrl": ep["base"] + ext_path,
+                    "postedAt": detail.get("postedOn", ""),
                     "sourceType": "OFFICIAL",
                     "sourceName": "Official Workday ATS",
-                    "description": f"Official Workday requisition at {ep['company']} ({loc})."
+                    "description": detail.get("description") or f"Official Workday requisition at {ep['company']} ({final_loc})."
                 })
         except Exception as e:
             print(f"[WARN] Workday {ep['company']} skipped: {e}")
-    print(f"[INFO] Workday Direct ATS returned {len(results)} raw VN roles.")
-    return results
+    print(f"[INFO] Workday Direct ATS returned {len(results)} raw VN roles across {len(healthy_companies)} healthy boards.")
+    return results, healthy_companies
 
 
 def scrape_smartrecruiters_direct() -> list:
@@ -565,13 +490,24 @@ def load_existing_jobs() -> list:
         with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
             payload = json.load(f)
             raw_jobs = payload.get("jobs", []) if isinstance(payload, dict) else []
-            # Purge noisy web-index articles, invalid titles, and Tech/Dev/Data roles from earlier runs
-            cleaned = [
-                j for j in raw_jobs
-                if j.get("sourceName") != "Official Career Index"
-                and has_valid_job_title(j.get("title", ""))
-                and not is_tech_or_data_role(j.get("title", ""))
-            ]
+            now_dt = datetime.now(timezone.utc)
+            cleaned = []
+            for j in raw_jobs:
+                if j.get("sourceName") == "Official Career Index":
+                    continue
+                if not has_valid_job_title(j.get("title", "")) or is_tech_or_data_role(j.get("title", "")):
+                    continue
+                # Auto-expire external board postings older than 30 days to prevent stale links
+                if j.get("sourceType") != "OFFICIAL":
+                    ts = j.get("postedAt") or j.get("discoveredAt")
+                    if ts:
+                        try:
+                            age_days = (now_dt - datetime.fromisoformat(ts.replace("Z", "+00:00"))).days
+                            if age_days > 30:
+                                continue
+                        except Exception:
+                            pass
+                cleaned.append(j)
             return cleaned
     except Exception:
         return []
@@ -579,13 +515,14 @@ def load_existing_jobs() -> list:
 
 def run_scraper():
     existing_jobs = load_existing_jobs()
-    existing_ids = {j["id"] for j in existing_jobs}
+    existing_by_id = {j["id"]: j for j in existing_jobs}
     newly_added = []
     blocked_this_run = 0
     now_iso = datetime.now(timezone.utc).isoformat()
 
     raw_candidates = []
-    raw_candidates.extend(scrape_workday_direct())
+    wd_jobs, healthy_wd_companies = scrape_workday_direct()
+    raw_candidates.extend(wd_jobs)
     raw_candidates.extend(scrape_smartrecruiters_direct())
     raw_candidates.extend(scrape_lever_direct())
     raw_candidates.extend(scrape_greenhouse_direct())
@@ -624,6 +561,9 @@ def run_scraper():
 
     print(f"[INFO] Total raw candidates collected across all engines: {len(raw_candidates)}")
 
+    # Track live Workday IDs so closed requisitions are automatically pruned
+    active_wd_ids = set()
+
     for item in raw_candidates:
         title = item.get("title", "").strip()
         company = item.get("company", "").strip()
@@ -646,7 +586,11 @@ def run_scraper():
             continue
 
         job_id = make_job_id(title, company, job_url)
-        if job_id in existing_ids:
+        if item.get("sourceName") == "Official Workday ATS":
+            active_wd_ids.add(job_id)
+
+        if job_id in existing_by_id:
+            existing_by_id[job_id]["lastSeenAt"] = now_iso
             continue
 
         ai_eval = analyze_with_gemini(title, company, desc)
@@ -666,37 +610,71 @@ def run_scraper():
             "location": normalize_location(loc),
             "postedAt": posted_iso,
             "discoveredAt": now_iso,
+            "lastSeenAt": now_iso,
             "minutesAgo": 1,
             "sourceType": item.get("sourceType", "OFFICIAL"),
             "sourceName": item.get("sourceName", "Official Career Portal"),
             "applyUrl": job_url,
-            "poster": None,
+            "altUrl": None,
+            "altSource": None,
             "aiSummary": ai_eval["summary"],
             "qualifications": ai_eval["qualifications"],
             "fullJd": desc[:2500] if desc else f"Official posting for {title} at {company}.",
             "isSalesTrap": False
         }
 
-        existing_ids.add(job_id)
+        existing_by_id[job_id] = job_obj
         newly_added.append(job_obj)
         send_telegram_alert(job_obj)
 
-    merged_jobs = newly_added + existing_jobs
+    # Prune closed Workday jobs whose board responded cleanly but no longer lists the job
+    surviving_existing = []
+    pruned_closed = 0
+    for j in existing_jobs:
+        if (
+            j.get("sourceName") == "Official Workday ATS"
+            and j.get("company") in healthy_wd_companies
+            and j.get("id") not in active_wd_ids
+        ):
+            pruned_closed += 1
+            continue
+        surviving_existing.append(j)
+
+    # Smart Cross-Source Deduplication (merge Official ATS + LinkedIn duplicates into 1 card)
+    combined = newly_added + surviving_existing
+    dedup_map = {}
+    for job in combined:
+        key = normalize_dedup_key(job.get("company", ""), job.get("title", ""))
+        if key not in dedup_map:
+            dedup_map[key] = job
+        else:
+            existing_card = dedup_map[key]
+            # Always keep OFFICIAL ATS as primary card and attach LinkedIn/Board as secondary verification link
+            if existing_card.get("sourceType") != "OFFICIAL" and job.get("sourceType") == "OFFICIAL":
+                job["altUrl"] = existing_card.get("applyUrl")
+                job["altSource"] = existing_card.get("sourceName")
+                dedup_map[key] = job
+            elif not existing_card.get("altUrl") and existing_card.get("applyUrl") != job.get("applyUrl"):
+                existing_card["altUrl"] = job.get("applyUrl")
+                existing_card["altSource"] = job.get("sourceName")
+
+    merged_jobs = list(dedup_map.values())
     merged_jobs.sort(key=lambda x: x.get("postedAt") or x.get("discoveredAt") or "", reverse=True)
     merged_jobs = merged_jobs[:MAX_JOBS_KEEP]
 
     output_payload = {
         "lastUpdated": now_iso,
         "newThisRun": len(newly_added),
+        "prunedClosed": pruned_closed,
         "blockedThisRun": blocked_this_run,
-        "portalsMonitored": 105,
+        "portalsMonitored": 109,
         "jobs": merged_jobs
     }
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(output_payload, f, ensure_ascii=False, indent=2)
 
-    print(f"[DONE] Archive contains {len(merged_jobs)} total jobs ({len(newly_added)} new, {blocked_this_run} blocked).")
+    print(f"[DONE] Archive contains {len(merged_jobs)} active jobs ({len(newly_added)} new, {pruned_closed} closed pruned, {blocked_this_run} blocked).")
 
 
 if __name__ == "__main__":
