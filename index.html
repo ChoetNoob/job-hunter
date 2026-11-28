@@ -513,25 +513,16 @@
             /\bdata analyst\b/i, /\bmachine learning\b/i, /\bai engineer\b/i,
             /\bqa\b/i, /\btester\b/i, /\bui\/ux\b/i, /\bux\/ui\b/i,
             /\bios\b/i, /\bandroid\b/i, /\bflutter\b/i, /\breact\b/i, /\bnode\.?js\b/i,
-            /\bgolang\b/i, /\bpython\b/i, /\bc\+\+\b/i, /\.net\b/i,
+            /\bgolang\b/i, /\bpython\b/i, /\bc\+\+\b/i, /(?:^|\s)\.net\b/i,
             /\bcloud engineer\b/i, /\bcybersecurity\b/i, /\bit support\b/i, /\bhelpdesk\b/i,
             /lập trình/i, /kỹ sư phần mềm/i, /khoa học dữ liệu/i, /kiểm thử/i
         ];
 
-        const SENIOR_ROLE_BLOCKLIST = [
-            "senior", "sr.", "sr ", "manager", "director", "head of", "lead",
-            "supervisor", "chief", "vp ", "vice president", "principal",
-            "trưởng phòng", "trưởng nhóm", "quản lý", "giám đốc"
-        ];
-
-        const TECH_DATA_BLOCKLIST = [
-            "developer", "software", "backend", "back-end", "frontend", "front-end",
-            "fullstack", "full-stack", "devops", "data engineer", "data scientist",
-            "data analyst", "machine learning", "ai engineer", "qa ", "tester",
-            "ui/ux", "ux/ui", "ios", "android", "flutter", "react", "nodejs",
-            "golang", "python", "c++", ".net", "cloud engineer", "cybersecurity",
-            "it support", "helpdesk", "lập trình", "kỹ sư phần mềm", "dữ liệu", "kiểm thử"
-        ];
+        function refreshIcons() {
+            if (window.lucide && typeof window.lucide.createIcons === "function") {
+                window.lucide.createIcons();
+            }
+        }
 
         // =========================================================================
         // 3. STATE MANAGEMENT
@@ -800,7 +791,7 @@
                     </button>
                 `;
             }).join("");
-            lucide.createIcons();
+            refreshIcons();
         }
 
         function renderNegativeKeywords() {
@@ -813,7 +804,7 @@
                     </button>
                 </span>
             `).join("");
-            lucide.createIcons();
+            refreshIcons();
         }
 
         function renderJobs() {
@@ -827,7 +818,7 @@
             if (jobs.length === 0) {
                 container.innerHTML = "";
                 emptyState.classList.remove("hidden");
-                lucide.createIcons();
+                refreshIcons();
                 return;
             }
 
@@ -937,7 +928,7 @@
                 `;
             }).join("");
 
-            lucide.createIcons();
+            refreshIcons();
         }
 
         // =========================================================================
@@ -1150,7 +1141,7 @@
                 btn.disabled = false;
                 icon.classList.remove("animate-spin");
                 btnText.textContent = "Scan Now";
-                lucide.createIcons();
+                refreshIcons();
             });
         }
 
@@ -1286,7 +1277,7 @@
 
             document.getElementById("job-drawer-backdrop").classList.remove("hidden");
             document.getElementById("job-drawer").classList.remove("translate-x-full");
-            lucide.createIcons();
+            refreshIcons();
         }
 
         function closeJobDrawer() {
@@ -1306,7 +1297,7 @@
             const modal = document.getElementById("watchlist-modal");
             modal.classList.remove("hidden");
             modal.classList.add("flex");
-            lucide.createIcons();
+            refreshIcons();
         }
 
         function closeWatchlistModal() {
@@ -1347,7 +1338,7 @@
                     </div>
                 `;
             }).join("");
-            lucide.createIcons();
+            refreshIcons();
         }
 
         function addCustomPortal(e) {
@@ -1380,7 +1371,7 @@
             renderNegativeKeywords();
             renderJobs();
             fetchLiveJobsFeed(false);
-            lucide.createIcons();
+            refreshIcons();
         });
     </script>
 </body>
