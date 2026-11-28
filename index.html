@@ -509,17 +509,27 @@
 
         const CATEGORIES = [
             { id: "ALL", label: "All Target Roles", icon: "layers" },
-            { id: "MNC_INTERN", label: "MNC Internships (Any Role)", icon: "globe" },
+            { id: "MNC_INTERN", label: "Internships & Trainee (All)", icon: "globe" },
+            { id: "BIZ_ACCOUNT", label: "Business & Account Management", icon: "briefcase" },
             { id: "AUDIT", label: "Audit & Assurance (Big4+)", icon: "file-check-2" },
             { id: "CORP_FIN", label: "Corporate Finance / FP&A", icon: "pie-chart" },
             { id: "IB_FUNDS", label: "IB / Equity Research / Funds", icon: "trending-up" },
             { id: "RISK_BANKING", label: "Risk / Treasury / Banking", icon: "landmark" }
         ];
 
+        const TECH_DATA_BLOCKLIST = [
+            "developer", "software", "backend", "back-end", "frontend", "front-end",
+            "fullstack", "full-stack", "devops", "data engineer", "data scientist",
+            "data analyst", "machine learning", "ai engineer", "qa ", "tester",
+            "ui/ux", "ux/ui", "ios", "android", "flutter", "react", "nodejs",
+            "golang", "python", "c++", ".net", "cloud engineer", "cybersecurity",
+            "it support", "helpdesk", "lập trình", "kỹ sư phần mềm", "dữ liệu", "kiểm thử"
+        ];
+
         // =========================================================================
         // 3. STATE MANAGEMENT
         // =========================================================================
-        const STORAGE_KEY = "vn_finance_radar_state_v2";
+        const STORAGE_KEY = "vn_finance_radar_state_v3";
 
         let state = {
             jobs: [],
@@ -531,7 +541,7 @@
             searchQuery: "",
             statusTab: "UNREAD",
             antiSalesActive: true,
-            negativeKeywords: ["Sales", "RM", "Broker", "Môi giới", "Quan hệ khách hàng", "Telesales", "Bảo hiểm", "Huy động vốn"],
+            negativeKeywords: ["Telesales", "Broker", "Môi giới", "Quan hệ khách hàng", "RM ", "Bảo hiểm", "Huy động vốn", "Bán hàng"],
             savedIds: [],
             appliedIds: [],
             hiddenIds: [],
@@ -624,6 +634,10 @@
         }
 
         function isBlockedByAntiSales(job) {
+            const titleLower = (job.title || "").toLowerCase();
+            // Always drop Tech / Dev / Data roles
+            if (TECH_DATA_BLOCKLIST.some(tk => titleLower.includes(tk))) return true;
+
             if (!state.antiSalesActive) return false;
             if (job.isSalesTrap) return true;
             const text = `${job.title} ${job.fullJd} ${(job.aiSummary || []).join(" ")}`.toLowerCase();
