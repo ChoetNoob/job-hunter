@@ -151,10 +151,37 @@ VIETNAMWORKS_QUERIES = [
 ]
 
 # Strictly require Intern / Trainee / Fresher markers in the job title
-INTERN_REQUIRED_KEYWORDS = [
-    "intern", "internship", "trainee", "fresh", "graduate",
-    "u-fresh", "apprentice", "co-op", "coop",
-    "thực tập", "thực tập sinh", "tập sự", "tts"
+INTERN_REQUIRED_PATTERNS = [
+    re.compile(r"\bintern(ship|s)?\b", re.I),
+    re.compile(r"\btrainee\b", re.I),
+    re.compile(r"\bfresh(er| graduate)?\b", re.I),
+    re.compile(r"\bu-?fresh\b", re.I),
+    re.compile(r"\bapprentice\b", re.I),
+    re.compile(r"\bco-?op\b", re.I),
+    re.compile(r"\btts\b", re.I),
+    re.compile(r"thực tập", re.I),
+    re.compile(r"tập sự", re.I),
+]
+
+# Reject any senior/experienced leadership titles using word boundaries (won't block "Future Leaders Trainee")
+SENIOR_EXCLUDE_PATTERNS = [
+    re.compile(r"\bsenior\b", re.I),
+    re.compile(r"\bsr\.?\b", re.I),
+    re.compile(r"\bmanager\b", re.I),
+    re.compile(r"\bdirector\b", re.I),
+    re.compile(r"\bhead of\b", re.I),
+    re.compile(r"\bteam lead\b", re.I),
+    re.compile(r"\btech lead\b", re.I),
+    re.compile(r"\blead\b", re.I),
+    re.compile(r"\bsupervisor\b", re.I),
+    re.compile(r"\bchief\b", re.I),
+    re.compile(r"\bvp\b", re.I),
+    re.compile(r"\bvice president\b", re.I),
+    re.compile(r"\bprincipal\b", re.I),
+    re.compile(r"trưởng phòng", re.I),
+    re.compile(r"trưởng nhóm", re.I),
+    re.compile(r"quản lý", re.I),
+    re.compile(r"giám đốc", re.I),
 ]
 
 # Reject any senior/experienced leadership titles even if combined with other terms
@@ -293,9 +320,21 @@ def send_telegram_alert(job: dict):
 
 def has_valid_job_title(title: str) -> bool:
     """Strictly ensures the role is an Intern / Trainee / Fresher position only."""
-    t = (title or "").strip().lower()
+    t = (title or "").strip()
     if len(t) < 4 or len(t) > 160:
         return False
+    if any(rx.search(t) for rx in SENIOR_EXCLUDE_PATTERNS):
+        return False
+    return any(rx.search(t) for rx in INTERN_REQUIRED_PATTERNS)
+
+
+def is_tech_or_data_role(title: str) -> bool:
+    """Filters out software engineering, IT infrastructure, and pure data engineering roles."""
+    t = (title or "").strip().lower()
+    for kw in TECH_DATA_EXCLUDE_KEYWORDS:
+        if re.search(rf"\b{re.escape(kw.strip())}\b", t):
+            return True
+    return False
     if any(s in t for s in SENIOR_EXCLUDE_KEYWORDS):
         return False
     return any(kw in t for kw in INTERN_REQUIRED_KEYWORDS)
@@ -479,44 +518,55 @@ def fetch_workday_job_detail(api_list_url: str, ext_path: str) -> dict:
 
 
 def scrape_workday_direct() -> tuple[list, set]:
-    """Polls official Workday CXS JSON APIs directly and fetches real JD details."""
+    """Polls official Workday CXS JSON APIs directly across Vietnam, HCMC & Hanoi queries."""
     results = []
     healthy_companies = set()
+    seen_paths = set()
+
     for ep in WORKDAY_ENDPOINTS:
-        try:
-            payload = {"appliedFacets": {}, "limit": 50, "offset": 0, "searchText": "Vietnam"}
-            resp = requests.post(
-                ep["url"],
-                json=payload,
-                headers={**HEADERS, "Content-Type": "application/json"},
-                timeout=12
-            )
-            if resp.status_code != 200:
-                continue
-            healthy_companies.add(ep["company"])
-            postings = resp.json().get("jobPostings", [])
-            for p in postings:
-                title = p.get("title", "").strip()
-                loc = p.get("locationsText", "Vietnam")
-                ext_path = p.get("externalPath", "")
-                if not title or not ext_path or not is_vietnam_location(loc, title, ""):
+        for search_loc in ["Vietnam", "Ho Chi Minh", "Hanoi"]:
+            try:
+                payload = {"appliedFacets": {}, "limit": 50, "offset": 0, "searchText": search_loc}
+                resp = requests.post(
+                    ep["url"],
+                    json=payload,
+                    headers={**HEADERS, "Content-Type": "application/json"},
+                    timeout=12
+                )
+                if resp.status_code != 200:
                     continue
-                detail = fetch_workday_job_detail(ep["url"], ext_path) if has_valid_job_title(title) else {}
-                final_loc = detail.get("location") or loc
-                results.append({
-                    "title": title,
-                    "company": ep["company"],
-                    "tier": ep["tier"],
-                    "location": final_loc,
-                    "applyUrl": ep["base"] + ext_path,
-                    "postedAt": detail.get("postedOn", ""),
-                    "sourceType": "OFFICIAL",
-                    "sourceName": "Official Workday ATS",
-                    "description": detail.get("description") or f"Official Workday requisition at {ep['company']} ({final_loc})."
-                })
-        except Exception as e:
-            print(f"[WARN] Workday {ep['company']} skipped: {e}")
-    print(f"[INFO] Workday Direct ATS returned {len(results)} raw VN roles across {len(healthy_companies)} healthy boards.")
+                healthy_companies.add(ep["company"])
+                postings = resp.json().get("jobPostings", [])
+                for p in postings:
+                    title = p.get("title", "").strip()
+                    loc = p.get("locationsText", "Vietnam")
+                    ext_path = p.get("externalPath", "")
+                    unique_key = f"{ep['url']}::{ext_path}"
+                    if not title or not ext_path or unique_key in seen_paths:
+                        continue
+                    seen_paths.add(unique_key)
+
+                    if not is_vietnam_location(loc, title, ""):
+                        continue
+                    if not has_valid_job_title(title) or is_tech_or_data_role(title):
+                        continue
+
+                    detail = fetch_workday_job_detail(ep["url"], ext_path)
+                    final_loc = detail.get("location") or loc
+                    results.append({
+                        "title": title,
+                        "company": ep["company"],
+                        "tier": ep["tier"],
+                        "location": final_loc,
+                        "applyUrl": ep["base"] + ext_path,
+                        "postedAt": detail.get("postedOn", ""),
+                        "sourceType": "OFFICIAL",
+                        "sourceName": "Official Workday ATS",
+                        "description": detail.get("description") or f"Official Workday requisition at {ep['company']} ({final_loc})."
+                    })
+            except Exception as e:
+                print(f"[WARN] Workday {ep['company']} ({search_loc}) skipped: {e}")
+    print(f"[INFO] Workday Direct ATS returned {len(results)} VN intern roles across {len(healthy_companies)} healthy boards.")
     return results, healthy_companies
 
 
