@@ -1,79 +1,25 @@
 {
-  "lastUpdated": "2026-11-28T15:08:43.819622+00:00",
-  "newThisRun": 0,
-  "blockedThisRun": 19,
+  "lastUpdated": "2026-11-28T15:33:32.574904+00:00",
+  "newThisRun": 47,
+  "blockedThisRun": 96,
   "portalsMonitored": 105,
   "jobs": [
     {
-      "id": "VN-AA3C5F",
-      "title": "Financial Statement Audit",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lVVJXUnNENWxHcm1MS1ctMkxWYWFWS0pwcXZacXFrWUFMaHRDZ3JmcWRTaVd4YzZ6UU4wa19Sc2txWHlBLS16RW5OQUgybGwtUHpfeFd0Y2xjTVJfR1dwalplODd1V19ua1NmMzFtRm12NkxlMy1n?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Financial Statement Audit opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Financial Statement Audit - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-191BD3",
-      "title": "Audit | KPMG in Vietnam",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mSHNhQWpKQ1NKaVIxVUpJeV9Db3QxY2ttMUFNZkF0OUFacFEtNUotSjEwMEhYcE9haFFWQ3pFTXdVSGdIWXZlbXV2ZE1ZWHZJQmw0NQ?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Audit | KPMG in Vietnam opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Audit | KPMG in Vietnam - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-40A507",
-      "title": "Product Management Analyst",
-      "company": "Shopee Việt Nam",
+      "id": "VN-68BF39",
+      "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
+      "company": "Grab Vietnam",
       "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T15:33:32.574904+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
       "minutesAgo": 1,
       "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55eHRMcTlLZUpoN21NY0RsYTBCdzU0THU2M29QaDliNzlxcm9RQXFRdW1lMnZ1ZkRoa2R1cUxVa2FJb3h5TWE1LUtJZGk0R0VfcF8ySWVmYy02R0dw?oc=5",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163603419",
       "poster": null,
       "aiSummary": [
-        "Verified Product Management Analyst opening at Shopee Việt Nam in Vietnam.",
+        "Verified Assistant Marketing Manager - Mobility Expansion, Vietnam opening at Grab Vietnam in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -82,25 +28,25 @@
         "Excel & Financial Analysis",
         "English Proficiency"
       ],
-      "fullJd": "Indexed directly from official corporate career portal: Product Management Analyst - AI Implementation - Product Management - Manila - Shopee Tuyển Dụng - Shopee Việt Nam",
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
       "isSalesTrap": false
     },
     {
-      "id": "VN-500BE7",
-      "title": "Product Manager Intern — AI Commerce (Spring 2027)",
-      "company": "Shopee Việt Nam",
+      "id": "VN-E4F3FE",
+      "title": "Senior Associate, Business Development - eCommerce",
+      "company": "Grab Vietnam",
       "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T15:33:32.574904+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
       "minutesAgo": 1,
       "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1leHE1bG92OUFPUzJER0V2d3dsZXVHN3JKamJXT2tUZTdUSGg1UTNxY0F6aWlIb0pvMXJBamFIRHlUQWZYVWxSeFFXZHE3Z05CX25NR2dWQ2trT2RC?oc=5",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162451524",
       "poster": null,
       "aiSummary": [
-        "Verified Product Manager Intern — AI Commerce (Spring 2027) opening at Shopee Việt Nam in Vietnam.",
+        "Verified Senior Associate, Business Development - eCommerce opening at Grab Vietnam in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -109,25 +55,25 @@
         "Excel & Financial Analysis",
         "English Proficiency"
       ],
-      "fullJd": "Indexed directly from official corporate career portal: Product Manager Intern — AI Commerce (Spring 2027) - Product Management - Singapore - Shopee Tuyển Dụng - Shopee Việt Nam",
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
       "isSalesTrap": false
     },
     {
-      "id": "VN-F30A8C",
-      "title": "Strategy & Growth Executive",
-      "company": "Shopee Việt Nam",
+      "id": "VN-6BB4EB",
+      "title": "Associate, Business Development - eCommerce",
+      "company": "Grab Vietnam",
       "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T15:33:32.574904+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
       "minutesAgo": 1,
       "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcmQ4bFFLSy1TVC1RazFLVzVpZFBvVFZwd2lFb1MyLXJ1SGxRSl81bVB6WXpxZElFV3ZMVGx0UVZUeFhWSDY5NUJ3dHNsRUhCdmFLaDhOZ2lQdkxF?oc=5",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162448536",
       "poster": null,
       "aiSummary": [
-        "Verified Strategy & Growth Executive opening at Shopee Việt Nam in Vietnam.",
+        "Verified Associate, Business Development - eCommerce opening at Grab Vietnam in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -136,25 +82,25 @@
         "Excel & Financial Analysis",
         "English Proficiency"
       ],
-      "fullJd": "Indexed directly from official corporate career portal: Strategy & Growth Executive - Instant Mart, Revenue & New Business - Shopee Việt Nam",
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
       "isSalesTrap": false
     },
     {
-      "id": "VN-C87ACA",
-      "title": "AI Chatbot Product Manager Intern",
-      "company": "Shopee Việt Nam",
+      "id": "VN-ACFCF8",
+      "title": "Account Management Associate, GrabMart",
+      "company": "Grab Vietnam",
       "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T14:35:16.771773+00:00",
-      "discoveredAt": "2026-11-28T14:35:16.771773+00:00",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T15:33:32.574904+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
       "minutesAgo": 1,
       "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UGJlUXVRRDFDdm1yOE1aanZNdl9LX2dfY29tZXpjMU95VlNFbXJsdUtwbFNYSzJIUUQwSDNHMTZDQ21sdU9qcHJnUmwxbVo2eC1hM2NoR0dqNGFU?oc=5",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162450929",
       "poster": null,
       "aiSummary": [
-        "Verified AI Chatbot Product Manager Intern opening at Shopee Việt Nam in Vietnam.",
+        "Verified Account Management Associate, GrabMart opening at Grab Vietnam in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -163,7 +109,34 @@
         "Excel & Financial Analysis",
         "English Proficiency"
       ],
-      "fullJd": "Indexed directly from official corporate career portal: AI Chatbot Product Manager Intern - Product Management - Singapore - Shopee Tuyển Dụng - Shopee Việt Nam",
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1AF739",
+      "title": "Associate, Business Development - eCommerce",
+      "company": "Grab Vietnam",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T15:33:32.574904+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162219359",
+      "poster": null,
+      "aiSummary": [
+        "Verified Associate, Business Development - eCommerce opening at Grab Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
       "isSalesTrap": false
     },
     {
@@ -248,627 +221,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-EEF3AD",
-      "title": "Senior Consultant | Risk Consulting | HCMC Office Job Details",
-      "company": "EY careers",
-      "tier": "Big4",
-      "category": "RISK_BANKING",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSXVGRnB1THhaOUFjQUg1NkNYcXJTR040Y3BBeWhmNDE5d3YyZ1h5cmhTNnBhUmdrVENDVlF5dHpHQTUyeGFVZnVtOUdiOHBRdF83VUpCNVZiVF90dVZTMG1sYWxNZUZrQzJ3VlB6RWV0UmFtSUlHdzdvT3RpSS1VakkxbG1rSHVibDFvdEV0QzdiWGdwc3J0V1dfV1RCYVdYQVlldjh3?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Senior Consultant | Risk Consulting | HCMC Office Job Details opening at EY careers in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Senior Consultant | Risk Consulting | HCMC Office Job Details - EY careers",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-6D4E81",
-      "title": "GDS Tax",
-      "company": "EY careers",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem4wc053N0N2T2ExS05QRURpYWIwT28zeE55U2ZBcGwxazMtUHVrc01fb1oyZnQ5aUlYeFBucTJWWl9KMzgxa0dUX1Bnb2hEN0M2RmdHc3pZcmtNWGMtSm1yNWEtZ3FMVXRVd0FtYWhtUXhuYUFXU2lncVNXR3NqVHZMVGRkTlR4cW1zYV80aHpJZFlCQkl3?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified GDS Tax opening at EY careers in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: GDS Tax - Payroll Implementation Manager Job Details - EY careers",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-AA970D",
-      "title": "Corporate Tax Services",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10SXc1aU9KZGhiRnJSNk9jMTVBbGJtRFFZeENONS1rN1h6ZkFRUkh6dVRnMXNkNDRVQTVjNWI5OEN6R3BrYnY0bEtNVGRCX1loVW9DQ1g5VXFEQVNtX21CT2NRU3h3V2xLYm5INkZmQ2g?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Corporate Tax Services opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Corporate Tax Services - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-5D3424",
-      "title": "Tax Services | KPMG in Vietnam",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55eHFLbjNxZnl4dWRnc0x1OUxON0VLNzBZaURjbnlJcGR6STF5NFVycUtpZk9STUNwbDRoZnY5Y0JDckpWUWF1dTlHVzJXVk04c1E?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Tax Services | KPMG in Vietnam opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Tax Services | KPMG in Vietnam - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-830C38",
-      "title": "Strengthening tax audits in 2026",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXI3MGl4bHBWWnRsOU5WeG1Md2cxNTQzSXV4eWtKdllRVDc5Rkl3eUFPZDdWa2hIMDlISjFMS015d2FuaVd2bHgxVEJUSWRiQlQyMENXNmNwd0xmNjFpd0JGZlAycDNWSU1JOUVSZ0dIZWY4V0EwZ2VfYjdta2xRNlExMA?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Strengthening tax audits in 2026 opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Strengthening tax audits in 2026 - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-0EC737",
-      "title": "Tax Intern, Global Mobility Services",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDZpT1lTeDZSa0t5MGxuTkd0UlVQSVRscTRDTUVWR3dpaVQ4cU5KaUtFYUpUdFhqVzRGZERPV0VoTDN0bzRIRTk4MUxFV1hrRnZNaEZPT1pQTlRVODhleTVHb2xXQXB3VEJDTnJ4Qi1TMmVQRmRMVVBkMWN3dFRRN0p1S1psV05VME1aTURmMDFmblhkRmZ5VTYwX3lLREt2?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Tax Intern, Global Mobility Services opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Tax Intern, Global Mobility Services - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-36A1CC",
-      "title": "Governance Risk & Compliance | KPMG in Vietnam",
-      "company": "kpmg.com",
-      "tier": "Big4",
-      "category": "RISK_BANKING",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHp3Um9qYVh4bEY0eEpfbVBCZlpVeVRnRWcwVGhOS1k4LW02eEFlUUh3blpTX2pPUFJVUUxSMjhnSGpvYjcxdFRTZkVHcEdCM0huWXo4TE50Sk40bUk2OG9jeXhXQTEtVDZVVVA0ODAyRlJMVVI5MFktZnd5bGVFSmxwT2g4ZGtURHhGUHoxQUlUblQwbGw1ZkVn?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Governance Risk & Compliance | KPMG in Vietnam opening at kpmg.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Governance Risk & Compliance | KPMG in Vietnam - kpmg.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-78578C",
-      "title": "VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026",
-      "company": "Vietcap",
-      "tier": "Top Securities / Fund",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHdlUW5DNHdFVFh0SUF1azdDaE1oLUpabENnS3FfSFJwcmxWNml6a2dBblQwRmV3TTRFSVFDNUlRczFjZEpESUR3bGpTNVN3Zkd0SThtUmx3R01zY0haeExpa1ByZldueFY0Qk5GbHh4dkZheDd4Q0pZd0h2cDNGWlB4ZUxzekhvYXRWb1Z5aTVrWlFDWFhF?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026 opening at Vietcap in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026 - Vietcap",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-419059",
-      "title": "Public Offering of Additional Shares of F88 Investment Joint Stock Company",
-      "company": "Vietcap",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0JYWW1haHhSOUJCaXZaVzF2VllXcTFGVzJzMkNoeFdMZjR3ZmlzVDJfNjJCRW4tV2NzZTNMSzRlSEtqSmgwN1lWU0VyYVkzeEFvcEJ5YWtnTFNsQkdEV1JDWmpUYUh3MC1vNncxeEVRTVZJUzFzXzZaSEpLNXlVRGJoOHBxYkNMdXZXdXpaSnAzZWhqbHUxU0hVSW5lcGtiQmRTeEtidkNZVmlkMlE?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Public Offering of Additional Shares of F88 Investment Joint Stock Company opening at Vietcap in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Public Offering of Additional Shares of F88 Investment Joint Stock Company - Vietcap",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-1869D2",
-      "title": "VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM",
-      "company": "Vietcap",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2dxTzNDZFJfcm1NMzlWemhIdHpZRkRhc2FQSFkzOTlWTnJZb0MzWkZPeWpIZE9HOVFlYWJDWVdFRkhUWml4NU4yY0xzOXltV0RvVDY4TXZMZGxvUXdDRmMzWGEwYnBFTGhYTWU5OGROS1dVQ0Y2N2xNamZtUjltb0Q2ZW0zRXM?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM opening at Vietcap in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM - Vietcap",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-81B833",
-      "title": "Responsible Investment Report 2024",
-      "company": "dragoncapital.com",
-      "tier": "Big Corp",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLWkJ5anZsR3NlaWJkQU1JWHRqR2J5Rm5qVmxMdzhsM3JGT1VDdVpOb0tJbTVDWnBRbVN4R25IZXhCNW9nSy1UdzFpUmxvUjgwdk9QRUF1UC12TEdQRlNWNXVsaDQwVU1vNGM1amRJblpQWVU?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Responsible Investment Report 2024 opening at dragoncapital.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Responsible Investment Report 2024 - dragoncapital.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-6DB25C",
-      "title": "Internship Program",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "MNC_INTERN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBabUhVa2lzVHJhcEs2LVQzMm5KVzNqTWxMcEZBdUdGSnBQWGJyS0YxRWUxdmpRX0hpMm94UHV2dEpTMGoxNjk1TmNKUDdrUFpCSTU0VGgwbnRnR19rT2p2Rw?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Internship Program opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Internship Program - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-FA67BE",
-      "title": "Sector Analyst",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUTFhcF9PcF9lWTFxeXRzQXhaMHNfUnp0TWNzLWhkZ0pYaUZ6amRxdzNlVy1XUUl0aFpMUnc0emlneDJUQmF5QWVsSkk0QXByelZvclZIM2ZNaE0?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Sector Analyst opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Sector Analyst - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-5EBF5B",
-      "title": "Accounting Manager _ VinaLiving",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuWENVQ1pkbDktWDg4RW9SVU5Id1IzN25FTF9QLXItR3Rpal9HQ2xlMXBScWhrSk0tNnBGM2R6X1p2bDBYZDlocWZqVkZ3bXk5dUYtanZwOEoxZ2VfSVlsLVh2MGI0b0ZQN3lMaG5wallKUQ?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Accounting Manager _ VinaLiving opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Accounting Manager _ VinaLiving - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-78C575",
-      "title": "Vietnam's Leading Investment and Wealth Management Group",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5MamZSUmZxMXVrZGFHMklhdEhLYl83NmlKRm9WSlplX2NDRFNiTzdHMkdVZ0JvVU40dGZGOA?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Vietnam's Leading Investment and Wealth Management Group opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Vietnam's Leading Investment and Wealth Management Group - VinaCapital - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-B6160C",
-      "title": "Systematic Investment Program (VinaSIP)",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmVFcyZ01rUkVUaWlnZFFuaUJTMF9rQXV0UWdWS252RUhSandnSFlqRHhjcy1DU2JqUWJ5dHFZZUJlWXNKQW05bnIxcWc0MFBIdGRfVUZwZ1NEcXZ4VS1adUlraw?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Systematic Investment Program (VinaSIP) opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Systematic Investment Program (VinaSIP) - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-61D0D3",
-      "title": "Personal Finance",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50d3lWMk54d1d6RjllTXdSTU0xNTRCVnpwdDBHS0tHVFFCdlpPcmQtQ3gwYk90ZklrSmdnVGY5UmFtSDN0WTBtSnNmcEJwMUY4T0dyMDlnWTFwbDRyVHFQc0tFUUpmakRhSFU2MUIyYw?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Personal Finance opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Personal Finance - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-90D76B",
-      "title": "VinaCapital Investment Portfolio Services",
-      "company": "VinaCapital",
-      "tier": "Top Securities / Fund",
-      "category": "IB_FUNDS",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE1vUUl5RFgwdTJCRi05QXlmWnpoZDVZektfR1daZERWZFl0NEVtWmwwcGFoUjk1QmdPejRhQ2FVVFJKVmtMYkxxNk9sRlp0TmNMSEhRdHhyMVdIZjR5eXBUOEFldGdQeTBNNkp4QWxjN3FsSlFRbmR3b0JadkxULW5CU0oyeElTTzJQc3A3eG5YRnV2Tk1UUQ?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified VinaCapital Investment Portfolio Services opening at VinaCapital in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: VinaCapital Investment Portfolio Services - VinaCapital",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-9063BD",
-      "title": "Data Scientist",
-      "company": "Shopee Việt Nam",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tbXNaM1JzVEtyYklncldLdy0tMHFPZ2pZcFdWd0VCaFBIalpsR0VmdXRfWXhINUdrRk9LdWJtSXRLVzRVUFRMUUlkZXMwdkczcEM0Qi1R?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Data Scientist opening at Shopee Việt Nam in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Data Scientist - BI & Planning, Shopee - Shopee Việt Nam",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-7E5FE5",
-      "title": "Research Analyst",
-      "company": "Shopee Việt Nam",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kRVREM2Myd2FIcllNZ2F5d2M5ZFZWenBRMTNjNzE0STNPOGZ5dUpMMm16ZzI0RmdQNkNaQzZERWxYWmVVdnUwR2lyR20yMmlrMzFsd0xjbVh2Y0xB?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Research Analyst opening at Shopee Việt Nam in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Research Analyst - Business Intelligence and Data Analytics - Singapore - Shopee Tuyển Dụng - Shopee Việt Nam",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-9899E5",
-      "title": "Expert, Accounting (50000170) Job Details",
-      "company": "techcombankjobs.com",
-      "tier": "Big Corp",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORnpwY2RxbWNTeTAzU0hmX0lnd2xPajdSRnBKN3psOHZ2YWJ4S252Q1Mwdnh6Y20zVjNQeWV3WUEtNTNJMlNMMlBldG1WZmhfNkV6eFVtUWlpS2RCS1lBb3B3dkppcVVwdFlQd21sMVI2bnZtTk9Td0xCcEh0bHBxRWo5Tkhya29OM0dwZFhhbDN2OGpoOTBV?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Expert, Accounting (50000170) Job Details opening at techcombankjobs.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Expert, Accounting (50000170) Job Details - techcombankjobs.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-54829B",
-      "title": "Director, Fraud Risk Management (40000779) Job Details",
-      "company": "techcombankjobs.com",
-      "tier": "Big Corp",
-      "category": "RISK_BANKING",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejFMZU8xM1BfbzlrcXc4ek1GbnVOUmQxelN3Zl9Jc0o5blFzODl2NlpuOGY0TFpzbmtSM2JvaHJNbm04TTNGejAxLThPNFdyWnByQTR0ZkRFOXdkcGlLM2QzN3Zudk1ubjk3eUhZYS1Vd0U4LVZRdE41RnNUdElOOHJzZXEwdmd0TGNwdW1xOHdFendEd2N3bDItNExaOG53SkNtaUhVd3A?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Director, Fraud Risk Management (40000779) Job Details opening at techcombankjobs.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Director, Fraud Risk Management (40000779) Job Details - techcombankjobs.com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-AD55E8",
-      "title": "Senior Officer, Data Translator (50000281) Job Details",
-      "company": "techcombankjobs.com",
-      "tier": "Big Corp",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-28T13:48:40.915587+00:00",
-      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
-      "minutesAgo": 1,
-      "sourceType": "OFFICIAL",
-      "sourceName": "Official Career Index",
-      "applyUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFNWLUhkWDdELVoyZEdTdWFGa2E2TjNTWDByV0pGSkI5NXhZTnpqanowT1psMWxpMlhLSWlwU25iZmNZRmpKSmpUOGJocDJJR3hrNndJQzBFNm8td2lSdlVrRVRZeF9lNkFOT09VTEh5VnRDTUN1NW1pdS1Rdy1nVkRCaDUxWTI2ZUZhS3JhZEpzNGswRlMyMXRoNnpmNWNEX3diTndfNUI?oc=5",
-      "poster": null,
-      "aiSummary": [
-        "Verified Senior Officer, Data Translator (50000281) Job Details opening at techcombankjobs.com in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Indexed directly from official corporate career portal: Senior Officer, Data Translator (50000281) Job Details - techcombankjobs.com",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-EF7060",
       "title": "Analyst, Wealth Operations",
       "company": "Manulife",
@@ -938,33 +290,6 @@
       "poster": null,
       "aiSummary": [
         "Verified Senior Financial Advisory Consultant opening at Forvis Mazars in Vietnam in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-B7D557",
-      "title": "[HN] GĐ Cao cấp Quan hệ KHDNL & Đầu tư",
-      "company": "TPBank",
-      "tier": "Big Corp",
-      "category": "IB_FUNDS",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-28T00:57:10.403379+00:00",
-      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn / Indeed VN",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491815431",
-      "poster": null,
-      "aiSummary": [
-        "Verified [HN] GĐ Cao cấp Quan hệ KHDNL & Đầu tư opening at TPBank in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -1058,33 +383,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-575BDC",
-      "title": "Senior Associate - Transaction Services (Financial Due Diligence)",
-      "company": "PwC Vietnam",
-      "tier": "Big4",
-      "category": "AUDIT",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-28T00:57:10.403379+00:00",
-      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn / Indeed VN",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487457196",
-      "poster": null,
-      "aiSummary": [
-        "Verified Senior Associate - Transaction Services (Financial Due Diligence) opening at PwC Vietnam in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-574449",
       "title": "Chuyên viên Nguồn vốn",
       "company": "Saigon - Hanoi Securities JSC (SHS)",
@@ -1127,33 +425,6 @@
       "poster": null,
       "aiSummary": [
         "Verified SR&T Consultant/Senior Consultant, M&A (Commercial Due Diligence) opening at Deloitte in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-29D593",
-      "title": "CVCC Phân tích tài chính (Phòng Quan hệ nhà đầu tư)",
-      "company": "ACCA Careers",
-      "tier": "Big Corp",
-      "category": "IB_FUNDS",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-28T00:57:10.403379+00:00",
-      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn / Indeed VN",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486847875",
-      "poster": null,
-      "aiSummary": [
-        "Verified CVCC Phân tích tài chính (Phòng Quan hệ nhà đầu tư) opening at ACCA Careers in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -2111,33 +1382,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-4A1AB8",
-      "title": "[LAZTAR] Product Engineering Experience Program 2026 (Quality Assurance)",
-      "company": "LAZTAR",
-      "tier": "Big Corp",
-      "category": "AUDIT",
-      "location": "Vietnam",
-      "postedAt": "2026-11-27T18:27:21.302977+00:00",
-      "discoveredAt": "2026-11-27T18:27:21.302977+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn / Indeed VN",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489018994",
-      "poster": null,
-      "aiSummary": [
-        "Verified [LAZTAR] Product Engineering Experience Program 2026 (Quality Assurance) opening at LAZTAR in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-175D37",
       "title": "Thực tập sinh Kế toán",
       "company": "NOVAON GROUP CAREER",
@@ -3023,32 +2267,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-EB073D",
-      "title": "VALUATION & ADVISORY SERVICES INTERN",
-      "company": "CBRE Vietnam",
-      "tier": "Big Corp",
-      "category": "IB_FUNDS",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-27T17:49:19.819955+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495091209",
-      "poster": null,
-      "aiSummary": [
-        "Verified VALUATION & ADVISORY SERVICES INTERN opening at CBRE Vietnam in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Official posting for VALUATION & ADVISORY SERVICES INTERN at CBRE Vietnam.",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-43148A",
       "title": "[SSIAM] Fund Operations Intern",
       "company": "SSI Securities Corporation",
@@ -3205,32 +2423,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-6ABB92",
-      "title": "Chuyên gia Kế hoạch & Tối ưu Kinh doanh",
-      "company": "One Mount",
-      "tier": "Big Corp",
-      "category": "CORP_FIN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-27T17:49:19.819955+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495088119",
-      "poster": null,
-      "aiSummary": [
-        "Verified Chuyên gia Kế hoạch & Tối ưu Kinh doanh opening at One Mount in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Official posting for Chuyên gia Kế hoạch & Tối ưu Kinh doanh at One Mount.",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-C86587",
       "title": "Semiconductor Business Analyst",
       "company": "Hitachi Digital Services",
@@ -3280,32 +2472,6 @@
         "English Proficiency"
       ],
       "fullJd": "Official posting for KẾ TOÁN TỔNG HỢP DỰ ÁN at TBS Land.",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-7FCDC0",
-      "title": "Finance Supervisor (FP&A)",
-      "company": "Markus Agency",
-      "tier": "Big Corp",
-      "category": "CORP_FIN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-27T17:49:19.819955+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495085614",
-      "poster": null,
-      "aiSummary": [
-        "Verified Finance Supervisor (FP&A) opening at Markus Agency in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Official posting for Finance Supervisor (FP&A) at Markus Agency.",
       "isSalesTrap": false
     },
     {
@@ -4011,6 +3177,222 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-EE08F7",
+      "title": "Business Analyst Intern",
+      "company": "Open Asia Group",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-27T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=19a3fa0ec6390d4e",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst Intern opening at Open Asia Group in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "JOB TITLE: Business Analyst Intern\n\n**Company** : STS\n\n**Working Partners** : Internal\n\n**Deadline** : 31-01-2027\n\n**Level** : Intern/ Trainee\n\n**Location** : Ha Noi\n\n**Number of Headcount** : 2\n\n**Number of direct reports** : 2\n\nJOB DESCRIPTION\n\n* Tham gia tìm hiểu nghiệp vụ, thu thập và phân tích yêu cầu từ khách hàng/PM\n* Hỗ trợ viết tài liệu BA: BRD, FRD, Use Case, User Story\n* Phối hợp với team Dev/Test để làm rõ yêu cầu và hỗ trợ triển khai\n* Hỗ trợ check test case theo yêu cầu.\n* Tham gia họp dự án, ghi nhận và tổng hợp thông tin\n* Học quy trình phát triển phần mềm và vai trò BA trong dự án thực tế\n\nJOB REQUIREMENT\n\n* Sinh viên **mới ra trường hoặc sắp tốt nghiệp** các ngành: CNTT, Hệ thống thông tin, Kinh tế, QTKD hoặc liên quan\n  \n\n* **Không yêu cầu kinh nghiệm** – sẽ được đào tạo\n* Tư duy logic, cẩn thận, có khả năng phân tích và tổng hợp thông tin\n* Kỹ năng giao tiếp, làm việc nhóm tốt\n* Có thể làm việc **fulltime ( tối thiểu 4 ngày/tuần)**\n\nWHAT WE OFFER\n\n* **Trợ cấp thực tập: 3.000.000 VNĐ/tháng**\n* Được đào tạo bài bản về **Business Analyst** trong dự án thực tế\n* Môi trường làm việc trẻ trung, hỗ trợ nhiệt tình\n* Nâng cao kỹ năng nghiệp vụ & định hướng nghề nghiệp rõ ràng\n\n  \n\nABOUT US\n\nAt STS, our dedicated and experienced management and technology professionals serve clients in local markets to realize their key business aspirations and solve their most pressing business problems. We are strategically positioned to offer a full range of services and solutions, including Consultant, Technology Services and Sofware Solutions. STS has in fact had operations in Vietnam since 2002.\n  \n  \nIn 2008, STS joined Openasia Group and acquired VTAL, the distributor for telecommunication equipment and solution. Both companies were very successful and respected in their own right. In response to dynamic local market demand for the application and adaptation of international best practice management and technology, for local market conditions, Openasia combined STS with VTAL.\n  \n  \nSTS has a strong presence in Vietnam with offices in Hanoi and Ho Chi Minh City. We employ more than a 40 consultants, with rich IT knowledge and deep experience in a range of industries and service/solution areas.\n\nLevel\n\nIntern/ Trainee\n\nTYPE\n\nInternship\n\nCAREER\n\nIT\n\nDeadline\n\n31-01-2027",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B022F8",
+      "title": "Procurement Intern",
+      "company": "ABB",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-27T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=281fd78b0c5c31c5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Procurement Intern opening at ABB in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "At **ABB**, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world.\n\n**This position reports to:**\n\nP&L Business Partner\n\n\\_\\_\n\n**Your role and responsibilities**  \n  \nIn this role, you will have the opportunity to gain vocational experience through a temporary work placement. Each day, you will acquire knowledge by performing tasks as directed. You will also showcase your expertise by supporting ABB’s operations and enhancing personal education/employment opportunities.  \n  \nThe work model for the role is: hybrid  \n  \nThis role is contributing to the Indirect Material & Services (IM&S) Procurement in Hanoi, Vietnam. Main stakeholders are IM&S purchasers.  \n  \nYou will be mainly accountable for:\n\n* Collaborating with various teams to support ABB’s operations, ensuring effective coordination and successful project completion within the defined timelines.\n* Utilizing understanding of customers' needs and ABB’s solutions to determine effective solutions for customers, ensuring successful project outcomes aligned with customer requirements.\n* Participating in team meetings, brainstorming sessions, and other collaborative efforts.\n* Seeking feedback and guidance from manager and team members to improve performance and skills.\n* Providing documentation related support including but not limit to contract related document drafting, 1st line reviewing, printing, signature processing, courier managing & other supporting activities as trained and assigned.\n\n*Our team dynamics*\n\nYou will join a dynamic, talented, high performing team, where you will be able to thrive.\n\n**Qualifications for the role**\n\n* You are **immersed in**, **engaged with**, and **highly skilled in** using **strategic sourcing methodologies, supplier relationship management tools, and procurement analytics platforms**, with a strong understanding of the **Indirect Materials & Services (IM&S) procurement** market. You **enjoy working with** cross-functional teams to drive value through cost optimization and supplier innovation.\n* Working as **IM&S Procurement intern** you should be with good communication & commercial analysis skill.\n* Possess good knowledge of Trade & Transportation and Logistics is an additional advantage.\n* The position required good communication skill in English & profficiency in MS Office.\n\nBuilding a cleaner, smarter",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-AB3742",
+      "title": "Business Analyst (Middle/Senior, 3+YOE, Good ENG)",
+      "company": "FPT Software",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-27T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495054814",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst (Middle/Senior, 3+YOE, Good ENG) opening at FPT Software in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B03D9B",
+      "title": "Senior Business Analyst | 3 YoE + EN good",
+      "company": "FPT Software",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-27T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495069292",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Business Analyst | 3 YoE + EN good opening at FPT Software in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B4D18D",
+      "title": "SEO Intern",
+      "company": "Công Ty TNHH Artemis Digital Việt Nam",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-26T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=fb2759097b42887c",
+      "poster": null,
+      "aiSummary": [
+        "Verified SEO Intern opening at Công Ty TNHH Artemis Digital Việt Nam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Assist in conducting keyword research and competitive analysis to identify SEO opportunities.\n* Support the implementation of on-page and off-page SEO strategies, including content optimization, link building, and technical SEO improvements.\n* Help monitor and report on website performance and SEO metrics using tools like Google Analytics 4 and Google Search Console.\n* Collaborate with the content team to ensure SEO best practices are integrated into content creation and marketing strategies.\n* Participate in SEO audits and contribute to recommendations for optimizing website structure, content and user experience.\n* Stay updated with the latest SEO trends, algorithms, and best practices to suggest improvements and innovations.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Opportunity to advance to a full-time position.\n* Collaborative and open working culture.\n* Opportunity to work with a growing, talented, and driven startup team.\n* Opportunities for growth as the company expands.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Currently pursuing a degree in Marketing, Communications, Information Technology, or a related field.\n* Good English proficiency\n* A strong interest in SEO and digital marketing, with a desire to learn and grow in this field.\n* Basic understanding of SEO principles, techniques, and tools is preferred.\n* Excellent analytical, organizational and communication skills.\n* Excellent written and verbal communication skills\n* Ability to work independently and as part of a team in a fast-paced environment.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing,Sáng Tạo Nội Dung\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-21192B",
+      "title": "Thực tập sinh Business Analyst",
+      "company": "Công ty Cổ phần Công nghệ Quốc tế MH Solution",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-26T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=f6f364bf3f179899",
+      "poster": null,
+      "aiSummary": [
+        "Verified Thực tập sinh Business Analyst opening at Công ty Cổ phần Công nghệ Quốc tế MH Solution in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Đến 1 triệu VNĐ)\n\n* Hỗ trợ tiếp nhận và thu thập yêu cầu từ khách hàng, người sử dụng.\n* Hỗ trợ phân tích các nghiệp vụ, chi tiết hóa yêu cầu và mô hình hóa vào việc xây dựng các giải pháp phần mềm, chuyển thành tài liệu phân tích thiết kế đề xuất giải pháp và đàm phán với khách hàng.\n* Hỗ trợ đội QA/Tech trong việc kiểm thử tính phù hợp của ứng dụng (demo).\n* Trao đổi với khách hàng để làm rõ thông tin, yêu cầu kinh doanh.\n* Đánh giá các quy trình, dự đoán các yêu cầu, phát hiện các lĩnh vực cần cải tiến, phát triển và thực hiện các giải pháp.\n* Tham gia Dự án: học cách quản lý dự án, mỗi dự án sẽ có đặc thù triển khai khác nhau. Tham gia phát triển các ứng dụng phần mềm.\n* Báo cáo: Viết báo cáo về các vấn đề gặp phải và gửi lên quản lý, người hướng dẫn trực tiếp.\n* Hỗ trợ xây dựng, mô hình hóa các dữ liệu thu nhận vào dự án cụ thể.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Được trải nghiệm môi trường làm việc trong các lĩnh vực hot của ngành CNTT như AI, Big Data, Digital Transformation.\n* Làm việc với hệ thống dữ liệu lớn với nhiều lĩnh vực khác nhau, tham gia các chương trình đào tạo trước khi bắt đầu công việc và trong quá trình làm việc theo yêu cầu công việc.\n* Trực tiếp tham gia vào các dự án B2B của MH Solution.\n* Có cơ hội làm việc và học hỏi với những người có chuyên môn sâu về phân tích dữ liệu (Data Analyst), hoặc phân tích kinh doanh Business Analyst, Business Analytics, Trí tuệ nhân tạo (AI), Học máy (Machine Learning), ...\n* Thời gian làm việc linh hoạt phù hợp với lịch học của sinh viên.\n* Nhận bảng xác nhận quá trình thực tập, xác nhận kinh nghiệm làm việc từ Công ty, từ đó tạo các điều kiện thuận lợi cho công việc trong tương lai.\n* Được cung cấp đồ ngủ trưa nhân viên (thảm, gối, chăn).\n* Có nhiều cơ hội thăng thăng tiến lên vị trí cao hơn.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 3, năm cuối hoặc sinh viên mới ra trường của các khối ngành CNTT, Quản trị, Kinh tế hoặc các chuyên ngành liên quan.\n* Có kiến thức cơ bản về B data, AI, Data warehouse.\n* Biết cơ bản về PowerBI hay về lập trình như Python, SQL... là một lợi thế.\n* Biết sử dụng các công cụ phục vụ cho công việc như figma, drawio hoặc Microsoft Visio.\n* Ưu tiên biết về Social Listening và Data Labeling, thành thạo bộ Microsoft Office.\n* Có khả năng đọc hiểu và làm việc với các tài liệu Tiếng Anh.\n* Có laptop cá nhân để chủ động trong công việc.\n* ",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-EA1852",
+      "title": "IT Business Analyst",
+      "company": "Galaxy Technology Services",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-26T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494985464",
+      "poster": null,
+      "aiSummary": [
+        "Verified IT Business Analyst opening at Galaxy Technology Services in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-D64BE5",
+      "title": "Business Analyst (Korean Speaking) (All levels)",
+      "company": "NTT DATA, Inc.",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-26T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467603168",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst (Korean Speaking) (All levels) opening at NTT DATA, Inc. in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-1E7120",
       "title": "Senior Financial Analyst",
       "company": "Intel",
@@ -4026,6 +3408,249 @@
       "poster": null,
       "aiSummary": [
         "Verified Senior Financial Analyst opening at Intel in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-0FE621",
+      "title": "Reverse Logistics Intern",
+      "company": "Công ty TNHH Onpoint",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-25T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=8647479291db6053",
+      "poster": null,
+      "aiSummary": [
+        "Verified Reverse Logistics Intern opening at Công ty TNHH Onpoint in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 4 triệu VNĐ)\n\n* Daily Return Audit: Reconcile \"Returned at\" status between the internal system and WMS to categorize Not Received Returns (NRT), damaged/lost items, and items eligible for resale.\n* Deadline-based Order Filtering: Filter orders according to marketplace deadlines ($D-1 / D / D+1$), prioritizing orders approaching claim expiration.\n* Warehouse (WH) Coordination: Coordinate with warehouses to retrieve evidence (photos, QC videos) and send email requests for supplementation if current evidence fails to meet standards or SLAs.\n* Claim Ticket Creation: Create claim tickets on Shopee and TikTok Seller Centers with complete supporting evidence and clear reasoning.\n* 24-Hour Follow-up: Review responses from chatbots or marketplace platforms, file appeals via forms for unjustified rejections, and close tickets for valid cases.\n* Ticket Tracker Maintenance: Accurately update ticket trackers (status, closing reason, compensation value) for reporting purposes.\n* Process Improvement: Propose process improvements, such as categorizing frequent evidence-related errors by warehouse location.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* **Internship allowance: 3.600.000 gross**\n* Internship certificate\n* Free parking lot\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* 3rd or 4th-year students, or fresh graduates majoring in Logistics/Supply Chain, Economics, Business Administration, E-commerce, or related fields.\n* Proficient in Excel/Google Sheets: filters, VLOOKUP/XLOOKUP, and basic PivotTables.\n* Meticulous, detail-oriented, able to handle a high volume of repetitive tasks, and work well under daily deadline pressure.\n* Clear communication skills via email and chat when working with warehouses and external partners.\n* **Preferred qualifications:** Experience using Shopee/TikTok Seller Center, background in customer service or e-commerce operations, and good English reading comprehension.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-AB70CC",
+      "title": "Account Intern",
+      "company": "Savills",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-25T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=00cf7001a8366f19",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern opening at Savills in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**DEPARTMENT OVERVIEW:**\n\nThe Place team defines, develops, and delivers marketing and placemaking services for all real estate projects in Vietnam. The deliverables also include branding, producing, monitoring marketing content for all real estate projects.\n\n**INTERNS' DUTIES:**\n\n* Translate marketing collateral, such as website content managment, newsletter, articles, press release into English or Vietnamese.\n* Copywriting / drafting initial marketing collateral: social content, newsletters, invitations, leaflets.\n* Prepare marketing collateral for events, and media kits for media briefings.\n* Support marketing material production oversight, including leaflets, posters, flyers, newsletters, e-newsletters, photography, and videography.\n* Support process of doing marketing research, developing proposals, conducting branding workshops.",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-4D276A",
+      "title": "Business Analyst (Korean Speaking) (All levels)",
+      "company": "NTT DATA, Inc.",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-24T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467387567",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst (Korean Speaking) (All levels) opening at NTT DATA, Inc. in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1DAD1F",
+      "title": "Business Analyst (Middle/Senior)",
+      "company": "Amaris Consulting  | Part of Mantu",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-24T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493973407",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst (Middle/Senior) opening at Amaris Consulting  | Part of Mantu in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-933FA6",
+      "title": "[Hanoi] Intern - QSHE",
+      "company": "Gamuda Land (Vietnam)",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-23T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493704188",
+      "poster": null,
+      "aiSummary": [
+        "Verified [Hanoi] Intern - QSHE opening at Gamuda Land (Vietnam) in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1B4084",
+      "title": "Business Development Intern",
+      "company": "công ty cổ phần social elite",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-23T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=f09711532ebee3e9",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Development Intern opening at công ty cổ phần social elite in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Support brand communication and relationship management.\n* Coordinate with internal MCN teams (Planning, Livestream, Account, etc.) to support campaign and livestream execution.\n* Follow up on project progress and assist in handling issues between brands and internal teams.\n* Support pricing, budget, and partnership deal coordination with brands.\n* Assist in tracking campaign performance, preparing reports, and updating market trends in livestream/e-commerce.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Work in a very motivated & open working environment.\n* Participate in company projects\n* Internship allowance.\n* Team Building, Company trip, bonding activities.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Final-year students or fresh graduates in Marketing, Business Administration, Economics, or related fields.\n* Experience working with brands, agencies, or in e-commerce/livestream is a plus.\n* Good communication skills and the ability to work with multiple stakeholders.\n* Proactive, responsible, and attentive to work details and follow-ups.\n* Able to multitask and handle issues in a timely manner.\n* Good English communication skills are an advantage.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Phát Triển Kinh Doanh\n\n  \nĐại Học\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-343CA3",
+      "title": "Project Business Analyst",
+      "company": "LG Electronics R&D Vietnam",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-23T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492399492",
+      "poster": null,
+      "aiSummary": [
+        "Verified Project Business Analyst opening at LG Electronics R&D Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-03EC65",
+      "title": "Intern, Investigations, Diligence and Compliance - Specialist",
+      "company": "Kroll",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-20T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491684856",
+      "poster": null,
+      "aiSummary": [
+        "Verified Intern, Investigations, Diligence and Compliance - Specialist opening at Kroll in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-850C3A",
+      "title": "Business Analyst - VN",
+      "company": "Colonial Surety Company",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-20T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492817319",
+      "poster": null,
+      "aiSummary": [
+        "Verified Business Analyst - VN opening at Colonial Surety Company in Vietnam.",
         "Passed rule-based Anti-Sales & Broker keyword screening.",
         "Review full role scope and requirements on the official application link."
       ],
@@ -4065,6 +3690,168 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-A33E9F",
+      "title": "Thực Tập Sinh Account Executive (AE Intern)",
+      "company": "Công Ty Cổ Phần Thương Mại Và Truyền Thông Key",
+      "tier": "Big4",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-18T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=d30fea8205bd9bdf",
+      "poster": null,
+      "aiSummary": [
+        "Verified Thực Tập Sinh Account Executive (AE Intern) opening at Công Ty Cổ Phần Thương Mại Và Truyền Thông Key in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Hỗ trợ tiếp nhận thông tin, yêu cầu và thắc mắc từ khách hàng.\n* Theo dõi tiến độ thực hiện dự án và phối hợp chặt chẽ với các bộ phận liên quan để triển khai công việc đúng hạn.\n* Địa chỉ: 93/12B Nguyễn Thị Tú, Bình Tân, TP.HCM\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* **Hình thức:** Thực tập trực tiếp tại doanh nghiệp (Không hưởng lương).\n* **Thời gian làm việc:** Thứ 2 – Thứ 6 (8:00 - 17:00) & Thứ 7 (8:00 - 12:00) – Có thể đăng ký buổi làm tuỳ theo lịch học của sinh viên.\n* **Quyền lợi chung:**\n  + Được hướng dẫn và tiếp cận công việc thực tế, tích lũy kinh nghiệm trong môi trường doanh nghiệp.\n  + Được **hỗ trợ xác nhận thực tập**, ký hồ sơ và đóng dấu tròn doanh nghiệp sau khi hoàn thành các yêu cầu thực tập để hoàn thành chương trình học.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Cẩn thận, kỹ năng lắng nghe và giao tiếp tốt.\n* Có khả năng tổ chức công việc và điều phối nhóm.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-54EE4D",
+      "title": "Capacity Management Intern at Air Freight Department",
+      "company": "DHL",
+      "tier": "MNC",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-18T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=30127718f99fc366",
+      "poster": null,
+      "aiSummary": [
+        "Verified Capacity Management Intern at Air Freight Department opening at DHL in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Key Responsibilities**\n\n* Coordinating with other PCM team members to support daily tasks assigned (Plans route, allocate shipments against available capacity under “best cost” – “ best service” concept…)\n\n-Doing tasks in Cargo-Wise (CW1)- DHL specified application, Carrier Booking Flatforms..\n\n* Supporting to maintain internal system (Carrier Surcharges, MTS System..)\n* Follow up with other Teams within AFR Department (Customer service, Operations, Handling @ airport..) to complete shipment tasks\n* Track-Trace shipments following SOP (Service Operation Procedures) agreed with customers, especially for VIP accounts\n* Communicating with AFR Vendors (Carriers) to deal prices as well as space arrangement under Senior person’s guideline\n\n  \n**Key Capabilities**\n\n* Capable to learn new knowledge fast\n* Logical thinking as well as problem solving well, work under pressure\n* “Out-going” and “open-mind” characteristics\n* Fluent English and Excel skills – preferred\n* Junior or Senior students who can work at least 4 days per week",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-E1F82A",
+      "title": "Senior Business Analyst",
+      "company": "Ban Vien Corporation",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-18T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490870639",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Business Analyst opening at Ban Vien Corporation in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-8F4395",
+      "title": "Account Executive/Senior Account Executive",
+      "company": "CÔNG TY TNHH CREASIA",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-17T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=06d63b5486d550a5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Executive/Senior Account Executive opening at CÔNG TY TNHH CREASIA in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Giới thiệu CREASIA**\n\n**CREASIA** là Market Execution Partner, đồng hành cùng các nhãn hàng để chiến thắng trên thị trường thông qua hệ thống thực thi tích hợp ba trụ cột: Brand Engagement, Commercial Execution và Tech & Data.\n\n**Mục tiêu vị trí**\n\nChịu trách nhiệm quản lý khách hàng và dự án marketing execution từ lúc nhận brief đến nghiệm thu; chuyển hóa yêu cầu kinh doanh thành đề xuất có ý tưởng, khả thi về vận hành và hiệu quả về thương mại. Vị trí không thuần hành chính: cần chủ động tư duy giải pháp, xây dựng proposal/deck, phối hợp đa phòng ban và chịu trách nhiệm về chất lượng, tiến độ, ngân sách, trải nghiệm khách hàng.\n\n**Trách nhiệm chính**\n\n**Client Servicing & Brief Management – Quản lý khách hàng và brief (25%)**\n\n* Tiếp nhận, làm rõ mục tiêu, đối tượng, phạm vi, ngân sách, timeline và tiêu chí thành công của brief.\n* Là đầu mối giao tiếp hằng ngày; cập nhật tiến độ, quản lý kỳ vọng, xử lý vấn đề và chủ động đề xuất giải pháp phù hợp.\n\n**Creative Proposal & Pitching – Phát triển đề xuất và ý tưởng (20%)**\n\n* Chuyển hóa brief thành hướng tiếp cận, customer journey, key experience và giải pháp triển khai rõ ràng.\n* Xây dựng proposal/deck có logic; phối hợp Creative, Production, Field, Tech & Data để brainstorming, pitching và hoàn thiện giải pháp theo feedback.\n\n**Project Ownership – Quản lý và thực thi dự án (25%)**\n\n* Lập timeline, checklist và nguồn lực; điều phối Creative, Field Operation, Procurement, Finance, Tech/Data và nhà cung cấp từ chuẩn bị đến nghiệm thu.\n* Quản lý thay đổi, rủi ro và sự cố tại hiện trường; chủ động xử lý hoặc escalate sớm khi ảnh hưởng cam kết.\n\n**Commercial Control & Business Growth – Kiểm soát thương mại và phát triển kinh doanh (20%)**\n\n* Chuẩn bị quotation/costing, kiểm soát ngân sách, chi phí, margin/GP và các thay đổi thương mại trong dự án.\n* Theo dõi billing–acceptance–liquidation đúng hạn; đồng thời nhận diện cơ hội upsell/cross-sell để tạo thêm doanh thu.\n\n**Reporting, Data & Compliance – Báo cáo, dữ liệu và tuân thủ (10%)**\n\n* Theo dõi KPI dự án, chuẩn hóa dữ liệu/hình ảnh và xây dựng báo cáo chính xác, có insight và đề xuất hành động.\n* Bảo đảm hồ sơ/phê duyệt đúng quy trình; thực hiện post-project review, ghi nhận bài học và cải tiến cách làm.\n\n**Yêu cầu ứng viên**\n\n**Kiến thức & Kinh nghiệm**\n\n* **Account Executive: 2–3 năm**; **Sr. Account Executive: 4–5 năm kinh nghiệm** Account/Client Service/Project Management; ưu tiên BTL, activation, trade marketing, retail/POSM hoặc field execution.\n* Có bằ",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-D73478",
+      "title": "Account Intern",
+      "company": "Công ty TNHH Pexple",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-16T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=a726bb3379c69f22",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern opening at Công ty TNHH Pexple in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n**PEXPLE IS HIRING | ACCOUNT INTERN**\n\nVới hơn **7 năm hoạt động trong lĩnh vực Influencer Marketing Agency**, Pexple đồng hành cùng các thương hiệu trong việc xây dựng chiến lược, kết nối Influencers, sáng tạo nội dung và tối ưu hiệu quả truyền thông, doanh số.\n\nHiện tại, Pexple đang tìm kiếm **Account Intern** gia nhập đội ngũ và cùng triển khai những chiến dịch Influencer Marketing sáng tạo.\n\nĐịa điểm: Bình Thạnh, TP.HCM.\n\nThời gian: 09:00 – 18:30 | Thứ 2 – Thứ 6.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Có trợ cấp thực tập.\n* Cơ hội trở thành nhân viên chính thức dựa trên hiệu quả công việc.\n* Được đào tạo, học hỏi và phát triển các kỹ năng chuyên môn về Account Management và Influencer Marketing.\n* Trực tiếp tham gia quy trình triển khai dự án thực tế: tiếp nhận brief, xây dựng proposal, báo giá, phối hợp thực hiện và theo dõi hiệu quả chiến dịch.\n* Cơ hội làm việc với nhiều thương hiệu và khách hàng lớn trong nước và quốc tế.\n* Làm việc trong môi trường trẻ trung, năng động và thân thiện.\n* Tham gia Team Building và các hoạt động nội bộ của công ty.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Đang theo học hoặc có định hướng phát triển trong lĩnh vực Marketing, Advertising, Digital Marketing, Communications hoặc các ngành liên quan.\n* Có kinh nghiệm hoặc từng tham gia các dự án, hoạt động liên quan đến Marketing, Advertising, Digital là một lợi thế.\n* Quan tâm đến lĩnh vực Influencer Marketing, có hiểu biết về Influencers/Celebrities và nhạy bén với xu hướng mạng xã hội.\n* Có khả năng giao tiếp, tương tác và làm việc trực tiếp với khách hàng.\n* Chủ động, cẩn thận, có tinh thần trách nhiệm và khả năng thích nghi với môi trường làm việc có tiến độ nhanh.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Quảng Cáo - Sáng Tạo\n\n  \nĐại Học\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-2C9382",
+      "title": "SOCIAL MEDIA INTERN",
+      "company": "Công Ty TNHH Thương Mại & Dịch Vụ Tổng Hợp Brandi Haus",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-16T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=70b855484cca0a2b",
+      "poster": null,
+      "aiSummary": [
+        "Verified SOCIAL MEDIA INTERN opening at Công Ty TNHH Thương Mại & Dịch Vụ Tổng Hợp Brandi Haus in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Đến 1 triệu VNĐ)\n\n* Hỗ trợ xây dựng **Content Calendar** và triển khai nội dung trên Facebook, Instagram, TikTok.\n* Research **trend, insight, đối thủ** và đề xuất ý tưởng content.\n* Hỗ trợ viết caption, social copy và chuẩn bị brief cho Designer/Video Editor.\n* Hỗ trợ quản lý lịch đăng tải và kiểm tra nội dung trước khi đăng.\n* Theo dõi các chỉ số cơ bản: **Reach, Engagement, Views, Followers...**\n* Hỗ trợ báo cáo và đánh giá hiệu quả nội dung.\n* Phối hợp với team **Content, Design, Media, Account** trong quá trình triển khai dự án.\n* Thực hiện các công việc Social Media khác theo hướng dẫn của team.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Có phụ cấp hỗ trợ 3 - 6 triệu (theo năng lực)\n* Được đào tạo thực tế về **Social Media & Content Marketing**.\n* Tham gia trực tiếp các dự án với nhiều thương hiệu/ngành hàng.\n* Được hướng dẫn bởi team có kinh nghiệm trong môi trường Agency.\n* Có cơ hội phát triển thành **Social Media Executive** sau kỳ Internship.\n* Hỗ trợ xác nhận thực tập và các quyền lợi khác theo chính sách công ty.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 2–4 hoặc mới tốt nghiệp các ngành **Marketing, Truyền thông, Quản trị kinh doanh...**\n* Yêu thích **Social Media, Content và Marketing**.\n* Nhạy bén với trend, mạng xã hội và hành vi người dùng.\n* Có khả năng viết và diễn đạt tốt.\n* Chủ động, ham học hỏi, có trách nhiệm và đảm bảo deadline.\n* Biết Canva/CapCut hoặc các công cụ AI là lợi thế.\n* **Chưa có kinh nghiệm vẫn có thể ứng tuyển.**\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Quảng Cáo - Sáng Tạo\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-00454A",
       "title": "Senior FP&A",
       "company": "QIMA",
@@ -4089,6 +3876,519 @@
         "English Proficiency"
       ],
       "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-3C0E49",
+      "title": "Account Intern",
+      "company": "Công Ty TNHH Astra Media",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-12T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=cd1e8b49da3eaed9",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern opening at Công Ty TNHH Astra Media in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 4 triệu VNĐ)\n\n* Hỗ trợ tiếp nhận yêu cầu, chăm sóc khách hàng và theo dõi tiến độ dự án.\n* Liên hệ, phối hợp với KOL/KOC, Influencer và các đối tác.\n* Hỗ trợ chuẩn bị proposal, báo giá, hợp đồng, booking và báo cáo dự án.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Phụ cấp: 3.000.000 – 4.000.000 VNĐ/tháng.\n* Được đào tạo trong quá trình làm việc.\n* Được phát triển trong lĩnh vực Account, Marketing và quản lý dự án.\n\n**Yêu cầu bằng cấp (tối thiểu):** Không yêu cầu bằng cấp\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm cuối hoặc tốt nghiệp các ngành Marketing, Truyền thông, Quản trị kinh doanh hoặc liên quan.\n* Không yêu cầu kinh nghiệm.\n* Chủ động, cẩn thận, có kỹ năng giao tiếp và tổ chức công việc tốt.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nKhông yêu cầu bằng cấp\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-02375D",
+      "title": "Account Intern",
+      "company": "Công Ty Cổ Phần Halocom",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-12T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=0567fa4c3b62ebe3",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern opening at Công Ty Cổ Phần Halocom in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 2 - 2 triệu VNĐ)\n\n* Be responsible for building and strengthening relationships with clients, as well as understanding their requirements and objectives to give meaningful recommendations.\n* Act as the main contact point between client and internal team, respond quickly to problems that arise throughout projects, and provide appropriate client consultation.\n* Support in managing the entire campaign and collaborate closely with other teams to ensure that the project achieves KPIs on schedule, within budget and with good quality.\n* Prepare daily, weekly and monthly reports to review campaign progress for the client and the internal team.\n* Assist in planning for P&L (monthly and quarterly P&L), monitor and ensure team’s delivery of the planned P&L target.\n* Support in doing paperwork, following contracts, contract terminations and payment process.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Highly motivated in the working environment.\n* Training about categories: FMCG, Ecommerce, Fintech, Classified, OTA, Beauty, Education,...\n* Training algorithm in all digital channels: Google, Facebook, Zalo, LinkedIn, TikTok, DSP,...\n* Opportunity to become an official employee.\n* Regular team bonding and company gatherings (team lunch, company dinner,...).\n* Allowance: 2 million/month.\n\n**Yêu cầu bằng cấp (tối thiểu):** Không yêu cầu bằng cấp\n\n**Yêu cầu công việc:**\n\n* No experience requirements.\n* Full-time Internship\n* A Plus to have knowledge of Marketing/Digital Marketing.\n* Excellent management skills and ability to multi-task.\n* Superior Problem-Solving and Negotiation Skills.\n* Excellent customer service abilities.\n* Good presentation skills.\n* Skills in researching, analyzing & synthesizing data.\n* Logical and critical thinking.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing\n\n  \nKhông yêu cầu bằng cấp\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-516D81",
+      "title": "Account Intern (Digital Marketing)",
+      "company": "Tập Đoàn Internet Novaon",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-12T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=94c2827d2670fa47",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern (Digital Marketing) opening at Tập Đoàn Internet Novaon in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 1 - 2 triệu VNĐ)\n\n* Nghiên cứu thị trường, khách hàng, sản phẩm/dịch vụ, xu hướng marketing, hoạt động marketing của khách hiện tại & tiềm năng; đề xuất insight/giải pháp.\n* Triển khai chiến dịch: Hỗ trợ triển khai một số dịch vụ, làm báo cáo. Hỗ trợ quản lý tiến độ công việc.\n* Hỗ trợ chung team Account: Hỗ trợ chuẩn bị proposal, slide thuyết trình, giao tiếp internal/ external (book meeting, recap).\n* Follow triển khai (KPI, Timeline, Hạng mục, Điều khoản, Thanh toán).\n* Giám sát tiến độ thanh toán/công nợ và report tới Acc.\n* ERP + Giấy Tờ.\n* Chịu trách nhiệm về tính chuẩn xác của HĐ ERP sau khi booking đã được confirm.\n* Tương tác với Account và R3.1 hoàn thành các văn bản bản mềm/cứng (HĐ, Bbnt, Báo cáo tổng kết…), hoá đơn,.. theo quy định.\n* Theo dõi tiến độ bản cứng.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Trợ cấp thực tập, hỗ trợ chi phí gửi xe, hỗ trợ dấu mộc thực tập.\n* Được tham gia học hỏi & phát triển, hướng dẫn bởi những Mentor dày dặn kinh nghiệm.\n* Làm việc trong môi trường chuyên nghiệp, uy tín, nằm trong top tập đoàn hàng đầu về Digital Marketing tại Đông Nam Á, Top 10 doanh nghiệp công nghệ 4.0 của Việt Nam, Top 500 doanh nghiệp tăng trưởng nhanh nhất Việt Nam từ 2018 – 2024.\n* Đồng nghiệp trẻ trung, năng động, giàu kinh nghiệm, máu lửa công việc & nhiệt huyết.\n* Được đào tạo/ tham gia đào tạo thường xuyên và trau dồi kỹ năng tương tác, quản lý công việc trong môi trường công sở để có thể đáp ứng kinh nghiệm chuyên môn kịp thời, nắm bắt xu thế thị trường.\n* Career Path minh bạch, nhiều cơ hội thăng tiến, phát triển kỹ năng chuyên sâu trong công việc.\n* Môi trường làm việc Open, không gian mở, nhiều góc làm việc cũng như họp nhóm.\n* Có cơ hội trở thành nhân viên chính thức sau quá trình thực tập nếu năng lực phù hợp.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 3–4 hoặc mới tốt nghiệp chuyên ngành Marketing, Kinh doanh hoặc tương đương.\n* Có kỹ năng nghiên cứu, làm slide, trình bày, tổng hợp.\n* Hiểu biết cơ bản về digital marketing/ads là lợi thế.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing\n\n  \nĐại Học\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-C35DFB",
+      "title": "Technical Business Analyst",
+      "company": "Hitachi Digital Services",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-12T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4454775629",
+      "poster": null,
+      "aiSummary": [
+        "Verified Technical Business Analyst opening at Hitachi Digital Services in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-6340D3",
+      "title": "Account Intern, Influencer Marketing",
+      "company": "AnyMind Group",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-11T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=b69401ea8df7d4e0",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern, Influencer Marketing opening at AnyMind Group in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**We are looking for a highly organized and detail-oriented Account Intern to support our client projects, timelines, and relationships in a fast-paced digital environment.**\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n  \n\n**What You Will Do**\n--------------------\n\n* Assist the account team in smooth and on-time project development and execution.\n* Support in writing client briefs, proposal development, and work with internal teams to produce the best outputs.\n* Support the account team to create and manage project scope and timelines, implementing any necessary processes and procedures.\n* Meet and communicate consistently with internal and external teams to manage timelines, assets, progress, and client deliverables.\n* Responsible for building & maintaining relationships with third-party suppliers to make sure input products meet desired quality & are delivered within deadlines.\n* Work with other internal departments such as social media/production department/media, to streamline processes and improve efficiency.\n\n**Who Are You**\n---------------\n\n* Fresh graduates or students in final year.\n* Good command of English and Vietnamese.\n* Digitally-savvy with a good understanding of digital marketing.\n* Ability to multi-task in a fast-paced environment.\n* Result-oriented mind with a passion for work.\n* Detail-oriented, well-organized, and with a good sense of responsibility.\n* Be able to work full-time and commit for at least 3 months.\n\n**Why You'll Love It**\n----------------------\n\n* Allowance: 5,000,000 VND/month\n* Good chance to explore new trends in the digital market\n* Opportunity to learn and work with the most advanced advertising technology platforms\n* Chance to convert to a full-time position\n* Work in a professional, active, international and dynamic environment",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-AEF7D1",
+      "title": "QC intern",
+      "company": "NOVAON GROUP CAREER",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-10T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4489416738",
+      "poster": null,
+      "aiSummary": [
+        "Verified QC intern opening at NOVAON GROUP CAREER in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-64EC4D",
+      "title": "BUSINESS ANALYST",
+      "company": "CÔNG TY TNHH AVADA GROUP",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-10T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=8469f1f4587704a0",
+      "poster": null,
+      "aiSummary": [
+        "Verified BUSINESS ANALYST opening at CÔNG TY TNHH AVADA GROUP in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 16 - 25 triệu VNĐ)\n\n* Tham gia trực tiếp vào quá trình xây dựng và phát triển sản phẩm.\n* Phân tích nhu cầu thị trường, hành vi khách hàng và đối thủ cạnh tranh.\n* Đề xuất ý tưởng, nghiên cứu và xác định tính năng mới dựa trên insight người dùng.\n* Hỗ trợ xây dựng Mockup (bản design đơn giản).\n* Vẽ user flow, viết specification với các tính năng.\n* Theo dõi tiến độ dự án hàng ngày, đảm bảo hoàn thành đúng deadline & yêu cầu.\n\n**Chức vụ:** Nhân Viên/Chuyên Viên\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* **Lương, thưởng và phụ cấp**\n  + Thu nhập theo thỏa thuận, tương xứng với năng lực và hiệu quả làm việc: **Từ 16.000.000 - 25.000.000 VNĐ/tháng;** Review lương 2 lần/năm.\n  + Thưởng nóng, thưởng quý, thưởng lễ Tết, lương tháng 13.\n  + Phụ cấp gửi xe, phụ cấp đi lại theo quy định công ty.\n  + Được cấp tài khoản AI (Claude, Chat GPT, ...) để phục vụ công việc.\n  + Cung cấp trang thiết bị làm việc đầy đủ, hiện đại (Mac/PC/Laptop,...).\n* **Phúc lợi và đãi ngộ**\n  + Được làm việc trong môi trường trẻ trung, thân thiện, nhiệt tình, chuyên nghiệp và có nhiều cơ hội thăng tiến.\n  + Văn phòng làm việc tiện nghi với không gian mở; Pantry luôn đầy ắp trà, cafe, bánh kẹo được refill hàng ngày.\n  + Tham gia các hoạt động thể thao / văn nghệ: CLB chạy bộ, đá bóng, cầu lông, board game, PS5, văn nghệ,… sau giờ làm việc.\n  + Tham gia các hoạt động sự kiện được tổ chức hàng tuần / tháng: Happytime, sinh nhật, tổng kết, dã ngoại, trekking…\n  + Hưởng đầy đủ các chế độ phúc lợi như BHXH, ngày nghỉ phép, du lịch hàng năm, thăm hỏi ốm đau, hiếu hỷ, thai sản, khám sức khỏe định kỳ, …\n* **Đào tạo và phát triển**\n  + Manager đồng hành trực tiếp, 1-1 định kỳ, lắng nghe và feedback liên tục — vừa training chuyên môn, vừa hỗ trợ phát triển tư duy sản phẩm.\n  + Môi trường cởi mở, không giới hạn ý tưởng — mọi đề xuất đều được lắng nghe, mọi thử nghiệm đều được khuyến khích.\n  + Được tham gia các khóa đào tạo chuyên môn và Workshop chia sẻ nội bộ cùng team để nâng cao năng lực.\n  + Cơ hội thể hiện và phát huy năng lực bản thân trong một team sản phẩm đang scale, với không gian tự quyết rõ ràng trong phạm vi mình phụ trách.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Tuổi từ 22 - 30, làm việc full time.\n* Có **2 - 4 năm** kinh nghiệm ở vị trí tương đương mảng e-commerce/ SaaS.\n* Khả năng đọc hiểu tài liệu tiếng Anh tốt.\n* Có tư duy tốt về việc làm sản phẩm, hiểu nhu cầu của khách hàng.\n* Có kỹ năng phân ",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-7D532C",
+      "title": "Growth Marketing Intern",
+      "company": "CÔNG TY TNHH MISEN",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-09T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=5c37589886f9a836",
+      "poster": null,
+      "aiSummary": [
+        "Verified Growth Marketing Intern opening at CÔNG TY TNHH MISEN in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 6 - 8 triệu VNĐ)**ABOUT MISEN:**  \n**Misen** is a fast-growing cross-border e-commerce company founded in 2021.  \nWe design, build, and scale direct-to-consumer brands across high-growth global markets.  \nGuided by our **Build - Measure - Learn** culture, every teammate experiments fast, learns faster, and helps drive triple-digit annual growth.  \n-  \n**ABOUT THE ROLE:**  \nWe’re looking for a **Growth Marketing Intern (Creative & Product Research)** who’s curious, analytical, and passionate about global e-commerce.  \nYou’ll help the marketing and creative teams discover new product trends, analyze top-performing ads, and generate insights that drive our next \"winning products\" and ad campaigns on **Meta, Google** and **TikTok**.  \nThis is a hands-on internship designed for fast learners who want to understand how creativity, data, and marketing psychology come together to scale real e-commerce brands worldwide.  \n**What you’ll do:**\n\n* Research **trending products** and customer insights across global markets.\n* Analyze **top-performing ads** to identify key creative hooks and patterns.\n* Support the team in creating ad briefs and **product validation reports**.\n* Track campaign results and summarize **creative learnings** for future testing.\n* Collaborate with the **creative, media, and product** teams to spot new opportunities.\n* Keep up-to-date with **digital trends, viral content, and e-commerce innovation**.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Monthly allowance: 6 - 8M VND, depending on skills and contribution.\n* 1:1 mentorship from Senior Growth Marketer.\n* Hands-on experience with real ad campaigns and product research tools.\n* Opportunity to work on global markets and e-commerce brands.\n* Clear conversion path to Full-time Junior Growth Executive after internship.\n* Access to company’s Learning & Development sessions and creative workshops.\n* Modern, professional workplace with a young, dynamic team and engaging team activities.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* **Final-year student** or **recent graduate,** preferably majoring in Marketing, Digital Marketing, E-commerce, or International Business.\n* Strong analytical mindset and curiosity about **consumer behavior**.\n* Good **English reading & writing** skills for research and documentation.\n* Passion for **social media platforms** (Meta, Google, TikTok) and online sh",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-8CB36D",
+      "title": "Account Intern",
+      "company": "CÔNG TY TNHH TRUYỀN THÔNG CON VOI",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-09T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=e59f6f856b8fd860",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Intern opening at CÔNG TY TNHH TRUYỀN THÔNG CON VOI in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 2 - 2 triệu VNĐ)\n\n* Tham gia hỗ trợ tổ chức và vận hành Livestream.\n* Hỗ trợ xây dựng và vận hành gian hàng TikTok Shop của các đối tác công ty.\n* Tìm kiếm và trao đổi với các Nhãn hàng và Creators, triển khai các chiến dịch tiếp thị liên kết trên TikTok Shop.\n* Thu thập và tổng hợp dữ liệu liên quan đến TikTok Shop: creator, sản phẩm, nhãn hàng,...\n* Theo dõi và cập nhật xu hướng TikTok và TikTok Shop, đóng góp ý kiến, đề xuất các chiến lược tiếp thị mới.\n* Được đào tạo các kiến thức, quy định về TikTok và TikTok Shop để tư vấn cho Nhãn hàng và Creator hoạt động hiệu quả trên TikTok và TikTok Shop.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian, Bán thời gian\n\n**Quyền lợi được hưởng:**\n\n* Có trợ cấp thực tập: 2.000.000 đồng/\n* Cơ hội phát triển nghề nghiệp và đào tạo chuyên sâu, được tiếp cận nhiều nhãn hàng và nhà sáng tạo nội dung trên TikTok.\n* Được đào tạo nâng cao kỹ năng về quảng cáo và thương mại điện tử.\n* Hỗ trợ công cụ, tài nguyên để triển khai chiến dịch hiệu quả.\n* Môi trường làm việc năng động, sáng tạo và chuyên nghiệp.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Tham gia hỗ trợ tổ chức và vận hành Livestream.\n* Hỗ trợ xây dựng và vận hành gian hàng TikTok Shop của các đối tác công ty.\n* Tìm kiếm và trao đổi với các Nhãn hàng và Creators, triển khai các chiến dịch tiếp thị liên kết trên TikTok Shop.\n* Thu thập và tổng hợp dữ liệu liên quan đến TikTok Shop: creator, sản phẩm, nhãn hàng,...\n* Theo dõi và cập nhật xu hướng TikTok và TikTok Shop, đóng góp ý kiến, đề xuất các chiến lược tiếp thị mới.\n* Được đào tạo các kiến thức, quy định về TikTok và TikTok Shop để tư vấn cho Nhãn hàng và Creator hoạt động hiệu quả trên TikTok và TikTok Shop.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing,Sáng Tạo Nội Dung\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-28D3E9",
+      "title": "TikTok Business Development Intern",
+      "company": "Công Ty TNHH Chicmax Việt Nam",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-09T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=4fb66b83ffd087ea",
+      "poster": null,
+      "aiSummary": [
+        "Verified TikTok Business Development Intern opening at Công Ty TNHH Chicmax Việt Nam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 3 triệu VNĐ)\n\n* Research, identify, and reach out to TikTok KOLs/KOCs in the Vietnamese market.\n* Build and maintain influencer databases based on campaign and brand requirements.\n* Coordinate influencer collaborations, including communication, product sample delivery, content schedules, and campaign execution.\n* Review campaign briefs and influencer video content, providing feedback and revision requests when necessary.\n* Monitor content publishing schedules and maintain strong relationships with KOLs/KOCs.\n* Stay up to date with TikTok trends, viral content, and competitor activities.\n* Prepare daily reports on influencer performance and campaign progress.\n* Assist in managing social media comments and responding to user inquiries.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Performance bonuses for successful collaborations with influencers whose content achieves viral results.\n* Opportunity to participate in international marketing projects for leading Chinese beauty brands.\n* Professional training in TikTok Influencer Marketing and creator management.\n* Opportunity to become a full-time employee based on performance.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Able to communicate in **English or Chinese** for work-related tasks.\n* Active TikTok user with a strong interest in beauty and skincare content.\n* Basic understanding of Influencer Marketing is an advantage.\n* Strong communication, organizational, and interpersonal skills.\n* Detail-oriented, responsible, and able to work in a fast-paced environment.\n* Proficient in Google Sheets, Microsoft Excel, and other basic office applications.\n* Previous experience in TikTok Business Development, MCN operations, or KOL/KOC collaboration is a plus.\n* **Education Requirements:**\n  + Current university student or recent graduate.\n  + Preferred majors include Marketing, International Business, Communications, E-commerce, Chinese Language, or English Language.\n  + Candidates from leading universities in Vietnam are preferred.\n* **Preferred Qualifications:**\n  + Knowledge of the Vietnamese beauty and skincare market.\n  + Existing network of TikTok KOLs/KOCs.\n  + Experience operating a personal TikTok or Instagram account, or working as a content creator.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-8EF061",
+      "title": "General Accountant - THE RIVUS Branded Residence",
+      "company": "Meliá Hotels International",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-06T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=d3ef5f4499c9c42b",
+      "poster": null,
+      "aiSummary": [
+        "Verified General Accountant - THE RIVUS Branded Residence opening at Meliá Hotels International in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "***“The world is yours with Meliá”***\n\nDiscover a path without limits at Meliá, where growth and development opportunities are endless. Embark on a journey that will take you to work in several countries and become part of our extended global family.\n\n**Discover some of the benefits we offer:**\n\n* **My MeliáRewards:** Participate in our exclusive loyalty program, enjoying unique benefits and advantages.\n\n* **My MeliáBenefits:** Take advantage of flexible compensation and exclusive discounts on a wide variety of products and services, promoting an active and healthy lifestyle.\n\n  \n\n**Mission:**\n\nResponsible for maintaining accurate financial records, ensuring timely financial reporting and month-end closing, monitoring budget performance, managing payables and receivables, and supporting effective financial control and compliance across the property.\n\n**What will you have to do?**\n\n* Operations Support: Assist the operations team with daily finance and accounting needs.\n* Cost & Budget Control: Track expenses against the approved budget and work with the operations team to build future budgets.\n* Bookkeeping & Month-end Closing: Coordinate with the Owner to record daily entries, reconcile bank and balance sheet accounts, resolve discrepancies, and complete the month-end closing\n* Accounts Payable & Receivables: Review supplier contracts, purchase requests, and payment documents for compliance with company policy and local laws. Follow up on customer invoices to ensure timely collection.\n* Cash & Banks: Manage banking activities, including payment processing, bank approvals, account administration, bank reconciliations, and cash flow monitoring\n\n**What are we looking for?**\n\nEDUCATION AND TRAINING: Bachelor's degree or above in Accounting, Finance, or a related field.\n\nLANGUAGES：Vietnamese: Native speaker with excellent written and verbal communication skills.  \nEnglish: Good written and verbal communication skills.\n\nSPECIFIC KNOWLEDGE:\n\nKnowledge of VAS, taxation, financial reporting, and month-end closing processes.  \nKnowledge of financial reporting, bank reconciliation, and balance sheet account reconciliation.\n\nProficient in Microsoft Excel and other Microsoft Office applications and accounting systems\n\nStrong analytical, organizational, and communication skills.\n\nHigh attention to detail and accuracy.\n\nWORK EXPERIENCE: 3-5 years of relevant accounting experience.\n\n**At Meliá we are all VIP**\n\n*At Meliá Hotels International, we are committed to* ***equa",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-9BDCE6",
+      "title": "[Thu Duc] Accountant Receivable Internship",
+      "company": "Eurofins",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-05T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487728275",
+      "poster": null,
+      "aiSummary": [
+        "Verified [Thu Duc] Accountant Receivable Internship opening at Eurofins in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-64F0BB",
+      "title": "Account Executive",
+      "company": "Công Ty TNHH Phát Triển Nghệ Thuật Truyền Thông Việt",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-05T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=d5094e3fc3af4aef",
+      "poster": null,
+      "aiSummary": [
+        "Verified Account Executive opening at Công Ty TNHH Phát Triển Nghệ Thuật Truyền Thông Việt in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 8 - 12 triệu VNĐ)\n\n* Tiếp nhận brief từ khách hàng, trao đổi và làm rõ mục tiêu, yêu cầu, ngân sách và phạm vi công việc của dự án.\n* Nghiên cứu, tổng hợp tham chiếu hình ảnh, xây dựng Moodboard và phối hợp cùng khách hàng, đội ngũ Creative và Kỹ thuật phát triển Concept, Proposal phù hợp.\n* Là đầu mối kết nối giữa khách hàng với các bộ phận Creative, Motion, Technical và Production; đảm bảo thông tin được truyền đạt đầy đủ, thống nhất.\n* Ghi nhận, tổng hợp và truyền đạt feedback của khách hàng đến các bộ phận liên quan; theo dõi tiến độ triển khai và xử lý các yêu cầu phát sinh, đảm bảo chất lượng đầu ra theo yêu cầu.\n* Làm việc với khách hàng, đối tác, nhà cung cấp và hỗ trợ triển khai dự án tại hiện trường khi cần thiết.\n\n**Chức vụ:** Nhân Viên/Chuyên Viên\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Thu nhập: 8-12 triệu/tháng (thỏa thuận theo năng lực).\n* Được đào tạo về Visual Art, công nghệ trình chiếu và quản lý dự án.\n* Tham gia các dự án Event & Exhibition quy mô lớn trên toàn quốc.\n* Môi trường sáng tạo, chuyên nghiệp, cơ hội phát triển theo hướng Account/Project Management.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Nữ, trên 23 tuổi.\n* Có tư duy hình ảnh tốt, gu thẩm mỹ và khả năng tìm kiếm, phân tích, tổng hợp hình ảnh tham chiếu để phát triển ý tưởng.\n* Sử dụng thành thạo Canva, có kiến thức về Sketch, Blender, 2D/3D là lợi thế.\n* Có khả năng giao tiếp, trình bày ý tưởng, tiếp nhận phản hồi và phối hợp làm việc với nhiều bộ phận.\n* Chủ động, có trách nhiệm, cẩn thận và có khả năng quản lý thời gian, theo dõi tiến độ công việc.\n* Có khả năng làm việc độc lập, làm việc nhóm và xử lý tình huống linh hoạt.\n* Sẵn sàng tham gia công tác, hỗ trợ triển khai dự án tại hiện trường khi cần.\n\n**Yêu cầu giới tính:** Nữ\n\n**Ngành nghề:** Nghiên Cứu Thị Trường,Trade - Brand - Product Marketing\n\n  \nĐại Học\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-6BC1E3",
+      "title": "Global Supply Management Intern",
+      "company": "Apple",
+      "tier": "MNC",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-04T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=cc172138b502979e",
+      "poster": null,
+      "aiSummary": [
+        "Verified Global Supply Management Intern opening at Apple in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Summary\n  \n  \nApple is a place where extraordinary people gather to do their best work. Just be ready to dream big. The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. Imaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication and there’s no telling what you could accomplish.\n  \n  \nDescription\n  \n  \nOur Brittles GSM (Global Supply Management) team is responsible for the sourcing, manufacturing development, execution and production of Apple's differentiated and unique mechanical parts using Brittle materials. Part of Apple's core business is the creation and development of our world-class mechanical / industrial designs and as such, the management of the supply chains is required to be equally unique, innovative and specialized. Due to the importance of this discipline in the definition of Apple's brand, this business group must innovate not only our products, but also the very business processes by which we accomplish our objectives. The complicated balance between the need to achieve ground breaking mechanical developments and business execution creates challenges that drive processes that require a bridge from engineering risk to manufacturing capability to meet business needs. Individuals in this group support the following: - Supply management: Capacity planning, ramp & sustaining operation management to secure on time delivery to meet customer needs. - Cost management: Cost analysis, negotiation and execution of cost strategy to keep Apple’s cost competitiveness. - Program management: On site management of manufacturing partners to manage the NPI builds and drive ramp readiness. - Operation management: On site management of manufacturing partners to manage production planning, execution and risk mitigation. - Cross-functional support: Collaboration with Apple's industrial design, product development and operations teams across the supply chain.\n  \n  \nMinimum Qualifications  \n  \n  \n\n* Currently pursuing a Bachelor's or Master's degree.\n* Business or engineering background with interest/passion in manufacturing operation",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-69635C",
+      "title": "[Fresher/Nhân Viên] Tư Vấn Triển Khai Phần Mềm Website (Business Analyst/Công Nghệ Thông Tin) - Hồ Chí Minh - Được Đào Tạo",
+      "company": "jobsgo recruit",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-04T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=6c382ffebe58d8df",
+      "poster": null,
+      "aiSummary": [
+        "Verified [Fresher/Nhân Viên] Tư Vấn Triển Khai Phần Mềm Website (Business Analyst/Công Nghệ Thông Tin) - Hồ Chí Minh - Được Đào Tạo opening at jobsgo recruit in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 7 - 20 triệu VNĐ)\n\n* Tiếp nhận thông tin khách hàng.\n* Tư vấn triển khai phần mềm Website cho khách hàng.\n* Triển khai về bố cục, màu sắc, chức năng,... của Website.\n* Lên ý tưởng và Demo Website cho khách hàng.\n* Tương tác bộ phận kỹ thuật giúp khách hàng có trang Website hoàn chỉnh.\n* Test Website trước khi bàn giao cho khách hàng.\n* Hỗ trợ quản lý trang Website của khách hàng.\n* Các công việc khác theo sắp xếp của công ty.\n\n**Chức vụ:** Nhân Viên/Chuyên Viên\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Thu nhập 7.000.000đ - 20.000.000đ (Lương Cơ Bản + thưởng).\n* Được đào tạo khi vào làm việc.\n* Thưởng hiệu suất, teambuilding, party, lễ, tết, sinh nhật,...\n* Cơ hội thăng tiến và phát triển nếu làm tốt.\n* Được hưởng đầy đủ chính sách phúc lợi của công ty.\n* Được làm việc trong môi trường lớn.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sẵn sàng đi làm.\n* Làm việc full time giờ hành chính.\n* Không ngại học hỏi và cải thiện bản thân.\n* Tinh thần trách nhiệm trong công việc.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** DevOps - Cloud,Phân Tích Nghiệp Vụ (BA),Quản Lý Sản Phẩm IT,Triển Khai Giải Pháp IT\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-65C787",
+      "title": "TƯ VẤN TRIỂN KHAI PHẦN MỀM WEBSITE (Business Analyst/ Công Nghệ Thông Tin)_Được Đào Tạo",
+      "company": "CÔNG NGHỆ PHẦN MỀM NASANI",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-03T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=dee9baba0450bfcd",
+      "poster": null,
+      "aiSummary": [
+        "Verified TƯ VẤN TRIỂN KHAI PHẦN MỀM WEBSITE (Business Analyst/ Công Nghệ Thông Tin)_Được Đào Tạo opening at CÔNG NGHỆ PHẦN MỀM NASANI in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "- Tiếp nhận thông tin khách hàng\n\n- Tư vấn triển khai phần mềm Website cho khách hàng\n\n- Triển khai về bố cục, màu sắc, chức năng của Website\n\n- Lên ý tưởng, lên Demo Website cho khách hàng\n\n- Tương tác bộ phận kỹ thuật hỗ trợ giúp khách hàng có Website hoàn chỉnh\n\n- Test Website trước khi bàn giao cho khách hàng\n\n- Hỗ trợ quản lý trang Website của khách hàng\n\n- Các công việc khác theo sắp xếp của công ty\n\nMục lương: 7.000.000₫ - 20.000.000₫ một tháng\n\nĐịa điểm việc làm: Làm việc trực tiếp",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B3207C",
+      "title": "AI Quantitative Researcher Intern",
+      "company": "công ty cổ phần đầu tư finpros",
+      "tier": "Big Corp",
+      "category": "MNC_INTERN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-02T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=f1eda1adbee668e0",
+      "poster": null,
+      "aiSummary": [
+        "Verified AI Quantitative Researcher Intern opening at công ty cổ phần đầu tư finpros in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Key Responsibilities**\n\n* Support to design and implement predictive models for financial time series\n* Develop and backtest trading strategies using technical indicators and ML/DL\n* Optimize model performance (feature engineering, hyperparameter tuning, evaluation)\n* Deploy and maintain ML/DL pipelines in production\n* Work with engineers to integrate models into live systems\n* Monitor and improve strategy performance based on market changes\n* Keep up with the latest in quantitative finance and AI\n\n**Job Requirements**\n\n* Proficient in Python, with strong analytical thinking and problem-solving skills\n* Solid foundation in mathematics, statistics, and probability, including:Linear Algebra, Calculus, Probability, Statistics, and Optimization\n* Familiar with core machine learning techniques: Regression, classification, model evaluation, ensemble methods.\n* Basic knowledge of deep learning, with hands-on experience using PyTorch\n* Experience working with time series data, including preprocessing and modeling\n* Experience in backtesting and evaluating trading strategies\n* Good understanding of technical analysis and financial market\n\n**Working Hours:** 08:30 AM - 17:30 PM, Monday to Friday, with 1,5 hours lunch break (Flexible working arrangements are available for interns to accommodate their academic schedules. Interns are expected to complete a minimum of 70% of the standard monthly working hours)**.**\n\nJob Types: Full-time, Internship, New-Grad\n\nPay: 3,000,000₫ - 8,000,000₫ per month\n\nWork Location: In person",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-D14458",
+      "title": "BUSINESS ANALYST / PRODUCT OWNER",
+      "company": "Công Ty Cổ Phần Hàng Tiêu Dùng New Day",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-02T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=cf5501961d539d48",
+      "poster": null,
+      "aiSummary": [
+        "Verified BUSINESS ANALYST / PRODUCT OWNER opening at Công Ty Cổ Phần Hàng Tiêu Dùng New Day in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 15 - 20 triệu VNĐ)\n\n* Mục tiêu vị trí: Business Analyst / Product Owner (BA/PO) biến ý tưởng kinh doanh thành sản phẩm số chạy được: khảo sát, đặc tả, ưu tiên tính năng, theo sát đội phát triển, kiểm thử và đo lường sau khi ra mắt.\n* Sở hữu kết quả sản phẩm: tự dựng bản mẫu, tự kiểm tra dữ liệu, tự viết hướng dẫn; giữ nguyên tắc và bảo mật trong toàn bộ quá trình làm việc.\n* Sản phẩm đang phát triển: ứng dụng tiêu dùng cho hộ gia đình (ưu đãi theo vị trí, sổ mua hàng, hoàn tiền, tiếp thị liên kết), nền tảng b2b cho bán lẻ – phân phối, và hệ thống dữ liệu bản đồ, vị trí, api.\n\nMô tả công việc:\n\n* (i) Phân tích nghiệp vụ và đặc tả yêu cầu:\n* + Làm việc với ban lãnh đạo, kinh doanh, vận hành, đối tác để thu thập và chốt yêu cầu; khảo sát quy trình thực tế tại cửa hàng, kho, điểm bán.\n  + Mô hình hoá business flow, data flow, user journey; vẽ wireframe cho app và web.\n  + Viết BRD, FRD, User Story, Use Case, Acceptance Criteria đo được; đặc tả quy tắc hoàn tiền, hoa hồng, khuyến mãi theo vị trí, phân quyền nhiều bên.\n* (ii) Vai trò Product Owner:\n* + Sở hữu Product Backlog: viết, ưu tiên, chia nhỏ tính năng theo giá trị kinh doanh; chủ trì Sprint Planning, Review, Retrospective.\n  + Quyết định phạm vi từng bản phát hành trong khuôn khổ ban lãnh đạo giao; bảo vệ quyết định bằng dữ liệu.\n  + Nghiệm thu tính năng trước khi phát hành; chịu trách nhiệm kết quả sản phẩm sau ra mắt; trình bày sản phẩm (deck, demo) khi được yêu cầu.\n* (iii) Coding cơ bản và tự kiểm chứng:\n* + Viết SQL để truy vấn, đối chiếu dữ liệu; đọc tài liệu API và gọi thử bằng Postman hoặc script.\n  + Dùng công cụ AI / Low-code dựng nhanh prototype bấm được; viết xử lý dữ liệu, tự động hoá báo cáo.\n  + Đọc hiểu code ở mức nắm logic để trao đổi chính xác với lập trình viên (không yêu cầu lập trình sản phẩm).\n* (iv) Dữ liệu, kiểm thử và chất lượng:\n* + Định nghĩa bộ chỉ số sản phẩm (người dùng hoạt động, chuyển đổi, giữ chân, giá trị giao dịch, tỷ lệ hoàn tiền); xây dashboard, báo cáo định kỳ; đề xuất cải tiến dựa trên số liệu.\n  + Viết test case từ Acceptance Criteria; thực hiện UAT trên app, web và dữ liệu; kiểm tra tính đúng của dữ liệu tài chính (hoàn tiền, hoa hồng, đối soát) trước khi phát hành.\n  + Ghi nhận lỗi rõ ràng (bước tái hiện, kết quả mong đợi, bằng chứng), theo dõi đến khi đóng.\n* (v) Viết hướng dẫn và cải tiến cách làm:\n* + Viết tài liệu hướng dẫn sử dụng cho người dùng, đối tác, vận hành; viết SOP cho các hoạt động lặp lại (tiếp nhận yêu cầu, nghi",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-37AD4B",
+      "title": "Nhân Viên Business Analyst",
+      "company": "Công Ty Cổ Phần Tinasoft Việt Nam",
+      "tier": "Big Corp",
+      "category": "BIZ_ACCOUNT",
+      "location": "Hà Nội",
+      "postedAt": "2026-10-30T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=49effe10adbb93f8",
+      "poster": null,
+      "aiSummary": [
+        "Verified Nhân Viên Business Analyst opening at Công Ty Cổ Phần Tinasoft Việt Nam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 10 - 22 triệu VNĐ)\n\n* Tiếp nhận, khảo sát, phân tích và làm rõ yêu cầu nghiệp vụ từ khách hàng/người dùng.\n* Phân tích quy trình nghiệp vụ, xác định vấn đề và đề xuất giải pháp phù hợp.\n* Xây dựng và quản lý các tài liệu nghiệp vụ: BRD, SRS, User Story, Use Case, Flowchart, Wireframe...\n* Phối hợp với khách hàng, Product Owner, Developer, Tester và các bên liên quan trong quá trình phát triển sản phẩm.\n* Truyền đạt, giải thích và làm rõ yêu cầu nghiệp vụ cho đội ngũ phát triển và kiểm thử.\n* Theo dõi, cập nhật và quản lý các thay đổi về yêu cầu trong suốt vòng đời dự án.\n* Hỗ trợ kiểm thử, nghiệm thu sản phẩm dựa trên yêu cầu nghiệp vụ; phối hợp xử lý các vấn đề phát sinh.\n* Thực hiện các công việc khác theo yêu cầu của quản lý.\n\n**Chức vụ:** Nhân Viên/Chuyên Viên\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Cơ hội đi công tác nước ngoài.\n* Được cấp Macbook pro/imac/macmini 16gb ram đời mới nhất để làm việc.\n* Được tham gia các buổi seminar hàng tháng nâng cao năng lực chuyên môn.\n* Môi trường làm việc trẻ trung, năng động, chuyên nghiệp.\n* Được tiếp xúc với các bài toán lớn về chịu tải, bảo mật.\n* Nghỉ phép, nghỉ Lễ theo quy định của Luật lao động.\n* Tham gia BHXH, BHYT và hưởng đầy đủ các chế độ theo quy định của nhà nước.\n* Team building, liên hoan tổ chức hàng tuần, hàng tháng, hàng quý.\n* Chế độ thâm niên.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Có kinh nghiệm làm việc ở vị trí Business Analyst hoặc các vị trí tương đương.\n* Có kiến thức về quy trình phát triển phần mềm và các phương pháp phát triển Agile/Scrum.\n* Có khả năng khảo sát, phân tích và làm rõ yêu cầu nghiệp vụ.\n* Có kỹ năng xây dựng tài liệu nghiệp vụ và mô hình hóa quy trình bằng UML/Flowchart.\n* Có khả năng giao tiếp, trình bày và truyền đạt ý tưởng tốt.\n* Có khả năng làm việc độc lập và phối hợp hiệu quả với các thành viên trong đội dự án.\n* Có tư duy phân tích, logic, chủ động và có trách nhiệm trong công việc.\n* Ưu tiên ứng viên có kinh nghiệm sử dụng Jira, Confluence, Figma hoặc các công cụ hỗ trợ BA.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Dữ Liệu - AI - Học Máy,Phân Tích Nghiệp Vụ (BA),Quản Lý Sản Phẩm IT,Triển Khai Giải Pháp IT\n\n  \nĐại Học\n  \n1 - 2 năm",
       "isSalesTrap": false
     }
   ]
