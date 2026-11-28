@@ -598,6 +598,31 @@
             }
         }
 
+        function getFirmLogoHtml(company, sizeClass = "w-11 h-11") {
+            const name = (company || "VN").trim();
+            const c = name.toLowerCase();
+            let bg = "bg-slate-800 text-white";
+            let label = name.split(/[\s&()/-]+/).filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase() || "VN";
+
+            if (c.includes("ey") || c.includes("ernst")) { bg = "bg-zinc-900 text-yellow-400 border border-yellow-400/40"; label = "EY"; }
+            else if (c.includes("pwc")) { bg = "bg-orange-600 text-white"; label = "PwC"; }
+            else if (c.includes("deloitte")) { bg = "bg-neutral-900 text-lime-400"; label = "D."; }
+            else if (c.includes("kpmg")) { bg = "bg-blue-900 text-white"; label = "KPMG"; }
+            else if (c.includes("unilever")) { bg = "bg-blue-600 text-white"; label = "U"; }
+            else if (c.includes("hsbc")) { bg = "bg-red-600 text-white"; label = "HSBC"; }
+            else if (c.includes("shopee")) { bg = "bg-orange-500 text-white"; label = "S"; }
+            else if (c.includes("grab")) { bg = "bg-emerald-600 text-white"; label = "Grab"; }
+            else if (c.includes("nestl")) { bg = "bg-sky-700 text-white"; label = "N"; }
+            else if (c.includes("vietcap")) { bg = "bg-indigo-900 text-emerald-300"; label = "VC"; }
+            else if (c.includes("ssi")) { bg = "bg-red-700 text-white"; label = "SSI"; }
+            else if (c.includes("dragon")) { bg = "bg-emerald-800 text-amber-300"; label = "DC"; }
+            else if (c.includes("vinacapital")) { bg = "bg-teal-900 text-white"; label = "VC"; }
+            else if (c.includes("techcombank")) { bg = "bg-red-600 text-white"; label = "TCB"; }
+            else if (c.includes("momo")) { bg = "bg-pink-600 text-white"; label = "MoMo"; }
+
+            return `<div class="${sizeClass} rounded-xl ${bg} flex items-center justify-center font-mono font-bold text-xs shrink-0 shadow-xs select-none">${label}</div>`;
+        }
+
         function isBlockedByAntiSales(job) {
             if (!state.antiSalesActive) return false;
             if (job.isSalesTrap) return true;
