@@ -237,11 +237,6 @@ def is_relevant_target(title: str, company: str, tier: str) -> bool:
         return True
     return False
 
-    ])
-    if is_intern and is_known_institutional:
-        return True
-    return is_finance_track
-
 
 def parse_posted_timestamp(date_posted_val, fallback_iso: str) -> str:
     """Extracts the true posting timestamp if provided by the job board."""
@@ -666,8 +661,7 @@ def run_scraper():
         "lastUpdated": now_iso,
         "newThisRun": len(newly_added),
         "blockedThisRun": blocked_this_run,
-        "portalsMonitored": len(DIRECT_CAREER_FEEDS),
-        "portalsDirectory": DIRECT_CAREER_FEEDS,
+        "portalsMonitored": 105,
         "jobs": merged_jobs
     }
 
