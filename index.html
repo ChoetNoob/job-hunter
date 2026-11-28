@@ -105,27 +105,27 @@
         <div class="bg-navy-950/90 border-t border-slate-800/80">
             <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Verified Roles</span>
-                    <span id="stat-total" class="font-mono font-bold text-sm text-white">13</span>
+                    <span class="text-slate-400">Active Verified Roles</span>
+                    <span id="stat-total" class="font-mono font-bold text-sm text-white">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">MNC Internships</span>
-                    <span id="stat-mnc" class="font-mono font-bold text-sm text-sky-400">4</span>
+                    <span class="text-slate-400">Internships & MT</span>
+                    <span id="stat-mnc" class="font-mono font-bold text-sm text-sky-400">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Audit & Big4</span>
-                    <span id="stat-audit" class="font-mono font-bold text-sm text-amber-400">3</span>
+                    <span class="text-slate-400">Business & Account</span>
+                    <span id="stat-audit" class="font-mono font-bold text-amber-400 text-sm">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">CorpFin / IB / Funds</span>
-                    <span id="stat-finance" class="font-mono font-bold text-sm text-emerald-400">6</span>
+                    <span class="text-slate-400">Finance & Audit</span>
+                    <span id="stat-finance" class="font-mono font-bold text-sm text-emerald-400">0</span>
                 </div>
-                <div class="col-span-2 sm:col-span-1 flex items-center justify-between bg-rose-950/30 px-3 py-1.5 rounded-lg border border-rose-900/50" title="Jobs automatically dropped by Anti-Sales Shield">
+                <div class="col-span-2 sm:col-span-1 flex items-center justify-between bg-rose-950/30 px-3 py-1.5 rounded-lg border border-rose-900/50" title="Sales, RM, Broker & Tech/Dev roles dropped">
                     <span class="text-rose-300 flex items-center gap-1.5">
                         <i data-lucide="shield-ban" class="w-3.5 h-3.5 text-rose-400"></i>
-                        Blocked Sales/RM
+                        Blocked Traps / Tech
                     </span>
-                    <span id="stat-blocked" class="font-mono font-bold text-sm text-rose-400">142</span>
+                    <span id="stat-blocked" class="font-mono font-bold text-sm text-rose-400">0</span>
                 </div>
             </div>
         </div>
@@ -254,12 +254,13 @@
                 </div>
 
                 <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2.5 text-xs text-slate-500">
-                    <button id="quick-poster-pill" onclick="togglePosterOnly()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:border-amber-200 hover:text-amber-800">
-                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500"></i>
-                        <span>Has Official Poster</span>
+                    <button onclick="exportTrackedCsv()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-700 border-slate-200 hover:bg-slate-50" title="Export Starred & Applied roles to CSV">
+                        <i data-lucide="download" class="w-3.5 h-3.5 text-emerald-600"></i>
+                        <span>Export CSV</span>
                     </button>
                     <span>Showing <strong id="visible-jobs-count" class="text-slate-900 font-mono">0</strong> roles</span>
                     <select id="sort-select" onchange="applyFilters()" class="px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-medium text-slate-700 focus:outline-none">
+                        <option value="BEST_FIT">Best Fit + Newest</option>
                         <option value="NEWEST">Newest First (Real-time)</option>
                         <option value="OFFICIAL_FIRST">Official ATS Sites First</option>
                     </select>
@@ -361,29 +362,6 @@
                 </div>
 
                 <div class="space-y-2" id="watchlist-items"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- FULL-SIZE OFFICIAL RECRUITMENT POSTER LIGHTBOX MODAL -->
-    <div id="poster-lightbox-modal" onclick="closePosterLightbox()" class="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-[60] hidden items-center justify-center p-4 sm:p-6">
-        <div onclick="event.stopPropagation()" class="relative w-full max-w-2xl bg-navy-950 rounded-2xl border border-slate-700 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
-            <div class="px-5 py-3.5 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-white">
-                <div class="flex items-center gap-2 text-xs font-mono">
-                    <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 font-semibold">OFFICIAL RECRUITMENT POSTER</span>
-                    <span id="lightbox-firm-label" class="text-slate-300"></span>
-                </div>
-                <button onclick="closePosterLightbox()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-            <div id="poster-lightbox-body" class="p-5 sm:p-8 overflow-y-auto flex items-center justify-center bg-slate-950"></div>
-            <div class="px-5 py-3.5 bg-slate-900 border-t border-slate-800 flex items-center justify-between gap-3">
-                <span class="text-[11px] text-slate-400">Extracted directly from official corporate recruitment campaign</span>
-                <a id="lightbox-apply-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white transition">
-                    <span>Apply Now</span>
-                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                </a>
             </div>
         </div>
     </div>
@@ -537,7 +515,6 @@
             selectedLocation: "ALL",
             selectedTimeHours: "ALL",
             selectedSource: "ALL",
-            posterOnly: false,
             searchQuery: "",
             statusTab: "UNREAD",
             antiSalesActive: true,
@@ -560,6 +537,13 @@
                     if (!state.portals || state.portals.length < DEFAULT_PORTALS.length) {
                         state.portals = [...DEFAULT_PORTALS];
                     }
+                }
+            } catch (err) {
+                console.warn("Could not load saved state:", err);
+            }
+            const antiSalesCheckbox = document.getElementById("anti-sales-toggle");
+            if (antiSalesCheckbox) antiSalesCheckbox.checked = state.antiSalesActive;
+        }
                 }
             } catch (err) {
                 console.warn("Could not load saved state:", err);
@@ -644,10 +628,22 @@
             return state.negativeKeywords.some(kw => kw && text.includes(kw.toLowerCase()));
         }
 
+        function computeFitScore(job) {
+            let score = 62;
+            const t = (job.title || "").toLowerCase();
+            if (job.category === "MNC_INTERN" || t.includes("intern") || t.includes("trainee") || t.includes("thực tập")) score += 16;
+            if (job.category === "BIZ_ACCOUNT" || t.includes("business") || t.includes("account") || t.includes("commercial")) score += 12;
+            if (job.location === "Hà Nội" || job.location === "TP. HCM") score += 6;
+            if (job.sourceType === "OFFICIAL") score += 7;
+            if (job.altUrl) score += 3;
+            if (job.minutesAgo <= 1440) score += 4;
+            return Math.min(99, score);
+        }
+
         function getFilteredJobs() {
             const q = state.searchQuery.trim().toLowerCase();
             const sortSelect = document.getElementById("sort-select");
-            const sortBy = sortSelect ? sortSelect.value : "NEWEST";
+            const sortBy = sortSelect ? sortSelect.value : "BEST_FIT";
 
             let list = state.jobs.filter(job => {
                 if (isBlockedByAntiSales(job)) return false;
@@ -664,7 +660,6 @@
                 if (state.selectedCategory !== "ALL" && job.category !== state.selectedCategory) return false;
                 if (state.selectedLocation !== "ALL" && job.location !== state.selectedLocation) return false;
                 if (state.selectedSource !== "ALL" && job.sourceType !== state.selectedSource) return false;
-                if (state.posterOnly && !job.poster) return false;
 
                 if (state.selectedTimeHours !== "ALL") {
                     const maxMinutes = Number(state.selectedTimeHours) * 60;
@@ -679,7 +674,12 @@
                 return true;
             });
 
-            if (sortBy === "OFFICIAL_FIRST") {
+            if (sortBy === "BEST_FIT") {
+                list.sort((a, b) => {
+                    const diff = computeFitScore(b) - computeFitScore(a);
+                    return diff !== 0 ? diff : a.minutesAgo - b.minutesAgo;
+                });
+            } else if (sortBy === "OFFICIAL_FIRST") {
                 list.sort((a, b) => {
                     if (a.sourceType === b.sourceType) return a.minutesAgo - b.minutesAgo;
                     return a.sourceType === "OFFICIAL" ? -1 : 1;
@@ -700,10 +700,10 @@
             document.getElementById("count-applied").textContent = unblocked.filter(j => state.appliedIds.includes(j.id)).length;
             document.getElementById("count-hidden").textContent = unblocked.filter(j => state.hiddenIds.includes(j.id)).length;
 
-            document.getElementById("stat-total").textContent = unblocked.length;
-            document.getElementById("stat-mnc").textContent = unblocked.filter(j => j.tier === "MNC").length;
-            document.getElementById("stat-audit").textContent = unblocked.filter(j => j.category === "AUDIT").length;
-            document.getElementById("stat-finance").textContent = unblocked.filter(j => ["CORP_FIN", "IB_FUNDS", "RISK_BANKING"].includes(j.category)).length;
+            document.getElementById("stat-total").textContent = activeFeed.length;
+            document.getElementById("stat-mnc").textContent = activeFeed.filter(j => j.category === "MNC_INTERN").length;
+            document.getElementById("stat-audit").textContent = activeFeed.filter(j => j.category === "BIZ_ACCOUNT").length;
+            document.getElementById("stat-finance").textContent = activeFeed.filter(j => ["AUDIT", "CORP_FIN", "IB_FUNDS", "RISK_BANKING"].includes(j.category)).length;
             document.getElementById("stat-blocked").textContent = state.blockedCount;
             document.getElementById("portal-count-badge").textContent = state.portals.length;
 
@@ -778,12 +778,18 @@
             emptyState.classList.add("hidden");
 
             container.innerHTML = jobs.map(job => {
-                const isFresh = job.minutesAgo <= 30;
+                const isFresh = job.minutesAgo <= 60;
                 const isSaved = state.savedIds.includes(job.id);
                 const isApplied = state.appliedIds.includes(job.id);
                 const isHidden = state.hiddenIds.includes(job.id);
                 const hasNote = Boolean(state.notes[job.id] && state.notes[job.id].trim());
                 const logoHtml = getFirmLogoHtml(job.company, "w-11 h-11");
+                const fitScore = computeFitScore(job);
+                const fitBadgeStyle = fitScore >= 88
+                    ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                    : fitScore >= 76
+                        ? "bg-sky-50 text-sky-700 border-sky-200"
+                        : "bg-slate-100 text-slate-600 border-slate-200";
 
                 return `
                     <article onclick="openJobDrawer('${job.id}')" class="group bg-white rounded-xl border ${isFresh ? 'border-emerald-300/90 shadow-sm' : 'border-slate-200'} hover:border-slate-300 hover:shadow-md transition-all p-4 sm:p-5 cursor-pointer relative animate-job-in">
@@ -802,6 +808,7 @@
                                             ${isFresh ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>' : ''}
                                             ${formatTimeAgo(job.minutesAgo)}
                                         </span>
+                                        <span class="px-2 py-0.5 rounded text-[11px] font-mono font-semibold border ${fitBadgeStyle}">${fitScore}% Fit</span>
                                     </div>
 
                                     <div class="flex items-center gap-1.5">
@@ -820,40 +827,11 @@
                             </div>
                         </div>
 
-                        ${job.poster ? `
-                            <div onclick="event.stopPropagation(); openPosterLightbox('${job.id}')" class="mb-3.5 rounded-xl bg-gradient-to-r ${job.poster.theme} p-3 sm:p-3.5 text-white border border-slate-700/80 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                <div class="flex items-center gap-3 min-w-0">
-                                    <div class="w-10 h-12 rounded-lg bg-white/10 border border-white/20 flex flex-col items-center justify-center shrink-0 relative overflow-hidden">
-                                        <div class="w-full h-1.5 absolute top-0 left-0" style="background-color: ${job.poster.accentColor}"></div>
-                                        <i data-lucide="file-image" class="w-4 h-4 text-white/90"></i>
-                                        <span class="text-[8px] font-mono uppercase tracking-tighter text-white/70 mt-0.5">FLYER</span>
-                                    </div>
-                                    <div class="min-w-0">
-                                        <div class="flex flex-wrap items-center gap-1.5 mb-0.5">
-                                            <span class="px-1.5 py-0.2 rounded text-[10px] font-mono font-bold uppercase tracking-wider text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
-                                            <span class="text-[11px] font-mono text-white/80">${job.poster.deadline}</span>
-                                        </div>
-                                        <p class="text-xs sm:text-sm font-bold tracking-tight text-white truncate">${job.poster.campaignName}</p>
-                                        <p class="text-[11px] text-white/75 truncate">${job.poster.tagline}</p>
-                                    </div>
-                                </div>
-                                <button type="button" class="self-start sm:self-center shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-[11px] font-semibold border border-white/20 transition">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
-                                    <span>View Official Poster</span>
-                                </button>
-                            </div>
-                        ` : `
-                            <div class="mb-3 flex items-center gap-1.5 text-[11px] text-slate-400">
-                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
-                                <span>Standard Corporate Requisition (No Campaign Poster)</span>
-                            </div>
-                        `}
-
                         <div class="bg-slate-50/90 rounded-lg p-3 border border-slate-200/80 mb-3.5">
                             <div class="flex items-center justify-between mb-1.5">
                                 <span class="text-[11px] font-mono font-semibold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
                                     <i data-lucide="cpu" class="w-3.5 h-3.5 text-emerald-600"></i>
-                                    AI JD Audit Summary
+                                    JD Intelligence Summary
                                 </span>
                                 <span class="text-[11px] font-mono text-emerald-700 font-medium bg-emerald-50 px-2 py-0.2 rounded border border-emerald-200/70">
                                     0% Sales Quota
@@ -871,7 +849,7 @@
                                 `).join("")}
                             </div>
 
-                            <div class="flex items-center gap-2">
+                            <div class="flex flex-wrap items-center gap-2">
                                 <button onclick="toggleSaveJob('${job.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition ${isSaved ? 'bg-amber-50 text-amber-700 border-amber-300' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">
                                     <i data-lucide="star" class="w-3.5 h-3.5 ${isSaved ? 'fill-amber-400 text-amber-500' : ''}"></i>
                                     <span>${isSaved ? 'Starred' : 'Save'}</span>
@@ -885,6 +863,13 @@
                                 <button onclick="toggleHideJob('${job.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 border border-transparent hover:border-slate-200 transition">
                                     <i data-lucide="${isHidden ? 'eye' : 'eye-off'}" class="w-4 h-4"></i>
                                 </button>
+
+                                ${job.altUrl ? `
+                                    <a href="${job.altUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 transition" title="Also verified on ${job.altSource || 'Secondary Board'}">
+                                        <span>${job.altSource || 'Mirror'}</span>
+                                        <i data-lucide="external-link" class="w-3 h-3"></i>
+                                    </a>
+                                ` : ''}
 
                                 <a href="${job.applyUrl}" target="_blank" rel="noopener noreferrer" onclick="markAppliedOnExternalClick('${job.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 hover:bg-emerald-700 text-white transition shadow-sm">
                                     <span>Apply Direct</span>
@@ -966,11 +951,9 @@
             state.selectedLocation = "ALL";
             state.selectedTimeHours = "ALL";
             state.selectedSource = "ALL";
-            state.posterOnly = false;
             state.searchQuery = "";
             state.statusTab = "UNREAD";
             document.getElementById("search-input").value = "";
-            syncPosterToggleUI();
             setTimeFilter("ALL");
             setLocationFilter("ALL");
             setSourceFilter("ALL");
@@ -979,20 +962,55 @@
             renderJobs();
         }
 
-        function togglePosterOnly() {
-            state.posterOnly = !state.posterOnly;
-            syncPosterToggleUI();
-            renderJobs();
+        function exportTrackedCsv() {
+            const tracked = state.jobs.filter(j => state.savedIds.includes(j.id) || state.appliedIds.includes(j.id));
+            const toast = document.getElementById("scan-toast");
+            if (tracked.length === 0) {
+                document.getElementById("scan-toast-msg").textContent = "Bạn chưa Star hoặc Mark Applied job nào để xuất CSV.";
+                toast.classList.remove("hidden");
+                toast.classList.add("flex");
+                return;
+            }
+            const rows = [
+                ["ID", "Company", "Tier", "Title", "Location", "Status", "Source", "ApplyURL", "Notes"],
+                ...tracked.map(j => [
+                    j.id,
+                    j.company,
+                    j.tier,
+                    j.title,
+                    j.location,
+                    state.appliedIds.includes(j.id) ? "Applied" : "Starred",
+                    j.sourceName,
+                    j.applyUrl,
+                    (state.notes[j.id] || "").replace(/\r?\n/g, " ")
+                ])
+            ];
+            const csvContent = "\uFEFF" + rows.map(r => r.map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(",")).join("\n");
+            const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `vn_radar_applications_${new Date().toISOString().slice(0, 10)}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
         }
 
-        function syncPosterToggleUI() {
-            const checkbox = document.getElementById("poster-only-toggle");
-            const pill = document.getElementById("quick-poster-pill");
-            if (checkbox) checkbox.checked = state.posterOnly;
-            if (pill) {
-                pill.className = state.posterOnly
-                    ? "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition bg-amber-50 text-amber-800 border-amber-300 shadow-xs"
-                    : "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:border-amber-200 hover:text-amber-800";
+        function buildOutreachPitch(job) {
+            const skills = (job.qualifications || []).slice(0, 2).join(" & ") || "analytical & business execution";
+            return `Dear ${job.company} Talent Acquisition Team,\n\nI am writing to express my strong interest in the ${job.title} position (${job.location}) listed on ${job.sourceName}. With hands-on foundation in ${skills} and a strong focus on structured business operations and commercial analysis, I am excited about the opportunity to contribute immediately to ${job.company}.\n\nI have attached my CV for your review and would welcome the chance to discuss how I can support your team.\n\nBest regards,\n[Your Name] | [Phone / LinkedIn]`;
+        }
+
+        function copyOutreachPitch() {
+            const textarea = document.getElementById("drawer-pitch-box");
+            if (!textarea) return;
+            textarea.select();
+            document.execCommand("copy");
+            const btn = document.getElementById("copy-pitch-btn");
+            if (btn) {
+                btn.textContent = "✓ Copied!";
+                setTimeout(() => { btn.textContent = "Copy Pitch"; }, 2000);
             }
         }
 
@@ -1140,8 +1158,9 @@
             const isSaved = state.savedIds.includes(job.id);
             const isApplied = state.appliedIds.includes(job.id);
             const noteVal = state.notes[job.id] || "";
+            const pitchText = buildOutreachPitch(job);
 
-            document.getElementById("drawer-job-id").textContent = `ID: #${job.id}`;
+            document.getElementById("drawer-job-id").textContent = `ID: #${job.id} • ${computeFitScore(job)}% Fit`;
             document.getElementById("drawer-content").innerHTML = `
                 <div class="flex items-start gap-3.5">
                     ${getFirmLogoHtml(job.company, "w-14 h-14")}
@@ -1156,25 +1175,10 @@
                     </div>
                 </div>
 
-                ${job.poster ? `
-                    <div onclick="openPosterLightbox('${job.id}')" class="rounded-xl bg-gradient-to-br ${job.poster.theme} p-4 text-white border border-slate-700 cursor-pointer hover:opacity-95 transition">
-                        <div class="flex items-center justify-between mb-1.5">
-                            <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
-                            <span class="text-xs font-mono text-white/80">${job.poster.deadline}</span>
-                        </div>
-                        <h3 class="text-sm font-bold">${job.poster.campaignName}</h3>
-                        <p class="text-xs text-white/80 mt-0.5">${job.poster.intake}</p>
-                        <div class="mt-3 flex items-center justify-between text-[11px] text-amber-300 font-semibold">
-                            <span>Click to inspect full campaign poster</span>
-                            <i data-lucide="maximize-2" class="w-4 h-4"></i>
-                        </div>
-                    </div>
-                ` : ''}
-
                 <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 space-y-2">
                     <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-900 flex items-center gap-1.5">
                         <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
-                        AI JD Screening & Anti-Sales Audit
+                        JD Intelligence & Anti-Sales Audit
                     </h3>
                     <ul class="space-y-1.5 text-xs text-slate-800 list-disc list-inside">
                         ${(job.aiSummary || []).map(s => `<li>${s}</li>`).join("")}
@@ -1182,10 +1186,18 @@
                 </div>
 
                 <div class="space-y-2">
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Key Qualifications</h3>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Extracted Requirements</h3>
                     <div class="flex flex-wrap gap-1.5">
                         ${(job.qualifications || []).map(q => `<span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">${q}</span>`).join("")}
                     </div>
+                </div>
+
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">1-Click HR / Cover Email Pitch</h3>
+                        <button id="copy-pitch-btn" type="button" onclick="copyOutreachPitch()" class="px-2.5 py-1 rounded-md bg-navy-900 hover:bg-emerald-700 text-white text-[11px] font-semibold transition">Copy Pitch</button>
+                    </div>
+                    <textarea id="drawer-pitch-box" rows="5" readonly class="w-full p-3 text-xs font-sans bg-slate-50 border border-slate-200 rounded-xl text-slate-700 leading-relaxed focus:outline-none">${pitchText}</textarea>
                 </div>
 
                 <div class="space-y-2">
@@ -1231,48 +1243,6 @@
             state.notes[jobId] = text;
             saveState();
             renderJobs();
-        }
-
-        function openPosterLightbox(jobId) {
-            const job = state.jobs.find(j => j.id === jobId);
-            if (!job || !job.poster) return;
-
-            document.getElementById("lightbox-firm-label").textContent = `${job.company} • ${job.location}`;
-            document.getElementById("lightbox-apply-btn").href = job.applyUrl;
-            document.getElementById("poster-lightbox-body").innerHTML = `
-                <div class="w-full max-w-md rounded-2xl bg-gradient-to-br ${job.poster.theme} p-6 sm:p-8 text-white border border-white/15 shadow-2xl space-y-5 relative overflow-hidden">
-                    <div class="flex items-center justify-between gap-3">
-                        ${getFirmLogoHtml(job.company, "w-12 h-12")}
-                        <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold text-slate-950" style="background-color: ${job.poster.accentColor}">${job.poster.badgeText}</span>
-                    </div>
-                    <div class="space-y-2">
-                        <p class="text-xs font-mono uppercase tracking-widest text-white/70">${job.company}</p>
-                        <h2 class="text-xl sm:text-2xl font-extrabold leading-tight tracking-tight">${job.poster.campaignName}</h2>
-                        <p class="text-xs sm:text-sm text-white/85">${job.poster.tagline}</p>
-                    </div>
-                    <div class="bg-black/30 rounded-xl p-4 border border-white/10 space-y-2">
-                        <div class="text-xs font-semibold text-white/90">${job.poster.intake}</div>
-                        <div class="text-xs font-mono" style="color: ${job.poster.accentColor}">${job.poster.deadline}</div>
-                    </div>
-                    <div class="space-y-2">
-                        <p class="text-[11px] font-mono uppercase tracking-wider text-white/60">Program Highlights</p>
-                        <ul class="space-y-1.5 text-xs text-white/90">
-                            ${(job.poster.perks || []).map(p => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full" style="background-color: ${job.poster.accentColor}"></span><span>${p}</span></li>`).join("")}
-                        </ul>
-                    </div>
-                </div>
-            `;
-
-            const modal = document.getElementById("poster-lightbox-modal");
-            modal.classList.remove("hidden");
-            modal.classList.add("flex");
-            lucide.createIcons();
-        }
-
-        function closePosterLightbox() {
-            const modal = document.getElementById("poster-lightbox-modal");
-            modal.classList.add("hidden");
-            modal.classList.remove("flex");
         }
 
         function openWatchlistModal() {
