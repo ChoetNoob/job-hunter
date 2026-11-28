@@ -1,9 +1,333 @@
 {
-  "lastUpdated": "2026-11-27T18:27:21.302977+00:00",
-  "newThisRun": 62,
-  "blockedThisRun": 41,
+  "lastUpdated": "2026-11-28T00:57:10.403379+00:00",
+  "newThisRun": 12,
+  "blockedThisRun": 40,
   "portalsMonitored": 105,
   "jobs": [
+    {
+      "id": "VN-EF7060",
+      "title": "Analyst, Wealth Operations",
+      "company": "Manulife",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=08982941aa8d03c2",
+      "poster": null,
+      "aiSummary": [
+        "Verified Analyst, Wealth Operations opening at Manulife in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "* **Responsibilities**:\n* Diligently work with the clients to obtain timely responses via email, hotline or direct.\n* Timely submission of responses and/or elections and ensure such instructions are received and accepted for processing by the custodian banks.\n* Verify entitlements with respective custodian banks for daily corporate action events.\n* Ensure accurate and timely processing of transactions, account opening into the systems.\n* Review reconciliation discrepancies and process necessary adjustments into the accounting system.\n* Acts as a liaison between onshore and proxy vendor including payment process.\n* Provide periodic reports to business units and/or clients.\n* Work within existing procedures and processes ensuring clear and concise documentation is created and maintained.\n* Provide support to the team as required, to participate in a regular program of industry specific training and interdepartmental cross training to ensure continuity of service.\n* Recognize lapses on different workflows and recommend/initiate process improvements/control measures\n* Actively participate in regular service calls with various internal clients.\n* Remain updated with relevant securities industry development and market-specific best practices\n    \n    \n  **Requirements**:\n* Bachelor’s degree in Finance or Accounting or any business-related course\n* With at least 2 years of Customer Service experience\n* Ability to work well independently as well as with others as part of a team\n* Ability to grasp new concepts and information quickly\n* Strong communication skills – both written and verbal\n* Strong customer service orientation\n* Should possess a desire to learn new skills, adapt and take on new challenges\n\n**About Manulife and John Hancock**\n\nManulife Financial Corporation is a leading international financial services provider, helping people make their decisions easier and lives better. To learn more about us, visit https://www.manulife.com/en/about/our-story.html.\n\n**Manulife is an Equal Opportunity Employer**\n\nAt Manulife/John Hancock, we embrace our diversity. We strive to attract, develop and retain a workforce that is as diverse as the customers we serve and to foster an inclusive work environment that embraces the strength of cultures and individuals. We are committed to fair recruitment, retention, advancement and compensation, and we administer all of our practices and programs without discrimination on the basis of race, ancestry, place of origin, colour, ",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B8DB42",
+      "title": "Trưởng phòng/Chuyên gia Nguồn vốn",
+      "company": "Saigon - Hanoi Securities JSC (SHS)",
+      "tier": "Big Corp",
+      "category": "RISK_BANKING",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495252474",
+      "poster": null,
+      "aiSummary": [
+        "Verified Trưởng phòng/Chuyên gia Nguồn vốn opening at Saigon - Hanoi Securities JSC (SHS) in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-EC7233",
+      "title": "Senior Financial Advisory Consultant",
+      "company": "Forvis Mazars in Vietnam",
+      "tier": "Big4",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493510251",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Financial Advisory Consultant opening at Forvis Mazars in Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B7D557",
+      "title": "[HN] GĐ Cao cấp Quan hệ KHDNL & Đầu tư",
+      "company": "TPBank",
+      "tier": "Big Corp",
+      "category": "IB_FUNDS",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491815431",
+      "poster": null,
+      "aiSummary": [
+        "Verified [HN] GĐ Cao cấp Quan hệ KHDNL & Đầu tư opening at TPBank in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-F8978D",
+      "title": "Financial Advisory Consultant",
+      "company": "Forvis Mazars in Vietnam",
+      "tier": "Big4",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490977510",
+      "poster": null,
+      "aiSummary": [
+        "Verified Financial Advisory Consultant opening at Forvis Mazars in Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-2FCE59",
+      "title": "Investment & Business Development Associate",
+      "company": "HongXiang",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4489864084",
+      "poster": null,
+      "aiSummary": [
+        "Verified Investment & Business Development Associate opening at HongXiang in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-F0C7EB",
+      "title": "[REMOTE] Investment Manager",
+      "company": "Glints",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4488675787",
+      "poster": null,
+      "aiSummary": [
+        "Verified [REMOTE] Investment Manager opening at Glints in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-575BDC",
+      "title": "Senior Associate - Transaction Services (Financial Due Diligence)",
+      "company": "PwC Vietnam",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487457196",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Associate - Transaction Services (Financial Due Diligence) opening at PwC Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-574449",
+      "title": "Chuyên viên Nguồn vốn",
+      "company": "Saigon - Hanoi Securities JSC (SHS)",
+      "tier": "Big Corp",
+      "category": "RISK_BANKING",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4488805929",
+      "poster": null,
+      "aiSummary": [
+        "Verified Chuyên viên Nguồn vốn opening at Saigon - Hanoi Securities JSC (SHS) in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-7A5739",
+      "title": "SR&T Consultant/Senior Consultant, M&A (Commercial Due Diligence)",
+      "company": "Deloitte",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484624502",
+      "poster": null,
+      "aiSummary": [
+        "Verified SR&T Consultant/Senior Consultant, M&A (Commercial Due Diligence) opening at Deloitte in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-29D593",
+      "title": "CVCC Phân tích tài chính (Phòng Quan hệ nhà đầu tư)",
+      "company": "ACCA Careers",
+      "tier": "Big Corp",
+      "category": "IB_FUNDS",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486847875",
+      "poster": null,
+      "aiSummary": [
+        "Verified CVCC Phân tích tài chính (Phòng Quan hệ nhà đầu tư) opening at ACCA Careers in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-095F95",
+      "title": "Senior Associate - Corporate Finance",
+      "company": "PwC",
+      "tier": "Big4",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T00:57:10.403379+00:00",
+      "discoveredAt": "2026-11-28T00:57:10.403379+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486170477",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Associate - Corporate Finance opening at PwC in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
     {
       "id": "VN-B41ECC",
       "title": "Thực Tập Sinh Kế Toán (Finance Intern)",
