@@ -3,7 +3,7 @@ import json
 import hashlib
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import requests
 
 try:
@@ -267,6 +267,201 @@ Rules:
 
 
 def send_telegram_alert(job: dict):
+    """Sends instant Telegram notification for newly discovered verified roles."""
+    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        return
+    try:
+        msg = (
+            f"🎯 <b>{job['company']}</b> ({job['tier']})\n"
+            f"📌 <b>{job['title']}</b>\n"
+            f"📍 {job['location']} • 🏷 {job['sourceName']}\n"
+            f"🔗 <a href=\"{job['applyUrl']}\">Apply Direct</a>"
+        )
+        requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            json={"chat_id": chat_id, "text": msg, "parse_mode": "HTML", "disable_web_page_preview": True},
+            timeout=8
+        )
+    except Exception:
+        pass
+
+
+def has_valid_job_title(title: str) -> bool:
+    """Ensures the entry is an actual job requisition rather than a service/PR article."""
+    t = (title or "").strip().lower()
+    if len(t) < 4 or len(t) > 160:
+        return False
+    return any(kw in t for kw in ROLE_SENIORITY_KEYWORDS)
+
+
+def is_tech_or_data_role(title: str) -> bool:
+    """Filters out software engineering, IT infrastructure, and pure data engineering roles."""
+    t = (title or "").strip().lower()
+    return any(kw in t for kw in TECH_DATA_EXCLUDE_KEYWORDS)
+
+
+def is_vietnam_location(location: str, title: str = "", description: str = "") -> bool:
+    """Verifies the role is based in Vietnam (Hà Nội, TP. HCM, or VN industrial hubs)."""
+    loc_lower = (location or "").lower()
+    title_lower = (title or "").lower()
+    combined = f"{loc_lower} {title_lower}"
+
+    foreign_markers = [
+        "singapore", "india", "bangalore", "hyderabad", "mumbai", "manila",
+        "philippines", "bangkok", "thailand", "kuala lumpur", "malaysia",
+        "jakarta", "indonesia", "tokyo", "japan", "seoul", "korea",
+        "china", "shanghai", "beijing", "hong kong", "taiwan", "taipei",
+        "united states", "usa", "uk", "london", "germany", "france", "australia"
+    ]
+    vn_markers = [
+        "vietnam", "viet nam", "việt nam", "hanoi", "ha noi", "hà nội",
+        "ho chi minh", "hồ chí minh", "hcmc", "hcm", "saigon", "sài gòn",
+        "binh duong", "bình dương", "dong nai", "đồng nai", "da nang", "đà nẵng",
+        "bac ninh", "bắc ninh", "hai phong", "hải phòng", "hung yen", "hưng yên",
+        "long an", "vinh phuc", "vĩnh phúc", "thu duc", "thủ đức"
+    ]
+
+    has_vn = any(m in combined for m in vn_markers)
+    if has_vn:
+        return True
+    if any(f in loc_lower for f in foreign_markers):
+        return False
+    return False
+
+
+def normalize_location(location: str) -> str:
+    """Standardizes city names into Hà Nội, TP. HCM, or Vietnam for clean UI filtering."""
+    loc = (location or "").lower()
+    if any(k in loc for k in ["hanoi", "ha noi", "hà nội", "hn", "bắc ninh", "bac ninh", "hải phòng", "hai phong", "hưng yên", "hung yen"]):
+        return "Hà Nội"
+    if any(k in loc for k in ["ho chi minh", "hồ chí minh", "hcmc", "hcm", "saigon", "sài gòn", "thủ đức", "thu duc", "bình dương", "binh duong", "đồng nai", "dong nai", "long an"]):
+        return "TP. HCM"
+    if "đà nẵng" in loc or "da nang" in loc:
+        return "Đà Nẵng"
+    return "Vietnam"
+
+
+def classify_tier(company: str) -> str:
+    """Classifies employer into Big4, Global Bank, Top Securities/Fund, MNC, or Big Corp."""
+    c = (company or "").lower()
+    if any(k in c for k in BIG4_FIRMS):
+        return "Big4"
+    if any(k in c for k in GLOBAL_BANKS):
+        return "Global Bank"
+    if any(k in c for k in FUNDS_IB):
+        return "Top Securities / Fund"
+    if any(k in c for k in MNC_FIRMS):
+        return "MNC"
+    if any(k in c for k in VN_BIG_CORP):
+        return "Big Corp"
+    return "MNC"
+
+
+def classify_category(title: str, tier: str) -> str:
+    """Maps job title into target functional tracks."""
+    t = (title or "").lower()
+    if any(k in t for k in ["intern", "trainee", "fresh", "graduate", "thực tập", "u-fresh"]):
+        return "MNC_INTERN"
+    if any(k in t for k in ["account", "business", "commercial", "strategy", "operations", "client", "partner", "kinh doanh", "vận hành"]):
+        return "BIZ_ACCOUNT"
+    if any(k in t for k in ["audit", "assurance", "kiểm toán", "tax", "thuế", "sox", "internal control"]):
+        return "AUDIT"
+    if any(k in t for k in ["investment", "equity", "research", "m&a", "private equity", "venture", "portfolio", "fund", "valuation", "deal advisory"]):
+        return "IB_FUNDS"
+    if any(k in t for k in ["risk", "treasury", "credit", "compliance", "aml", "banking", "liquidity", "quản trị rủi ro"]):
+        return "RISK_BANKING"
+    return "CORP_FIN"
+
+
+def is_relevant_target(title: str, company: str, tier: str) -> bool:
+    """Checks if job matches Intern, Business, Account, Finance, Audit, IB, or Banking tracks."""
+    if not has_valid_job_title(title) or is_tech_or_data_role(title):
+        return False
+    t = title.lower()
+    target_domains = [
+        "intern", "trainee", "fresh", "graduate", "thực tập",
+        "business", "account", "commercial", "strategy", "operations", "project",
+        "finance", "financial", "fp&a", "accounting", "accountant", "audit", "auditor",
+        "tax", "treasury", "risk", "investment", "equity", "valuation", "advisory",
+        "banking", "credit", "analyst", "tài chính", "kế toán", "kiểm toán", "phân tích"
+    ]
+    return any(d in t for d in target_domains)
+
+
+def is_sales_or_broker(title: str, description: str) -> bool:
+    """Blocks B2C sales, retail banking RM, insurance, and securities brokerage traps."""
+    t = (title or "").lower()
+    desc = (description or "").lower()
+
+    # Allow legitimate MNC/B2B Account Management, Account Intern & Sales Operations roles
+    safe_account_terms = ["account executive", "account manager", "account management", "account intern", "key account", "sales operations", "sales planning", "sales analyst"]
+    is_safe_account = any(s in t for s in safe_account_terms)
+
+    for kw in NEGATIVE_KEYWORDS:
+        if kw == "sales" and is_safe_account:
+            continue
+        if kw in t:
+            return True
+
+    desc_traps = [
+        "môi giới chứng khoán", "tư vấn bảo hiểm", "chỉ tiêu huy động",
+        "doanh số cá nhân", "mở thẻ tín dụng", "telesales", "cold calling"
+    ]
+    return any(trap in desc for trap in desc_traps)
+
+
+def parse_posted_timestamp(raw_val, fallback_iso: str) -> str:
+    """Normalizes Workday relative strings, dates, or timestamps into ISO 8601 UTC."""
+    if raw_val is None:
+        return fallback_iso
+    now = datetime.now(timezone.utc)
+    if isinstance(raw_val, datetime):
+        dt = raw_val if raw_val.tzinfo else raw_val.replace(tzinfo=timezone.utc)
+        return dt.isoformat()
+    if hasattr(raw_val, "isoformat"):
+        try:
+            return datetime(raw_val.year, raw_val.month, raw_val.day, tzinfo=timezone.utc).isoformat()
+        except Exception:
+            pass
+
+    s = str(raw_val).strip()
+    if not s or s.lower() in ("nan", "nat", "none"):
+        return fallback_iso
+
+    low = s.lower()
+    if "today" in low or "just" in low:
+        return now.isoformat()
+    if "yesterday" in low:
+        return (now - timedelta(days=1)).isoformat()
+    m_days = re.search(r"(\d+)\+?\s*days?\s*ago", low)
+    if m_days:
+        days = int(m_days.group(1))
+        if "+" in low:
+            days += 5
+        return (now - timedelta(days=days)).isoformat()
+
+    try:
+        cleaned = s.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(cleaned)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.isoformat()
+    except Exception:
+        pass
+
+    m_ymd = re.search(r"(\d{4}-\d{2}-\d{2})", s)
+    if m_ymd:
+        try:
+            dt = datetime.strptime(m_ymd.group(1), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+            return dt.isoformat()
+        except Exception:
+            pass
+
+    return fallback_iso
+
+
 def fetch_workday_job_detail(api_list_url: str, ext_path: str) -> dict:
     """Fetches real JD text and exact postedOn date from Workday's job detail endpoint."""
     try:
