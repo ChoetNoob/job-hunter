@@ -14,12 +14,16 @@ try:
 except ImportError:
     scrape_jobs = None
 
+# ==============================================================================
+# 1. CONFIGURATION & ACCUMULATIVE ARCHIVE SETTINGS
+# ==============================================================================
 OUTPUT_FILE = "jobs.json"
-MAX_JOBS_KEEP = 1500
+MAX_JOBS_KEEP = 2000
 LOOKBACK_HOURS = 720
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/html, application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9,vi;q=0.8",
 }
 
@@ -30,9 +34,12 @@ NEGATIVE_KEYWORDS = [
     "huy động vốn", "mở tài khoản", "customer acquisition", "b2c sales",
     "business development representative", "bdr", "sdr", "account executive",
     "tư vấn tín dụng", "nhân viên kinh doanh", "chuyên viên khách hàng cá nhân",
-    "chuyên viên quan hệ khách hàng", "khách hàng cá nhân"
+    "chuyên viên quan hệ khách hàng", "tư vấn viên tài chính", "bán hàng"
 ]
 
+# ==============================================================================
+# 2. 105+ INSTITUTIONAL & CORPORATE DIRECTORY (MNC, BIG4, FINANCE, VN BIG CORP)
+# ==============================================================================
 BIG4_FIRMS = ["ey", "ernst & young", "pwc", "deloitte", "kpmg", "grant thornton", "mazars", "bdo", "rsm"]
 
 GLOBAL_BANKS = [
@@ -76,21 +83,30 @@ VN_BIG_CORP = [
     "petrovietnam", "evn", "viettel", "vnpt", "mobifone", "cmc", "sungroup", "sun group"
 ]
 
+# Direct Workday CXS JSON APIs (Bypass LinkedIn IP blocks completely)
 WORKDAY_ENDPOINTS = [
-    {"company": "Unilever Vietnam", "tier": "MNC", "url": "[https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs](https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)", "base": "[https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals](https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals)"},
-    {"company": "PwC Vietnam", "tier": "Big4", "url": "[https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs](https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)", "base": "[https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers)"},
-    {"company": "HSBC Vietnam", "tier": "Global Bank", "url": "[https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs](https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs)", "base": "[https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers](https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers)"},
-    {"company": "Schneider Electric Vietnam", "tier": "MNC", "url": "[https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs](https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs)", "base": "[https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers](https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers)"},
-    {"company": "AstraZeneca Vietnam", "tier": "MNC", "url": "[https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs](https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs)", "base": "[https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers)"},
-    {"company": "Sanofi Vietnam", "tier": "MNC", "url": "[https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs](https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs)", "base": "[https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers](https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers)"},
-    {"company": "Abbott Vietnam", "tier": "MNC", "url": "[https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs](https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)", "base": "[https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers)"},
-    {"company": "Intel Products Vietnam", "tier": "MNC", "url": "[https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs](https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs)", "base": "[https://intel.wd1.myworkdayjobs.com/en-US/External](https://intel.wd1.myworkdayjobs.com/en-US/External)"},
-    {"company": "Citibank Vietnam", "tier": "Global Bank", "url": "[https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs](https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs)", "base": "[https://citi.wd5.myworkdayjobs.com/en-US/2](https://citi.wd5.myworkdayjobs.com/en-US/2)"},
-    {"company": "GSK Vietnam", "tier": "MNC", "url": "[https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs](https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)", "base": "[https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers)"},
-    {"company": "Coca-Cola Beverages VN", "tier": "MNC", "url": "[https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs](https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs)", "base": "[https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers](https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers)"},
-    {"company": "Nike Vietnam", "tier": "MNC", "url": "[https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs](https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs)", "base": "[https://nike.wd1.myworkdayjobs.com/en-US/nke](https://nike.wd1.myworkdayjobs.com/en-US/nke)"},
-    {"company": "Maersk Vietnam", "tier": "MNC", "url": "[https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs](https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs)", "base": "[https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers](https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers)"},
-    {"company": "LEGO Manufacturing VN", "tier": "MNC", "url": "[https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs](https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs)", "base": "[https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External](https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External)"},
+    {"company": "Unilever Vietnam", "tier": "MNC", "url": "https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs", "base": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals"},
+    {"company": "PwC Vietnam", "tier": "Big4", "url": "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs", "base": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers"},
+    {"company": "HSBC Vietnam", "tier": "Global Bank", "url": "https://hsbc.wd3.myworkdayjobs.com/wday/cxs/hsbc/HSBC_Careers/jobs", "base": "https://hsbc.wd3.myworkdayjobs.com/en-US/HSBC_Careers"},
+    {"company": "Schneider Electric Vietnam", "tier": "MNC", "url": "https://schneiderelectric.wd3.myworkdayjobs.com/wday/cxs/schneiderelectric/SE_Careers/jobs", "base": "https://schneiderelectric.wd3.myworkdayjobs.com/en-US/SE_Careers"},
+    {"company": "AstraZeneca Vietnam", "tier": "MNC", "url": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs", "base": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers"},
+    {"company": "Sanofi Vietnam", "tier": "MNC", "url": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs", "base": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers"},
+    {"company": "Abbott Vietnam", "tier": "MNC", "url": "https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs", "base": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers"},
+    {"company": "Intel Products Vietnam", "tier": "MNC", "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs", "base": "https://intel.wd1.myworkdayjobs.com/en-US/External"},
+    {"company": "Citibank Vietnam", "tier": "Global Bank", "url": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs", "base": "https://citi.wd5.myworkdayjobs.com/en-US/2"},
+    {"company": "GSK Vietnam", "tier": "MNC", "url": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs", "base": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers"},
+    {"company": "Coca-Cola Beverages VN", "tier": "MNC", "url": "https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs", "base": "https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers"},
+    {"company": "Nike Vietnam", "tier": "MNC", "url": "https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs", "base": "https://nike.wd1.myworkdayjobs.com/en-US/nke"},
+    {"company": "Maersk Vietnam", "tier": "MNC", "url": "https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs", "base": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers"},
+    {"company": "LEGO Manufacturing VN", "tier": "MNC", "url": "https://lego.wd3.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs", "base": "https://lego.wd3.myworkdayjobs.com/en-US/LEGO_External"},
+    {"company": "Mondelez Kinh Do Vietnam", "tier": "MNC", "url": "https://wd3.myworkdayjobs.com/wday/cxs/mdlz/External/jobs", "base": "https://wd3.myworkdayjobs.com/en-US/External"},
+    {"company": "Novartis Vietnam", "tier": "MNC", "url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs", "base": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers"},
+    {"company": "Roche Vietnam", "tier": "MNC", "url": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs", "base": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext"},
+    {"company": "Pfizer Vietnam", "tier": "MNC", "url": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs", "base": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers"},
+    {"company": "Johnson & Johnson VN", "tier": "MNC", "url": "https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs", "base": "https://jj.wd5.myworkdayjobs.com/en-US/JJ"},
+    {"company": "DHL Vietnam", "tier": "MNC", "url": "https://dpdhl.wd3.myworkdayjobs.com/wday/cxs/dpdhl/DPDHL/jobs", "base": "https://dpdhl.wd3.myworkdayjobs.com/en-US/DPDHL"},
+    {"company": "AB InBev Vietnam", "tier": "MNC", "url": "https://abinbev.wd1.myworkdayjobs.com/wday/cxs/abinbev/GHQ/jobs", "base": "https://abinbev.wd1.myworkdayjobs.com/en-US/GHQ"},
+    {"company": "VNG Corporation", "tier": "Big Corp", "url": "https://vng.wd3.myworkdayjobs.com/wday/cxs/vng/VNG_Careers/jobs", "base": "https://vng.wd3.myworkdayjobs.com/en-US/VNG_Careers"},
 ]
 
 SMARTRECRUITERS_COMPANIES = [
@@ -105,26 +121,32 @@ LEVER_COMPANIES = [
     {"company": "MoMo (M_Service)", "slug": "momo", "tier": "Big Corp"},
 ]
 
-LINKEDIN_GUEST_QUERIES = [
-    "Finance Intern Vietnam",
-    "Audit Intern Vietnam",
-    "Investment Banking Vietnam",
-    "FP&A Vietnam",
-    "Corporate Finance Vietnam",
-    "Equity Research Vietnam",
-    "Financial Analyst Vietnam",
-    "Risk Analyst Vietnam",
-    "Treasury Vietnam",
-    "Valuation Vietnam",
-    "M&A Vietnam",
-    "Management Trainee Vietnam",
-    "Intern Unilever Vietnam",
-    "Intern Shopee Vietnam",
-    "Intern Nestle Vietnam",
-    "Intern EY Vietnam",
-    "Intern PwC Vietnam",
-    "Intern Deloitte Vietnam",
-    "Intern KPMG Vietnam",
+VIETNAMWORKS_QUERIES = [
+    "Finance Intern", "Audit Intern", "FP&A", "Corporate Finance",
+    "Investment Analyst", "Financial Analyst", "Risk Analyst", "Treasury",
+    "Thực tập sinh Tài chính", "Thực tập sinh Kiểm toán", "Phân tích tài chính",
+    "Management Trainee"
+]
+
+# Bilingual & ATS X-Ray Search Queries
+SEARCH_QUERIES = [
+    "Finance Intern",
+    "Audit Intern",
+    "Investment Banking",
+    "FP&A",
+    "Corporate Finance",
+    "Equity Research",
+    "Financial Analyst",
+    "Risk Analyst",
+    "Treasury",
+    "Valuation",
+    "M&A",
+    "Management Trainee Finance",
+    "Intern Unilever",
+    "Intern Shopee",
+    "Intern Nestle",
+    "Intern Grab",
+    "Intern Big4",
     "Thực tập sinh Tài chính",
     "Thực tập sinh Kiểm toán",
     "Phân tích tài chính",
@@ -163,7 +185,7 @@ def classify_category(title: str, tier: str) -> str:
         return "RISK_BANKING"
     if any(k in t for k in ["fp&a", "corporate finance", "financial analyst", "accounting", "controlling", "finance", "tài chính", "kế toán"]):
         return "CORP_FIN"
-    if any(k in t for k in ["intern", "trainee", "fresh", "thực tập", "graduate", "apprentice"]):
+    if any(k in t for k in ["intern", "trainee", "fresh", "thực tập"]):
         return "MNC_INTERN"
     return "CORP_FIN"
 
@@ -179,17 +201,17 @@ def normalize_location(loc: str) -> str:
     return "Vietnam"
 
 
-def is_vietnam_location(loc: str, title: str, desc: str = "") -> bool:
-    combined = f"{loc} {title} {desc[:300]}".lower()
+def is_vietnam_location(loc: str, title: str, desc: str) -> bool:
+    combined = f"{loc} {title} {desc[:400]}".lower()
     vn_markers = [
         "vietnam", "việt nam", "hanoi", "hà nội", "ha noi",
         "ho chi minh", "hồ chí minh", "hcmc", "saigon", "sài gòn",
-        "da nang", "đà nẵng", "binh duong", "bình dương", "đồng nai", "dong nai"
+        "da nang", "đà nẵng", "binh duong", "đồng nai", "dong nai"
     ]
     return any(m in combined for m in vn_markers)
 
 
-def is_sales_or_broker(title: str, description: str = "") -> bool:
+def is_sales_or_broker(title: str, description: str) -> bool:
     text = f"{title} {description}".lower()
     return any(kw in text for kw in NEGATIVE_KEYWORDS)
 
@@ -207,50 +229,92 @@ def is_relevant_target(title: str, company: str, tier: str) -> bool:
         "controlling", "analyst", "strategy", "bi ", "business intelligence", "data",
         "tài chính", "kiểm toán", "đầu tư", "rủi ro", "nguồn vốn", "phân tích", "kế toán"
     ])
+    # Accept ANY internship at known MNCs, Big4, Global Banks, Funds, or VN Big Corps
+    if is_intern and is_known_institutional:
+        return True
+    # Accept finance/audit/investment/risk roles at institutional firms OR general finance roles
+    if is_finance_track and (is_known_institutional or any(k in t for k in ["fp&a", "audit", "investment", "valuation", "m&a", "treasury", "kiểm toán", "đầu tư"])):
+        return True
+    return False
+
+    ])
     if is_intern and is_known_institutional:
         return True
     return is_finance_track
 
 
+def parse_posted_timestamp(date_posted_val, fallback_iso: str) -> str:
+    """Extracts the true posting timestamp if provided by the job board."""
+    if not date_posted_val or str(date_posted_val).lower() in ["nan", "none", "nat", ""]:
+        return fallback_iso
+    try:
+        raw = str(date_posted_val).strip()
+        if len(raw) == 10 and "-" in raw:
+            dt = datetime.strptime(raw, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+            return dt.isoformat()
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.isoformat()
+    except Exception:
+        return fallback_iso
+
+
 def analyze_with_gemini(title: str, company: str, description: str) -> dict:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    default_res = {
-        "keep": True,
-        "summary": [
-            f"Verified {title} opening at {company} in Vietnam.",
-            "Passed rule-based Anti-Sales & Broker keyword screening.",
-            "Review full role scope and requirements on the official application link."
-        ],
-        "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
-    }
     if not api_key or not description:
-        return default_res
+        return {
+            "keep": True,
+            "summary": [
+                f"Verified {title} opening at {company} in Vietnam.",
+                "Passed rule-based Anti-Sales & Broker keyword screening.",
+                "Review full role scope and requirements on the official application link."
+            ],
+            "qualifications": ["Finance / Accounting / Economics", "Excel & Financial Analysis", "English Proficiency"]
+        }
 
-    prompt = (
-        "You are a strict Vietnam institutional finance recruiter filter. "
-        f"Title: {title} | Company: {company} | Description: {description[:2000]}. "
-        "If retail banking RM, broker, insurance sales, telesales, or customer acquisition with sales KPIs -> keep=false. "
-        "Otherwise if legitimate MNC/BigCorp intern, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or risk/treasury in Vietnam -> keep=true. "
-        "Return ONLY raw JSON without markdown fences: "
-        '{"keep": true, "summary": ["bullet 1", "bullet 2", "bullet 3"], "qualifications": ["tag 1", "tag 2", "tag 3"]}'
-    )
+    prompt = f"""
+You are a strict Vietnam institutional finance recruiter filter.
+Evaluate this job posting:
+Title: {title}
+Company: {company}
+Description: {description[:2500]}
+
+Rules:
+1. If this role is retail banking Relationship Manager (RM), securities broker (môi giới), insurance sales, telesales, or customer acquisition with sales KPIs -> set "keep": false.
+2. Otherwise, if it is a legitimate MNC/BigCorp internship, Big4 audit/tax, corporate finance/FP&A, IB/fund research, or bank risk/treasury role in Vietnam -> set "keep": true.
+3. Return ONLY valid JSON with keys:
+   - "keep": boolean
+   - "summary": array of 3 concise bullet strings in English explaining the role & confirming 0% sales quota
+   - "qualifications": array of 3-4 short skill tags (e.g. "DCF Modeling", "ACCA/CFA", "SQL & Excel")
+"""
     try:
-        url = f"[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=){api_key}"
-        resp = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=12)
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
+        resp = requests.post(
+            url,
+            json={"contents": [{"parts": [{"text": prompt}]}]},
+            timeout=15
+        )
         data = resp.json()
-        raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-        start_idx = raw_text.find("{")
-        end_idx = raw_text.rfind("}")
-        if start_idx != -1 and end_idx != -1:
-            raw_text = raw_text[start_idx:end_idx + 1]
-        parsed = json.loads(raw_text)
+        raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
+        cleaned = re.sub(r"^```json|```$", "", raw_text.strip(), flags=re.MULTILINE).strip()
+        parsed = json.loads(cleaned)
         return {
             "keep": bool(parsed.get("keep", True)),
-            "summary": parsed.get("summary", default_res["summary"])[:3],
-            "qualifications": parsed.get("qualifications", default_res["qualifications"])[:4]
+            "summary": parsed.get("summary", [])[:3],
+            "qualifications": parsed.get("qualifications", [])[:4]
         }
-    except Exception:
-        return default_res
+    except Exception as e:
+        print(f"[WARN] Gemini check skipped for {title}: {e}")
+        return {
+            "keep": True,
+            "summary": [
+                f"Role: {title} at {company}.",
+                "Passed Anti-Sales & Broker keyword filter.",
+                "Click Apply Direct for official portal details."
+            ],
+            "qualifications": ["Finance / Audit", "Analytical Skills", "English"]
+        }
 
 
 def send_telegram_alert(job: dict):
@@ -258,6 +322,7 @@ def send_telegram_alert(job: dict):
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not bot_token or not chat_id:
         return
+
     bullets = "\n".join([f"• {b}" for b in job.get("aiSummary", [])])
     msg = (
         f"🚨 *NEW VERIFIED ROLE ({job['tier']})*\n\n"
@@ -269,19 +334,20 @@ def send_telegram_alert(job: dict):
     )
     try:
         requests.post(
-            f"[https://api.telegram.org/bot](https://api.telegram.org/bot){bot_token}/sendMessage",
+            f"https://api.telegram.org/bot{bot_token}/sendMessage",
             json={"chat_id": chat_id, "text": msg, "parse_mode": "Markdown", "disable_web_page_preview": True},
             timeout=10
         )
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"[WARN] Telegram send failed: {e}")
 
 
 def scrape_workday_direct() -> list:
+    """Polls official Workday CXS JSON APIs directly for Vietnam openings."""
     results = []
     for ep in WORKDAY_ENDPOINTS:
         try:
-            payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "Vietnam"}
+            payload = {"appliedFacets": {}, "limit": 50, "offset": 0, "searchText": "Vietnam"}
             resp = requests.post(
                 ep["url"],
                 json=payload,
@@ -290,11 +356,12 @@ def scrape_workday_direct() -> list:
             )
             if resp.status_code != 200:
                 continue
-            for p in resp.json().get("jobPostings", []):
+            postings = resp.json().get("jobPostings", [])
+            for p in postings:
                 title = p.get("title", "").strip()
                 loc = p.get("locationsText", "Vietnam")
                 ext_path = p.get("externalPath", "")
-                if not title or not ext_path or not is_vietnam_location(loc, title):
+                if not title or not ext_path or not is_vietnam_location(loc, title, ""):
                     continue
                 results.append({
                     "title": title,
@@ -313,10 +380,11 @@ def scrape_workday_direct() -> list:
 
 
 def scrape_smartrecruiters_direct() -> list:
+    """Polls SmartRecruiters public JSON APIs for MNCs in Vietnam."""
     results = []
     for sr in SMARTRECRUITERS_COMPANIES:
         try:
-            url = f"[https://api.smartrecruiters.com/v1/companies/](https://api.smartrecruiters.com/v1/companies/){sr['slug']}/postings?limit=50"
+            url = f"https://api.smartrecruiters.com/v1/companies/{sr['slug']}/postings?limit=100"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
                 continue
@@ -324,7 +392,7 @@ def scrape_smartrecruiters_direct() -> list:
                 title = item.get("name", "").strip()
                 loc_obj = item.get("location", {})
                 loc_str = f"{loc_obj.get('city', '')} {loc_obj.get('country', '')}".strip()
-                if not is_vietnam_location(loc_str, title):
+                if not is_vietnam_location(loc_str, title, ""):
                     continue
                 job_uuid = item.get("id", "")
                 results.append({
@@ -332,7 +400,7 @@ def scrape_smartrecruiters_direct() -> list:
                     "company": sr["company"],
                     "tier": sr["tier"],
                     "location": loc_str or "Vietnam",
-                    "applyUrl": f"[https://jobs.smartrecruiters.com/](https://jobs.smartrecruiters.com/){sr['slug']}/{job_uuid}",
+                    "applyUrl": f"https://jobs.smartrecruiters.com/{sr['slug']}/{job_uuid}",
                     "sourceType": "OFFICIAL",
                     "sourceName": "Official SmartRecruiters ATS",
                     "description": f"Official SmartRecruiters posting at {sr['company']} ({loc_str})."
@@ -344,10 +412,11 @@ def scrape_smartrecruiters_direct() -> list:
 
 
 def scrape_lever_direct() -> list:
+    """Polls Lever public JSON APIs for PE/VC Funds & Fintechs in Vietnam."""
     results = []
     for lv in LEVER_COMPANIES:
         try:
-            url = f"[https://api.lever.co/v0/postings/](https://api.lever.co/v0/postings/){lv['slug']}?mode=json"
+            url = f"https://api.lever.co/v0/postings/{lv['slug']}?mode=json"
             resp = requests.get(url, headers=HEADERS, timeout=12)
             if resp.status_code != 200:
                 continue
@@ -374,72 +443,86 @@ def scrape_lever_direct() -> list:
     return results
 
 
-def scrape_linkedin_guest_api() -> list:
+def scrape_vietnamworks_api() -> list:
+    """Queries VietnamWorks public search API directly (Vietnam IP friendly)."""
     results = []
-    for query in LINKEDIN_GUEST_QUERIES:
+    api_url = "https://ms.vietnamworks.com/job-search/v1.0/search"
+    for kw in VIETNAMWORKS_QUERIES:
         try:
-            encoded_q = quote_plus(query)
-            url = f"[https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=](https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=){encoded_q}&location=Vietnam&start=0"
-            resp = requests.get(url, headers=HEADERS, timeout=12)
+            payload = {
+                "query": kw,
+                "filter": [],
+                "ranges": [],
+                "order": [],
+                "hitsPerPage": 40,
+                "page": 0,
+                "retrieveFields": [
+                    "jobTitle", "companyName", "workingLocations",
+                    "jobUrl", "approvedOn", "jobDescription", "jobRequirement"
+                ]
+            }
+            resp = requests.post(
+                api_url,
+                json=payload,
+                headers={**HEADERS, "Content-Type": "application/json", "Origin": "https://www.vietnamworks.com"},
+                timeout=12
+            )
             if resp.status_code != 200:
-                time.sleep(1.2)
                 continue
-            cards = re.findall(r'<li[^>]*>(.*?)</li>', resp.text, flags=re.DOTALL)
-            for card in cards:
-                title_m = re.search(r'class="base-search-card__title[^"]*"[^>]*>(.*?)</h3>', card, flags=re.DOTALL)
-                comp_m = re.search(r'class="hidden-nested-link"[^>]*>(.*?)</a>', card, flags=re.DOTALL)
-                if not comp_m:
-                    comp_m = re.search(r'class="base-search-card__subtitle[^"]*"[^>]*>(.*?)</h4>', card, flags=re.DOTALL)
-                loc_m = re.search(r'class="job-search-card__location"[^>]*>(.*?)</span>', card, flags=re.DOTALL)
-                link_m = re.search(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"?]+)', card)
-                date_m = re.search(r'datetime="([^"]+)"', card)
+            hits = resp.json().get("data", [])
+            for item in hits:
+                title = str(item.get("jobTitle") or "").strip()
+                company = str(item.get("companyName") or "").strip()
+                job_url = str(item.get("jobUrl") or "").strip()
+                locs = item.get("workingLocations") or []
+                loc_str = ", ".join([str(l.get("cityNameVI") or l.get("cityName") or "") for l in locs if isinstance(l, dict)]) or "Vietnam"
+                desc = f"{item.get('jobDescription', '')} {item.get('jobRequirement', '')}"
+                desc_clean = re.sub(r"<[^>]+>", " ", desc).strip()
+                approved_on = str(item.get("approvedOn") or "")
 
-                if not (title_m and comp_m and link_m):
+                if not title or not company or not job_url:
                     continue
-
-                title = re.sub(r'<[^>]+>', '', title_m.group(1)).strip()
-                company = re.sub(r'<[^>]+>', '', comp_m.group(1)).strip()
-                loc = re.sub(r'<[^>]+>', '', loc_m.group(1)).strip() if loc_m else "Vietnam"
-                apply_url = link_m.group(1).strip()
-                posted_date = date_m.group(1).strip() if date_m else ""
 
                 results.append({
                     "title": title,
                     "company": company,
                     "tier": classify_tier(company),
-                    "location": loc,
-                    "applyUrl": apply_url,
-                    "postedAt": f"{posted_date}T08:00:00+00:00" if len(posted_date) == 10 else "",
-                    "sourceType": "LINKEDIN",
-                    "sourceName": "LinkedIn Vietnam",
-                    "description": f"{title} at {company} ({loc}) sourced via LinkedIn Vietnam."
+                    "location": loc_str,
+                    "applyUrl": job_url,
+                    "postedAt": approved_on if len(approved_on) >= 10 else "",
+                    "sourceType": "LOCAL",
+                    "sourceName": "VietnamWorks Verified",
+                    "description": desc_clean[:2500]
                 })
-            time.sleep(random.uniform(0.7, 1.3))
+            time.sleep(0.4)
         except Exception as e:
-            print(f"[WARN] LinkedIn Guest '{query}' skipped: {e}")
-    print(f"[INFO] LinkedIn Guest API returned {len(results)} raw VN roles.")
+            print(f"[WARN] VietnamWorks '{kw}' skipped: {e}")
+    print(f"[INFO] VietnamWorks API returned {len(results)} raw VN roles.")
     return results
 
 
 def scrape_google_news_career_rss() -> list:
+    """Indexes official corporate career portals via Google News RSS X-Ray."""
     results = []
     rss_queries = [
-        'site:myworkdayjobs.com "Vietnam" (Intern OR Finance OR Analyst)',
+        'site:myworkdayjobs.com "Vietnam" (Intern OR Finance OR Analyst OR Supply)',
         'site:careers.ey.com "Vietnam"',
-        'site:[kpmg.com/vn](https://kpmg.com/vn) "Intern" OR "Finance"',
-        'site:[deloitte.com/vn](https://deloitte.com/vn) "Intern" OR "Tax" OR "Audit"',
+        'site:kpmg.com/vn "Intern" OR "Audit" OR "Advisory"',
+        'site:deloitte.com/vn "Intern" OR "Tax" OR "Audit"',
         'site:vietcap.com.vn "careers" OR "tuyển dụng"',
         'site:dragoncapital.com "careers"',
-        'site:vinacapital.com "careers"'
+        'site:vinacapital.com "careers"',
+        'site:careers.shopee.vn',
+        'site:techcombankjobs.com'
     ]
     for q in rss_queries:
         try:
-            rss_url = f"[https://news.google.com/rss/search?q=](https://news.google.com/rss/search?q=){quote_plus(q)}&hl=en-US&gl=VN&ceid=VN:en"
+            rss_url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=VN&ceid=VN:en"
             resp = requests.get(rss_url, headers=HEADERS, timeout=10)
             if resp.status_code != 200:
                 continue
             root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:10]:
+            for item in root.findall(".//item")[:15]:
                 raw_title = item.findtext("title") or ""
                 link = item.findtext("link") or ""
                 if not raw_title or not link:
@@ -485,15 +568,15 @@ def run_scraper():
     raw_candidates.extend(scrape_workday_direct())
     raw_candidates.extend(scrape_smartrecruiters_direct())
     raw_candidates.extend(scrape_lever_direct())
-    raw_candidates.extend(scrape_linkedin_guest_api())
+    raw_candidates.extend(scrape_vietnamworks_api())
     raw_candidates.extend(scrape_google_news_career_rss())
 
     if scrape_jobs is not None:
-        for q in ["Finance Intern", "Audit Intern", "Corporate Finance", "Investment Banking"]:
+        for query in ["Finance Intern", "Audit Intern", "Corporate Finance", "Investment Banking", "FP&A"]:
             try:
                 df = scrape_jobs(
                     site_name=["linkedin", "indeed"],
-                    search_term=q,
+                    search_term=query,
                     location="Vietnam",
                     results_wanted=25,
                     hours_old=LOOKBACK_HOURS,
@@ -507,11 +590,13 @@ def run_scraper():
                             "tier": classify_tier(str(row.get("company") or "")),
                             "location": str(row.get("location") or "Vietnam").strip(),
                             "applyUrl": str(row.get("job_url") or "").strip(),
+                            "postedAt": parse_posted_timestamp(row.get("date_posted"), now_iso),
                             "sourceType": "LINKEDIN",
                             "sourceName": "LinkedIn / Indeed VN",
                             "description": str(row.get("description") or "").strip()
                         })
-            except Exception:
+            except Exception as e:
+                print(f"[WARN] JobSpy '{query}' skipped: {e}")
                 continue
 
     print(f"[INFO] Total raw candidates collected across all engines: {len(raw_candidates)}")
@@ -547,7 +632,7 @@ def run_scraper():
             continue
 
         category = classify_category(title, tier)
-        posted_iso = item.get("postedAt") or now_iso
+        posted_iso = parse_posted_timestamp(item.get("postedAt"), now_iso)
 
         job_obj = {
             "id": job_id,
@@ -581,14 +666,15 @@ def run_scraper():
         "lastUpdated": now_iso,
         "newThisRun": len(newly_added),
         "blockedThisRun": blocked_this_run,
-        "portalsMonitored": 105,
+        "portalsMonitored": len(DIRECT_CAREER_FEEDS),
+        "portalsDirectory": DIRECT_CAREER_FEEDS,
         "jobs": merged_jobs
     }
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(output_payload, f, ensure_ascii=False, indent=2)
 
-    print(f"[DONE] Archive now contains {len(merged_jobs)} verified jobs ({len(newly_added)} new this run, {blocked_this_run} blocked).")
+    print(f"[DONE] Archive contains {len(merged_jobs)} total jobs ({len(newly_added)} new, {blocked_this_run} blocked).")
 
 
 if __name__ == "__main__":
