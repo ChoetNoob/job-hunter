@@ -184,11 +184,49 @@ SENIOR_EXCLUDE_PATTERNS = [
     re.compile(r"giám đốc", re.I),
 ]
 
-# Reject any senior/experienced leadership titles even if combined with other terms
-SENIOR_EXCLUDE_KEYWORDS = [
-    "senior", "sr.", "sr ", "manager", "director", "head of", "lead",
-    "supervisor", "chief", "vp ", "vice president", "principal",
-    "trưởng phòng", "trưởng nhóm", "quản lý", "giám đốc"
+TECH_DATA_EXCLUDE_PATTERNS = [
+    re.compile(r"\bdeveloper\b", re.I),
+    re.compile(r"\bsoftware\b", re.I),
+    re.compile(r"\bback-?end\b", re.I),
+    re.compile(r"\bfront-?end\b", re.I),
+    re.compile(r"\bfull-?stack\b", re.I),
+    re.compile(r"\bdevops\b", re.I),
+    re.compile(r"\bsre\b", re.I),
+    re.compile(r"\bdata engineer\b", re.I),
+    re.compile(r"\bdata scientist\b", re.I),
+    re.compile(r"\bdata analyst\b", re.I),
+    re.compile(r"\bmachine learning\b", re.I),
+    re.compile(r"\bai engineer\b", re.I),
+    re.compile(r"\bdeep learning\b", re.I),
+    re.compile(r"\bqa\b", re.I),
+    re.compile(r"\btester\b", re.I),
+    re.compile(r"\bui/ux\b", re.I),
+    re.compile(r"\bux/ui\b", re.I),
+    re.compile(r"\bproduct designer\b", re.I),
+    re.compile(r"\bmobile engineer\b", re.I),
+    re.compile(r"\bios\b", re.I),
+    re.compile(r"\bandroid\b", re.I),
+    re.compile(r"\bflutter\b", re.I),
+    re.compile(r"\breact\b", re.I),
+    re.compile(r"\bnode\.?js\b", re.I),
+    re.compile(r"\bgolang\b", re.I),
+    re.compile(r"\bpython\b", re.I),
+    re.compile(r"\bc\+\+\b", re.I),
+    re.compile(r"(?:^|\s)\.net\b", re.I),
+    re.compile(r"\bcloud engineer\b", re.I),
+    re.compile(r"\bcybersecurity\b", re.I),
+    re.compile(r"\bnetwork engineer\b", re.I),
+    re.compile(r"\bsystem admin\b", re.I),
+    re.compile(r"\bit support\b", re.I),
+    re.compile(r"\bhelpdesk\b", re.I),
+    re.compile(r"\bscrum master\b", re.I),
+    re.compile(r"lập trình", re.I),
+    re.compile(r"kỹ sư phần mềm", re.I),
+    re.compile(r"phát triển phần mềm", re.I),
+    re.compile(r"khoa học dữ liệu", re.I),
+    re.compile(r"kiểm thử", re.I),
+    re.compile(r"quản trị mạng", re.I),
+    re.compile(r"hạ tầng it", re.I),
 ]
 
 
@@ -330,20 +368,8 @@ def has_valid_job_title(title: str) -> bool:
 
 def is_tech_or_data_role(title: str) -> bool:
     """Filters out software engineering, IT infrastructure, and pure data engineering roles."""
-    t = (title or "").strip().lower()
-    for kw in TECH_DATA_EXCLUDE_KEYWORDS:
-        if re.search(rf"\b{re.escape(kw.strip())}\b", t):
-            return True
-    return False
-    if any(s in t for s in SENIOR_EXCLUDE_KEYWORDS):
-        return False
-    return any(kw in t for kw in INTERN_REQUIRED_KEYWORDS)
-
-
-def is_tech_or_data_role(title: str) -> bool:
-    """Filters out software engineering, IT infrastructure, and pure data engineering roles."""
-    t = (title or "").strip().lower()
-    return any(kw in t for kw in TECH_DATA_EXCLUDE_KEYWORDS)
+    t = (title or "").strip()
+    return any(rx.search(t) for rx in TECH_DATA_EXCLUDE_PATTERNS)
 
 
 def is_vietnam_location(location: str, title: str = "", description: str = "") -> bool:
