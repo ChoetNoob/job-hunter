@@ -495,8 +495,27 @@
         ];
 
         const INTERN_REQUIRED_MARKERS = [
-            "intern", "internship", "trainee", "fresh", "graduate",
-            "u-fresh", "apprentice", "co-op", "coop", "thực tập", "tập sự", "tts"
+            /\bintern(ship|s)?\b/i, /\btrainee\b/i, /\bfresh(er| graduate)?\b/i,
+            /\bu-?fresh\b/i, /\bapprentice\b/i, /\bco-?op\b/i, /\btts\b/i,
+            /thực tập/i, /tập sự/i
+        ];
+
+        const SENIOR_ROLE_BLOCKLIST = [
+            /\bsenior\b/i, /\bsr\.?\b/i, /\bmanager\b/i, /\bdirector\b/i,
+            /\bhead of\b/i, /\bteam lead\b/i, /\btech lead\b/i, /\blead\b/i,
+            /\bsupervisor\b/i, /\bchief\b/i, /\bvp\b/i, /\bvice president\b/i,
+            /\bprincipal\b/i, /trưởng phòng/i, /trưởng nhóm/i, /quản lý/i, /giám đốc/i
+        ];
+
+        const TECH_DATA_BLOCKLIST = [
+            /\bdeveloper\b/i, /\bsoftware\b/i, /\bback-?end\b/i, /\bfront-?end\b/i,
+            /\bfull-?stack\b/i, /\bdevops\b/i, /\bdata engineer\b/i, /\bdata scientist\b/i,
+            /\bdata analyst\b/i, /\bmachine learning\b/i, /\bai engineer\b/i,
+            /\bqa\b/i, /\btester\b/i, /\bui\/ux\b/i, /\bux\/ui\b/i,
+            /\bios\b/i, /\bandroid\b/i, /\bflutter\b/i, /\breact\b/i, /\bnode\.?js\b/i,
+            /\bgolang\b/i, /\bpython\b/i, /\bc\+\+\b/i, /\.net\b/i,
+            /\bcloud engineer\b/i, /\bcybersecurity\b/i, /\bit support\b/i, /\bhelpdesk\b/i,
+            /lập trình/i, /kỹ sư phần mềm/i, /khoa học dữ liệu/i, /kiểm thử/i
         ];
 
         const SENIOR_ROLE_BLOCKLIST = [
@@ -599,10 +618,45 @@
             const c = name.toLowerCase();
             let bg = "bg-slate-800 text-white";
             let label = name.split(/[\s&()/-]+/).filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase() || "VN";
+
+            if (c.includes("ey") || c.includes("ernst")) { bg = "bg-zinc-900 text-yellow-400 border border-yellow-500/40"; label = "EY"; }
+            else if (c.includes("pwc")) { bg = "bg-orange-600 text-white"; label = "PwC"; }
+            else if (c.includes("deloitte")) { bg = "bg-emerald-900 text-lime-400"; label = "D."; }
+            else if (c.includes("kpmg")) { bg = "bg-blue-900 text-white"; label = "KPMG"; }
+            else if (c.includes("unilever")) { bg = "bg-blue-600 text-white"; label = "U"; }
+            else if (c.includes("p&g") || c.includes("procter")) { bg = "bg-sky-700 text-white"; label = "P&G"; }
+            else if (c.includes("nestl")) { bg = "bg-amber-800 text-white"; label = "N"; }
+            else if (c.includes("shopee")) { bg = "bg-orange-500 text-white"; label = "S"; }
+            else if (c.includes("grab")) { bg = "bg-emerald-600 text-white"; label = "Grab"; }
+            else if (c.includes("hsbc")) { bg = "bg-red-600 text-white"; label = "HSBC"; }
+            else if (c.includes("citi")) { bg = "bg-blue-800 text-white"; label = "Citi"; }
+            else if (c.includes("standard chartered")) { bg = "bg-teal-700 text-white"; label = "SC"; }
+            else if (c.includes("techcombank")) { bg = "bg-red-700 text-white"; label = "TCB"; }
+            else if (c.includes("vietcombank")) { bg = "bg-emerald-700 text-white"; label = "VCB"; }
+            else if (c.includes("fpt")) { bg = "bg-orange-600 text-white"; label = "FPT"; }
+            else if (c.includes("vin")) { bg = "bg-rose-700 text-white"; label = "VIN"; }
+            else if (c.includes("masan")) { bg = "bg-red-800 text-white"; label = "MSN"; }
+            else {
+                const palette = [
+                    "bg-slate-800 text-white",
+                    "bg-indigo-700 text-white",
+                    "bg-sky-700 text-white",
+                    "bg-teal-700 text-white",
+                    "bg-emerald-700 text-white",
+                    "bg-amber-700 text-white"
+                ];
+                let hash = 0;
+                for (let i = 0; i < name.length; i++) hash = name.charCodeAt(i) + ((hash << 5) - hash);
+                bg = palette[Math.abs(hash) % palette.length];
+            }
+
+            return `<div class="${sizeClass} rounded-xl ${bg} flex items-center justify-center font-mono font-bold text-xs tracking-tight shrink-0 shadow-xs">${label}</div>`;
+        }
+
         function isInternRoleTitle(title) {
-            const t = (title || "").toLowerCase();
-            const hasIntern = INTERN_REQUIRED_MARKERS.some(m => t.includes(m));
-            const hasSenior = SENIOR_ROLE_BLOCKLIST.some(s => t.includes(s));
+            const t = (title || "").trim();
+            const hasIntern = INTERN_REQUIRED_MARKERS.some(rx => rx.test(t));
+            const hasSenior = SENIOR_ROLE_BLOCKLIST.some(rx => rx.test(t));
             return hasIntern && !hasSenior;
         }
 
@@ -617,11 +671,11 @@
         }
 
         function isBlockedByAntiSales(job) {
-            const titleLower = (job.title || "").toLowerCase();
+            const titleRaw = (job.title || "").trim();
             // Strictly enforce Intern / Trainee / Fresher roles only
-            if (!isInternRoleTitle(titleLower)) return true;
+            if (!isInternRoleTitle(titleRaw)) return true;
             // Always drop Tech / Dev / Data roles
-            if (TECH_DATA_BLOCKLIST.some(tk => titleLower.includes(tk))) return true;
+            if (TECH_DATA_BLOCKLIST.some(rx => rx.test(titleRaw))) return true;
 
             if (!state.antiSalesActive) return false;
             if (job.isSalesTrap) return true;
