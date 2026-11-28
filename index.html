@@ -544,14 +544,6 @@
             const antiSalesCheckbox = document.getElementById("anti-sales-toggle");
             if (antiSalesCheckbox) antiSalesCheckbox.checked = state.antiSalesActive;
         }
-                }
-            } catch (err) {
-                console.warn("Could not load saved state:", err);
-            }
-            const antiSalesCheckbox = document.getElementById("anti-sales-toggle");
-            if (antiSalesCheckbox) antiSalesCheckbox.checked = state.antiSalesActive;
-            syncPosterToggleUI();
-        }
 
         function saveState() {
             try {
