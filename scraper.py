@@ -3,10 +3,7 @@ import json
 import hashlib
 import re
 import time
-import random
 from datetime import datetime, timezone
-from urllib.parse import quote_plus
-import xml.etree.ElementTree as ET
 import requests
 
 try:
@@ -32,9 +29,23 @@ NEGATIVE_KEYWORDS = [
     "relationship manager", "rm ", "chuyên viên tư vấn tài chính cá nhân",
     "bảo hiểm", "insurance", "tín dụng cá nhân", "cộng tác viên kinh doanh",
     "huy động vốn", "mở tài khoản", "customer acquisition", "b2c sales",
-    "business development representative", "bdr", "sdr", "account executive",
+    "business development representative", "bdr", "sdr",
     "tư vấn tín dụng", "nhân viên kinh doanh", "chuyên viên khách hàng cá nhân",
     "chuyên viên quan hệ khách hàng", "tư vấn viên tài chính", "bán hàng"
+]
+
+# Strict Tech / Dev / Data exclusion list
+TECH_DATA_EXCLUDE_KEYWORDS = [
+    "developer", "software engineer", "software", "backend", "back-end",
+    "frontend", "front-end", "fullstack", "full-stack", "devops", "sre",
+    "data engineer", "data scientist", "data analyst", "machine learning",
+    "ai engineer", "deep learning", "qa engineer", "tester", "automation test",
+    "ui/ux", "ux/ui", "product designer", "mobile engineer", "ios", "android",
+    "flutter", "react", "nodejs", "java ", "golang", "python developer",
+    "c++", ".net", "php", "cloud engineer", "cybersecurity", "network engineer",
+    "system admin", "it support", "helpdesk", "scrum master", "tech lead",
+    "lập trình", "kỹ sư phần mềm", "phát triển phần mềm", "dữ liệu", "khoa học dữ liệu",
+    "kiểm thử", "quản trị mạng", "hạ tầng it"
 ]
 
 # ==============================================================================
@@ -121,37 +132,28 @@ LEVER_COMPANIES = [
     {"company": "MoMo (M_Service)", "slug": "momo", "tier": "Big Corp"},
 ]
 
-VIETNAMWORKS_QUERIES = [
-    "Finance Intern", "Audit Intern", "FP&A", "Corporate Finance",
-    "Investment Analyst", "Financial Analyst", "Risk Analyst", "Treasury",
-    "Thực tập sinh Tài chính", "Thực tập sinh Kiểm toán", "Phân tích tài chính",
-    "Management Trainee"
+GREENHOUSE_COMPANIES = [
+    {"company": "Shopee Vietnam", "slug": "shopee", "tier": "MNC"},
+    {"company": "TikTok / ByteDance VN", "slug": "bytedance", "tier": "MNC"},
 ]
 
-# Bilingual & ATS X-Ray Search Queries
-SEARCH_QUERIES = [
-    "Finance Intern",
-    "Audit Intern",
-    "Investment Banking",
-    "FP&A",
-    "Corporate Finance",
-    "Equity Research",
-    "Financial Analyst",
-    "Risk Analyst",
-    "Treasury",
-    "Valuation",
-    "M&A",
-    "Management Trainee Finance",
-    "Intern Unilever",
-    "Intern Shopee",
-    "Intern Nestle",
-    "Intern Grab",
-    "Intern Big4",
-    "Thực tập sinh Tài chính",
-    "Thực tập sinh Kiểm toán",
-    "Phân tích tài chính",
-    "Phân tích đầu tư",
-    "Quản trị rủi ro"
+VIETNAMWORKS_QUERIES = [
+    "Finance Intern", "Audit Intern", "Business Intern", "Account Intern",
+    "Account Executive", "Account Management", "Business Analyst", "Business Operations",
+    "FP&A", "Corporate Finance", "Investment Analyst", "Financial Analyst",
+    "Thực tập sinh Tài chính", "Thực tập sinh Kiểm toán", "Thực tập sinh Kinh doanh",
+    "Management Trainee", "Commercial Intern"
+]
+
+# Mandatory role/seniority markers so service pages (e.g. "Financial Statement Audit") are NEVER treated as jobs
+ROLE_SENIORITY_KEYWORDS = [
+    "intern", "trainee", "fresh", "graduate", "apprentice",
+    "analyst", "associate", "specialist", "officer", "executive",
+    "coordinator", "assistant", "advisor", "consultant", "auditor",
+    "accountant", "controller", "manager", "lead", "head", "director",
+    "vp", "vice president", "staff", "senior", "junior", "expert",
+    "thực tập", "chuyên viên", "nhân viên", "trợ lý", "kế toán",
+    "kiểm toán viên", "trưởng nhóm", "trưởng phòng", "quản lý", "giám đốc"
 ]
 
 
@@ -177,17 +179,19 @@ def classify_tier(company: str) -> str:
 
 def classify_category(title: str, tier: str) -> str:
     t = title.lower()
+    if any(k in t for k in ["intern", "trainee", "fresh", "thực tập", "apprentice", "graduate"]):
+        return "MNC_INTERN"
     if any(k in t for k in ["audit", "assurance", "kiểm toán", "tax", "thuế", "due diligence"]):
         return "AUDIT"
+    if any(k in t for k in ["account", "business", "commercial", "strategy", "operations", "partnership", "client", "thương mại"]):
+        return "BIZ_ACCOUNT"
     if any(k in t for k in ["investment banking", "m&a", "equity research", "private equity", "venture capital", "fund", "portfolio", "valuation", "đầu tư"]):
         return "IB_FUNDS"
     if any(k in t for k in ["risk", "treasury", "credit", "global markets", "compliance", "basel", "rủi ro", "nguồn vốn"]):
         return "RISK_BANKING"
     if any(k in t for k in ["fp&a", "corporate finance", "financial analyst", "accounting", "controlling", "finance", "tài chính", "kế toán"]):
         return "CORP_FIN"
-    if any(k in t for k in ["intern", "trainee", "fresh", "thực tập"]):
-        return "MNC_INTERN"
-    return "CORP_FIN"
+    return "BIZ_ACCOUNT"
 
 
 def normalize_location(loc: str) -> str:
@@ -216,24 +220,51 @@ def is_sales_or_broker(title: str, description: str) -> bool:
     return any(kw in text for kw in NEGATIVE_KEYWORDS)
 
 
+def is_tech_or_data_role(title: str) -> bool:
+    """Drops all software dev, IT engineering, and pure data roles."""
+    t = f" {(title or '').lower()} "
+    return any(kw in t for kw in TECH_DATA_EXCLUDE_KEYWORDS)
+
+
+def has_valid_job_title(title: str) -> bool:
+    """Ensures the string is an actual job position, not a generic service/article headline."""
+    t = (title or "").strip().lower()
+    if len(t) < 5 or len(t) > 140:
+        return False
+    if is_tech_or_data_role(t):
+        return False
+    # Reject obvious non-job web page titles
+    bad_phrases = ["careers at", "jobs at", "tuyển dụng tại", "why ", "overview", "services", "about us"]
+    if any(bp in t for bp in bad_phrases):
+        return False
+    return any(rk in t for rk in ROLE_SENIORITY_KEYWORDS)
+
+
 def is_relevant_target(title: str, company: str, tier: str) -> bool:
+    if not has_valid_job_title(title):
+        return False
     t = title.lower()
     c = company.lower()
     is_intern = any(k in t for k in ["intern", "trainee", "fresh", "thực tập", "apprentice", "graduate"])
     is_known_institutional = any(
         k in c for k in (BIG4_FIRMS + GLOBAL_BANKS + FUNDS_IB + MNC_FIRMS + VN_BIG_CORP)
     )
-    is_finance_track = any(k in t for k in [
+    is_target_track = any(k in t for k in [
         "finance", "financial", "audit", "assurance", "tax", "fp&a", "investment",
         "equity", "valuation", "m&a", "treasury", "risk", "credit", "accounting",
-        "controlling", "analyst", "strategy", "bi ", "business intelligence", "data",
-        "tài chính", "kiểm toán", "đầu tư", "rủi ro", "nguồn vốn", "phân tích", "kế toán"
+        "controlling", "analyst", "strategy", "business", "account", "commercial",
+        "operations", "client", "partnership", "brand", "marketing", "supply chain",
+        "tài chính", "kiểm toán", "đầu tư", "rủi ro", "nguồn vốn", "phân tích",
+        "kế toán", "kinh doanh", "thương mại", "vận hành"
     ])
-    # Accept ANY internship at known MNCs, Big4, Global Banks, Funds, or VN Big Corps
-    if is_intern and is_known_institutional:
+    # Accept ANY non-tech internship/trainee role (especially at MNCs, Big4, Banks, Funds, VN Big Corps, or general internships)
+    if is_intern:
         return True
-    # Accept finance/audit/investment/risk roles at institutional firms OR general finance roles
-    if is_finance_track and (is_known_institutional or any(k in t for k in ["fp&a", "audit", "investment", "valuation", "m&a", "treasury", "kiểm toán", "đầu tư"])):
+    # Accept Business, Account, Finance, Audit roles at institutional firms OR clear Business/Account/Finance titles
+    if is_target_track and (
+        is_known_institutional
+        or any(k in t for k in ["account", "business analyst", "business operations", "fp&a", "audit", "investment", "valuation", "m&a", "treasury", "kiểm toán", "đầu tư"])
+    ):
         return True
     return False
 
@@ -438,6 +469,37 @@ def scrape_lever_direct() -> list:
     return results
 
 
+def scrape_greenhouse_direct() -> list:
+    """Polls Greenhouse public JSON boards for Vietnam openings."""
+    results = []
+    for gh in GREENHOUSE_COMPANIES:
+        try:
+            url = f"https://boards-api.greenhouse.io/v1/boards/{gh['slug']}/jobs?content=true"
+            resp = requests.get(url, headers=HEADERS, timeout=12)
+            if resp.status_code != 200:
+                continue
+            for item in resp.json().get("jobs", []):
+                title = item.get("title", "").strip()
+                loc = item.get("location", {}).get("name", "")
+                apply_url = item.get("absolute_url", "")
+                if not title or not apply_url or not is_vietnam_location(loc, title, ""):
+                    continue
+                results.append({
+                    "title": title,
+                    "company": gh["company"],
+                    "tier": gh["tier"],
+                    "location": loc,
+                    "applyUrl": apply_url,
+                    "sourceType": "OFFICIAL",
+                    "sourceName": "Official Greenhouse ATS",
+                    "description": re.sub(r"<[^>]+>", " ", item.get("content", ""))[:2000]
+                })
+        except Exception as e:
+            print(f"[WARN] Greenhouse {gh['company']} skipped: {e}")
+    print(f"[INFO] Greenhouse ATS returned {len(results)} raw VN roles.")
+    return results
+
+
 def scrape_vietnamworks_api() -> list:
     """Queries VietnamWorks public search API directly (Vietnam IP friendly)."""
     results = []
@@ -496,58 +558,21 @@ def scrape_vietnamworks_api() -> list:
     return results
 
 
-def scrape_google_news_career_rss() -> list:
-    """Indexes official corporate career portals via Google News RSS X-Ray."""
-    results = []
-    rss_queries = [
-        'site:myworkdayjobs.com "Vietnam" (Intern OR Finance OR Analyst OR Supply)',
-        'site:careers.ey.com "Vietnam"',
-        'site:kpmg.com/vn "Intern" OR "Audit" OR "Advisory"',
-        'site:deloitte.com/vn "Intern" OR "Tax" OR "Audit"',
-        'site:vietcap.com.vn "careers" OR "tuyển dụng"',
-        'site:dragoncapital.com "careers"',
-        'site:vinacapital.com "careers"',
-        'site:careers.shopee.vn',
-        'site:techcombankjobs.com'
-    ]
-    for q in rss_queries:
-        try:
-            rss_url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=VN&ceid=VN:en"
-            resp = requests.get(rss_url, headers=HEADERS, timeout=10)
-            if resp.status_code != 200:
-                continue
-            root = ET.fromstring(resp.text)
-            for item in root.findall(".//item")[:15]:
-                raw_title = item.findtext("title") or ""
-                link = item.findtext("link") or ""
-                if not raw_title or not link:
-                    continue
-                parts = raw_title.split(" - ")
-                title = parts[0].strip()
-                company = parts[-1].strip() if len(parts) > 1 else "Official Career Portal"
-                results.append({
-                    "title": title,
-                    "company": company,
-                    "tier": classify_tier(company),
-                    "location": "Vietnam",
-                    "applyUrl": link,
-                    "sourceType": "OFFICIAL",
-                    "sourceName": "Official Career Index",
-                    "description": f"Indexed directly from official corporate career portal: {raw_title}"
-                })
-        except Exception:
-            continue
-    print(f"[INFO] Career X-Ray RSS returned {len(results)} raw roles.")
-    return results
-
-
 def load_existing_jobs() -> list:
     if not os.path.exists(OUTPUT_FILE):
         return []
     try:
         with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
             payload = json.load(f)
-            return payload.get("jobs", []) if isinstance(payload, dict) else []
+            raw_jobs = payload.get("jobs", []) if isinstance(payload, dict) else []
+            # Purge noisy web-index articles, invalid titles, and Tech/Dev/Data roles from earlier runs
+            cleaned = [
+                j for j in raw_jobs
+                if j.get("sourceName") != "Official Career Index"
+                and has_valid_job_title(j.get("title", ""))
+                and not is_tech_or_data_role(j.get("title", ""))
+            ]
+            return cleaned
     except Exception:
         return []
 
@@ -563,11 +588,14 @@ def run_scraper():
     raw_candidates.extend(scrape_workday_direct())
     raw_candidates.extend(scrape_smartrecruiters_direct())
     raw_candidates.extend(scrape_lever_direct())
+    raw_candidates.extend(scrape_greenhouse_direct())
     raw_candidates.extend(scrape_vietnamworks_api())
-    raw_candidates.extend(scrape_google_news_career_rss())
 
     if scrape_jobs is not None:
-        for query in ["Finance Intern", "Audit Intern", "Corporate Finance", "Investment Banking", "FP&A"]:
+        for query in [
+            "Finance Intern", "Audit Intern", "Business Intern", "Account Intern",
+            "Account Management", "Business Analyst", "Corporate Finance", "FP&A"
+        ]:
             try:
                 df = scrape_jobs(
                     site_name=["linkedin", "indeed"],
