@@ -191,12 +191,12 @@ def classify_category(title: str, tier: str) -> str:
 
 
 def normalize_location(loc: str) -> str:
-    l = (loc or "").lower()
-    if any(k in l for k in ["hanoi", "hà nội", "ha noi"]):
+    l = f" {(loc or '').lower()} "
+    if any(k in l for k in ["hanoi", "hà nội", "ha noi", " hn ", "hn,", "cầu giấy", "ba đình", "hoàn kiếm", "đống đa", "nam từ liêm", "tây hồ"]):
         return "Hà Nội"
-    if any(k in l for k in ["ho chi minh", "hồ chí minh", "hcmc", "saigon", "sài gòn", "thủ đức", "binh duong", "bình dương"]):
+    if any(k in l for k in ["ho chi minh", "hồ chí minh", "hcmc", "saigon", "sài gòn", " hcm ", "hcm,", "thủ đức", "thu duc", "binh duong", "bình dương", "quận 1", "quận 7", "district 1", "district 7"]):
         return "TP. HCM"
-    if any(k in l for k in ["da nang", "đà nẵng"]):
+    if any(k in l for k in ["da nang", "đà nẵng", "da nang"]):
         return "Đà Nẵng"
     return "Vietnam"
 
