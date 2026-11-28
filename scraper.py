@@ -692,10 +692,19 @@ def scrape_greenhouse_direct() -> list:
 
 
 def scrape_vietnamworks_api() -> list:
-    """Queries VietnamWorks public search API directly (Vietnam IP friendly)."""
+    """Queries VietnamWorks public search API with Next.js HTML fallback."""
     results = []
+    seen_urls = set()
     api_url = "https://ms.vietnamworks.com/job-search/v1.0/search"
+    vnw_headers = {
+        **HEADERS,
+        "Content-Type": "application/json",
+        "Origin": "https://www.vietnamworks.com",
+        "Referer": "https://www.vietnamworks.com/",
+    }
+
     for kw in VIETNAMWORKS_QUERIES:
+        hits = []
         try:
             payload = {
                 "query": kw,
@@ -709,43 +718,61 @@ def scrape_vietnamworks_api() -> list:
                     "jobUrl", "approvedOn", "jobDescription", "jobRequirement"
                 ]
             }
-            resp = requests.post(
-                api_url,
-                json=payload,
-                headers={**HEADERS, "Content-Type": "application/json", "Origin": "https://www.vietnamworks.com"},
-                timeout=12
-            )
-            if resp.status_code != 200:
-                continue
-            hits = resp.json().get("data", [])
-            for item in hits:
-                title = str(item.get("jobTitle") or "").strip()
-                company = str(item.get("companyName") or "").strip()
-                job_url = str(item.get("jobUrl") or "").strip()
-                locs = item.get("workingLocations") or []
-                loc_str = ", ".join([str(l.get("cityNameVI") or l.get("cityName") or "") for l in locs if isinstance(l, dict)]) or "Vietnam"
-                desc = f"{item.get('jobDescription', '')} {item.get('jobRequirement', '')}"
-                desc_clean = re.sub(r"<[^>]+>", " ", desc).strip()
-                approved_on = str(item.get("approvedOn") or "")
-
-                if not title or not company or not job_url:
-                    continue
-
-                results.append({
-                    "title": title,
-                    "company": company,
-                    "tier": classify_tier(company),
-                    "location": loc_str,
-                    "applyUrl": job_url,
-                    "postedAt": approved_on if len(approved_on) >= 10 else "",
-                    "sourceType": "LOCAL",
-                    "sourceName": "VietnamWorks Verified",
-                    "description": desc_clean[:2500]
-                })
-            time.sleep(0.4)
+            resp = requests.post(api_url, json=payload, headers=vnw_headers, timeout=12)
+            if resp.status_code == 200:
+                hits = resp.json().get("data", [])
         except Exception as e:
-            print(f"[WARN] VietnamWorks '{kw}' skipped: {e}")
-    print(f"[INFO] VietnamWorks API returned {len(results)} raw VN roles.")
+            print(f"[WARN] VietnamWorks API '{kw}' skipped: {e}")
+
+        # Fallback: parse embedded __NEXT_DATA__ JSON from VietnamWorks search page if API returned empty
+        if not hits:
+            try:
+                web_url = f"https://www.vietnamworks.com/viec-lam?q={requests.utils.quote(kw)}"
+                web_resp = requests.get(web_url, headers=HEADERS, timeout=12)
+                if web_resp.status_code == 200:
+                    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', web_resp.text, re.DOTALL)
+                    if m:
+                        next_json = json.loads(m.group(1))
+                        hits = (
+                            next_json.get("props", {})
+                            .get("pageProps", {})
+                            .get("initialState", {})
+                            .get("jobSearch", {})
+                            .get("jobs", [])
+                        ) or []
+            except Exception:
+                pass
+
+        for item in hits:
+            title = str(item.get("jobTitle") or "").strip()
+            company = str(item.get("companyName") or "").strip()
+            job_url = str(item.get("jobUrl") or "").strip()
+            if job_url and not job_url.startswith("http"):
+                job_url = "https://www.vietnamworks.com" + job_url
+            if not title or not company or not job_url or job_url in seen_urls:
+                continue
+            seen_urls.add(job_url)
+
+            locs = item.get("workingLocations") or []
+            loc_str = ", ".join([str(l.get("cityNameVI") or l.get("cityName") or "") for l in locs if isinstance(l, dict)]) or "Vietnam"
+            desc = f"{item.get('jobDescription', '')} {item.get('jobRequirement', '')}"
+            desc_clean = re.sub(r"<[^>]+>", " ", desc).strip()
+            approved_on = str(item.get("approvedOn") or "")
+
+            results.append({
+                "title": title,
+                "company": company,
+                "tier": classify_tier(company),
+                "location": loc_str,
+                "applyUrl": job_url,
+                "postedAt": approved_on if len(approved_on) >= 10 else "",
+                "sourceType": "VIETNAMWORKS",
+                "sourceName": "VietnamWorks",
+                "description": desc_clean[:2500]
+            })
+        time.sleep(0.35)
+
+    print(f"[INFO] VietnamWorks returned {len(results)} raw VN roles.")
     return results
 
 
@@ -773,6 +800,17 @@ def load_existing_jobs() -> list:
                                 continue
                         except Exception:
                             pass
+                # Normalize source channels strictly by actual URL domain
+                url_low = (j.get("applyUrl") or "").lower()
+                if "vietnamworks.com" in url_low or j.get("sourceType") == "LOCAL":
+                    j["sourceType"] = "VIETNAMWORKS"
+                    j["sourceName"] = "VietnamWorks"
+                elif "indeed.com" in url_low:
+                    j["sourceType"] = "INDEED"
+                    j["sourceName"] = "Indeed Vietnam"
+                elif "linkedin.com" in url_low:
+                    j["sourceType"] = "LINKEDIN"
+                    j["sourceName"] = "LinkedIn Vietnam"
                 cleaned.append(j)
             return cleaned
     except Exception:
@@ -810,15 +848,18 @@ def run_scraper():
                 )
                 if df is not None and not df.empty:
                     for _, row in df.iterrows():
+                        job_url = str(row.get("job_url") or "").strip()
+                        site_raw = str(row.get("site") or "").lower()
+                        is_indeed = ("indeed" in site_raw) or ("indeed.com" in job_url.lower())
                         raw_candidates.append({
                             "title": str(row.get("title") or "").strip(),
                             "company": str(row.get("company") or "").strip(),
                             "tier": classify_tier(str(row.get("company") or "")),
                             "location": str(row.get("location") or "Vietnam").strip(),
-                            "applyUrl": str(row.get("job_url") or "").strip(),
+                            "applyUrl": job_url,
                             "postedAt": parse_posted_timestamp(row.get("date_posted"), now_iso),
-                            "sourceType": "LINKEDIN",
-                            "sourceName": "LinkedIn / Indeed VN",
+                            "sourceType": "INDEED" if is_indeed else "LINKEDIN",
+                            "sourceName": "Indeed Vietnam" if is_indeed else "LinkedIn Vietnam",
                             "description": str(row.get("description") or "").strip()
                         })
             except Exception as e:
@@ -867,6 +908,17 @@ def run_scraper():
         category = classify_category(title, tier)
         posted_iso = parse_posted_timestamp(item.get("postedAt"), now_iso)
 
+        url_low = job_url.lower()
+        if "vietnamworks.com" in url_low:
+            norm_src_type, norm_src_name = "VIETNAMWORKS", "VietnamWorks"
+        elif "indeed.com" in url_low:
+            norm_src_type, norm_src_name = "INDEED", "Indeed Vietnam"
+        elif "linkedin.com" in url_low:
+            norm_src_type, norm_src_name = "LINKEDIN", "LinkedIn Vietnam"
+        else:
+            norm_src_type = item.get("sourceType", "OFFICIAL")
+            norm_src_name = item.get("sourceName", "Official Career Portal")
+
         job_obj = {
             "id": job_id,
             "title": title,
@@ -878,8 +930,8 @@ def run_scraper():
             "discoveredAt": now_iso,
             "lastSeenAt": now_iso,
             "minutesAgo": 1,
-            "sourceType": item.get("sourceType", "OFFICIAL"),
-            "sourceName": item.get("sourceName", "Official Career Portal"),
+            "sourceType": norm_src_type,
+            "sourceName": norm_src_name,
             "applyUrl": job_url,
             "altUrl": None,
             "altSource": None,
