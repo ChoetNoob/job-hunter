@@ -1,9 +1,711 @@
 {
-  "lastUpdated": "2026-11-28T08:41:46.084712+00:00",
-  "newThisRun": 0,
-  "blockedThisRun": 41,
+  "lastUpdated": "2026-11-28T13:48:40.915587+00:00",
+  "newThisRun": 29,
+  "blockedThisRun": 20,
   "portalsMonitored": 105,
   "jobs": [
+    {
+      "id": "VN-BE0CB4",
+      "title": "Assistant Manager, Self-Serve Business Strategy & Planning",
+      "company": "Grab Vietnam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163811279",
+      "poster": null,
+      "aiSummary": [
+        "Verified Assistant Manager, Self-Serve Business Strategy & Planning opening at Grab Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-9B01BC",
+      "title": "Senior Program Management Analyst, Tech Financial Operations & Automation",
+      "company": "Grab Vietnam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162460985",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Program Management Analyst, Tech Financial Operations & Automation opening at Grab Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-96BF20",
+      "title": "Senior Associate, Driver Engagement & Social Strategy",
+      "company": "Grab Vietnam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official SmartRecruiters ATS",
+      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000162429669",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Associate, Driver Engagement & Social Strategy opening at Grab Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Official SmartRecruiters posting at Grab Vietnam (HCMC vn).",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-EEF3AD",
+      "title": "Senior Consultant | Risk Consulting | HCMC Office Job Details",
+      "company": "EY careers",
+      "tier": "Big4",
+      "category": "RISK_BANKING",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSXVGRnB1THhaOUFjQUg1NkNYcXJTR040Y3BBeWhmNDE5d3YyZ1h5cmhTNnBhUmdrVENDVlF5dHpHQTUyeGFVZnVtOUdiOHBRdF83VUpCNVZiVF90dVZTMG1sYWxNZUZrQzJ3VlB6RWV0UmFtSUlHdzdvT3RpSS1VakkxbG1rSHVibDFvdEV0QzdiWGdwc3J0V1dfV1RCYVdYQVlldjh3?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Consultant | Risk Consulting | HCMC Office Job Details opening at EY careers in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Senior Consultant | Risk Consulting | HCMC Office Job Details - EY careers",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-6D4E81",
+      "title": "GDS Tax",
+      "company": "EY careers",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem4wc053N0N2T2ExS05QRURpYWIwT28zeE55U2ZBcGwxazMtUHVrc01fb1oyZnQ5aUlYeFBucTJWWl9KMzgxa0dUX1Bnb2hEN0M2RmdHc3pZcmtNWGMtSm1yNWEtZ3FMVXRVd0FtYWhtUXhuYUFXU2lncVNXR3NqVHZMVGRkTlR4cW1zYV80aHpJZFlCQkl3?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified GDS Tax opening at EY careers in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: GDS Tax - Payroll Implementation Manager Job Details - EY careers",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-AA970D",
+      "title": "Corporate Tax Services",
+      "company": "kpmg.com",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10SXc1aU9KZGhiRnJSNk9jMTVBbGJtRFFZeENONS1rN1h6ZkFRUkh6dVRnMXNkNDRVQTVjNWI5OEN6R3BrYnY0bEtNVGRCX1loVW9DQ1g5VXFEQVNtX21CT2NRU3h3V2xLYm5INkZmQ2g?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Corporate Tax Services opening at kpmg.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Corporate Tax Services - kpmg.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-5D3424",
+      "title": "Tax Services | KPMG in Vietnam",
+      "company": "kpmg.com",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55eHFLbjNxZnl4dWRnc0x1OUxON0VLNzBZaURjbnlJcGR6STF5NFVycUtpZk9STUNwbDRoZnY5Y0JDckpWUWF1dTlHVzJXVk04c1E?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Tax Services | KPMG in Vietnam opening at kpmg.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Tax Services | KPMG in Vietnam - kpmg.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-830C38",
+      "title": "Strengthening tax audits in 2026",
+      "company": "kpmg.com",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXI3MGl4bHBWWnRsOU5WeG1Md2cxNTQzSXV4eWtKdllRVDc5Rkl3eUFPZDdWa2hIMDlISjFMS015d2FuaVd2bHgxVEJUSWRiQlQyMENXNmNwd0xmNjFpd0JGZlAycDNWSU1JOUVSZ0dIZWY4V0EwZ2VfYjdta2xRNlExMA?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Strengthening tax audits in 2026 opening at kpmg.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Strengthening tax audits in 2026 - kpmg.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-0EC737",
+      "title": "Tax Intern, Global Mobility Services",
+      "company": "kpmg.com",
+      "tier": "Big4",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDZpT1lTeDZSa0t5MGxuTkd0UlVQSVRscTRDTUVWR3dpaVQ4cU5KaUtFYUpUdFhqVzRGZERPV0VoTDN0bzRIRTk4MUxFV1hrRnZNaEZPT1pQTlRVODhleTVHb2xXQXB3VEJDTnJ4Qi1TMmVQRmRMVVBkMWN3dFRRN0p1S1psV05VME1aTURmMDFmblhkRmZ5VTYwX3lLREt2?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Tax Intern, Global Mobility Services opening at kpmg.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Tax Intern, Global Mobility Services - kpmg.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-36A1CC",
+      "title": "Governance Risk & Compliance | KPMG in Vietnam",
+      "company": "kpmg.com",
+      "tier": "Big4",
+      "category": "RISK_BANKING",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHp3Um9qYVh4bEY0eEpfbVBCZlpVeVRnRWcwVGhOS1k4LW02eEFlUUh3blpTX2pPUFJVUUxSMjhnSGpvYjcxdFRTZkVHcEdCM0huWXo4TE50Sk40bUk2OG9jeXhXQTEtVDZVVVA0ODAyRlJMVVI5MFktZnd5bGVFSmxwT2g4ZGtURHhGUHoxQUlUblQwbGw1ZkVn?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Governance Risk & Compliance | KPMG in Vietnam opening at kpmg.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Governance Risk & Compliance | KPMG in Vietnam - kpmg.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-78578C",
+      "title": "VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026",
+      "company": "Vietcap",
+      "tier": "Top Securities / Fund",
+      "category": "AUDIT",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHdlUW5DNHdFVFh0SUF1azdDaE1oLUpabENnS3FfSFJwcmxWNml6a2dBblQwRmV3TTRFSVFDNUlRczFjZEpESUR3bGpTNVN3Zkd0SThtUmx3R01zY0haeExpa1ByZldueFY0Qk5GbHh4dkZheDd4Q0pZd0h2cDNGWlB4ZUxzekhvYXRWb1Z5aTVrWlFDWFhF?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026 opening at Vietcap in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: VIETCAP ACHIEVES PROFIT BEFORE TAX OF VND427BN IN Q3 2026 - Vietcap",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-419059",
+      "title": "Public Offering of Additional Shares of F88 Investment Joint Stock Company",
+      "company": "Vietcap",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0JYWW1haHhSOUJCaXZaVzF2VllXcTFGVzJzMkNoeFdMZjR3ZmlzVDJfNjJCRW4tV2NzZTNMSzRlSEtqSmgwN1lWU0VyYVkzeEFvcEJ5YWtnTFNsQkdEV1JDWmpUYUh3MC1vNncxeEVRTVZJUzFzXzZaSEpLNXlVRGJoOHBxYkNMdXZXdXpaSnAzZWhqbHUxU0hVSW5lcGtiQmRTeEtidkNZVmlkMlE?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Public Offering of Additional Shares of F88 Investment Joint Stock Company opening at Vietcap in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Public Offering of Additional Shares of F88 Investment Joint Stock Company - Vietcap",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1869D2",
+      "title": "VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM",
+      "company": "Vietcap",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2dxTzNDZFJfcm1NMzlWemhIdHpZRkRhc2FQSFkzOTlWTnJZb0MzWkZPeWpIZE9HOVFlYWJDWVdFRkhUWml4NU4yY0xzOXltV0RvVDY4TXZMZGxvUXdDRmMzWGEwYnBFTGhYTWU5OGROS1dVQ0Y2N2xNamZtUjltb0Q2ZW0zRXM?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM opening at Vietcap in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: VIETCAP NAMED BEST INVESTMENT BANK IN VIETNAM - Vietcap",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-81B833",
+      "title": "Responsible Investment Report 2024",
+      "company": "dragoncapital.com",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLWkJ5anZsR3NlaWJkQU1JWHRqR2J5Rm5qVmxMdzhsM3JGT1VDdVpOb0tJbTVDWnBRbVN4R25IZXhCNW9nSy1UdzFpUmxvUjgwdk9QRUF1UC12TEdQRlNWNXVsaDQwVU1vNGM1amRJblpQWVU?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Responsible Investment Report 2024 opening at dragoncapital.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Responsible Investment Report 2024 - dragoncapital.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-6DB25C",
+      "title": "Internship Program",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "MNC_INTERN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBabUhVa2lzVHJhcEs2LVQzMm5KVzNqTWxMcEZBdUdGSnBQWGJyS0YxRWUxdmpRX0hpMm94UHV2dEpTMGoxNjk1TmNKUDdrUFpCSTU0VGgwbnRnR19rT2p2Rw?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Internship Program opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Internship Program - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-FA67BE",
+      "title": "Sector Analyst",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUTFhcF9PcF9lWTFxeXRzQXhaMHNfUnp0TWNzLWhkZ0pYaUZ6amRxdzNlVy1XUUl0aFpMUnc0emlneDJUQmF5QWVsSkk0QXByelZvclZIM2ZNaE0?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Sector Analyst opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Sector Analyst - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-5EBF5B",
+      "title": "Accounting Manager _ VinaLiving",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuWENVQ1pkbDktWDg4RW9SVU5Id1IzN25FTF9QLXItR3Rpal9HQ2xlMXBScWhrSk0tNnBGM2R6X1p2bDBYZDlocWZqVkZ3bXk5dUYtanZwOEoxZ2VfSVlsLVh2MGI0b0ZQN3lMaG5wallKUQ?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Accounting Manager _ VinaLiving opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Accounting Manager _ VinaLiving - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-78C575",
+      "title": "Vietnam's Leading Investment and Wealth Management Group",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5MamZSUmZxMXVrZGFHMklhdEhLYl83NmlKRm9WSlplX2NDRFNiTzdHMkdVZ0JvVU40dGZGOA?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Vietnam's Leading Investment and Wealth Management Group opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Vietnam's Leading Investment and Wealth Management Group - VinaCapital - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B6160C",
+      "title": "Systematic Investment Program (VinaSIP)",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmVFcyZ01rUkVUaWlnZFFuaUJTMF9rQXV0UWdWS252RUhSandnSFlqRHhjcy1DU2JqUWJ5dHFZZUJlWXNKQW05bnIxcWc0MFBIdGRfVUZwZ1NEcXZ4VS1adUlraw?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Systematic Investment Program (VinaSIP) opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Systematic Investment Program (VinaSIP) - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-61D0D3",
+      "title": "Personal Finance",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50d3lWMk54d1d6RjllTXdSTU0xNTRCVnpwdDBHS0tHVFFCdlpPcmQtQ3gwYk90ZklrSmdnVGY5UmFtSDN0WTBtSnNmcEJwMUY4T0dyMDlnWTFwbDRyVHFQc0tFUUpmakRhSFU2MUIyYw?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Personal Finance opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Personal Finance - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-90D76B",
+      "title": "VinaCapital Investment Portfolio Services",
+      "company": "VinaCapital",
+      "tier": "Top Securities / Fund",
+      "category": "IB_FUNDS",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE1vUUl5RFgwdTJCRi05QXlmWnpoZDVZektfR1daZERWZFl0NEVtWmwwcGFoUjk1QmdPejRhQ2FVVFJKVmtMYkxxNk9sRlp0TmNMSEhRdHhyMVdIZjR5eXBUOEFldGdQeTBNNkp4QWxjN3FsSlFRbmR3b0JadkxULW5CU0oyeElTTzJQc3A3eG5YRnV2Tk1UUQ?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified VinaCapital Investment Portfolio Services opening at VinaCapital in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: VinaCapital Investment Portfolio Services - VinaCapital",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-9063BD",
+      "title": "Data Scientist",
+      "company": "Shopee Việt Nam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tbXNaM1JzVEtyYklncldLdy0tMHFPZ2pZcFdWd0VCaFBIalpsR0VmdXRfWXhINUdrRk9LdWJtSXRLVzRVUFRMUUlkZXMwdkczcEM0Qi1R?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Data Scientist opening at Shopee Việt Nam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Data Scientist - BI & Planning, Shopee - Shopee Việt Nam",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-7E5FE5",
+      "title": "Research Analyst",
+      "company": "Shopee Việt Nam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kRVREM2Myd2FIcllNZ2F5d2M5ZFZWenBRMTNjNzE0STNPOGZ5dUpMMm16ZzI0RmdQNkNaQzZERWxYWmVVdnUwR2lyR20yMmlrMzFsd0xjbVh2Y0xB?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Research Analyst opening at Shopee Việt Nam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Research Analyst - Business Intelligence and Data Analytics - Singapore - Shopee Tuyển Dụng - Shopee Việt Nam",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-9899E5",
+      "title": "Expert, Accounting (50000170) Job Details",
+      "company": "techcombankjobs.com",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORnpwY2RxbWNTeTAzU0hmX0lnd2xPajdSRnBKN3psOHZ2YWJ4S252Q1Mwdnh6Y20zVjNQeWV3WUEtNTNJMlNMMlBldG1WZmhfNkV6eFVtUWlpS2RCS1lBb3B3dkppcVVwdFlQd21sMVI2bnZtTk9Td0xCcEh0bHBxRWo5Tkhya29OM0dwZFhhbDN2OGpoOTBV?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Expert, Accounting (50000170) Job Details opening at techcombankjobs.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Expert, Accounting (50000170) Job Details - techcombankjobs.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-54829B",
+      "title": "Director, Fraud Risk Management (40000779) Job Details",
+      "company": "techcombankjobs.com",
+      "tier": "Big Corp",
+      "category": "RISK_BANKING",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejFMZU8xM1BfbzlrcXc4ek1GbnVOUmQxelN3Zl9Jc0o5blFzODl2NlpuOGY0TFpzbmtSM2JvaHJNbm04TTNGejAxLThPNFdyWnByQTR0ZkRFOXdkcGlLM2QzN3Zudk1ubjk3eUhZYS1Vd0U4LVZRdE41RnNUdElOOHJzZXEwdmd0TGNwdW1xOHdFendEd2N3bDItNExaOG53SkNtaUhVd3A?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Director, Fraud Risk Management (40000779) Job Details opening at techcombankjobs.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Director, Fraud Risk Management (40000779) Job Details - techcombankjobs.com",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-AD55E8",
+      "title": "Senior Officer, Data Translator (50000281) Job Details",
+      "company": "techcombankjobs.com",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-28T13:48:40.915587+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "OFFICIAL",
+      "sourceName": "Official Career Index",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFNWLUhkWDdELVoyZEdTdWFGa2E2TjNTWDByV0pGSkI5NXhZTnpqanowT1psMWxpMlhLSWlwU25iZmNZRmpKSmpUOGJocDJJR3hrNndJQzBFNm8td2lSdlVrRVRZeF9lNkFOT09VTEh5VnRDTUN1NW1pdS1Rdy1nVkRCaDUxWTI2ZUZhS3JhZEpzNGswRlMyMXRoNnpmNWNEX3diTndfNUI?oc=5",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Officer, Data Translator (50000281) Job Details opening at techcombankjobs.com in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "Indexed directly from official corporate career portal: Senior Officer, Data Translator (50000281) Job Details - techcombankjobs.com",
+      "isSalesTrap": false
+    },
     {
       "id": "VN-EF7060",
       "title": "Analyst, Wealth Operations",
@@ -3144,6 +3846,87 @@
         "English Proficiency"
       ],
       "fullJd": "Official posting for AI-Driven Full Stack Intern at Hitachi Digital Services.",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1E7120",
+      "title": "Senior Financial Analyst",
+      "company": "Intel",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-26T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486573290",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior Financial Analyst opening at Intel in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-05C6DA",
+      "title": "Accounting Intern",
+      "company": "Forvis Mazars in Vietnam",
+      "tier": "Big4",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-19T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492404441",
+      "poster": null,
+      "aiSummary": [
+        "Verified Accounting Intern opening at Forvis Mazars in Vietnam in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-00454A",
+      "title": "Senior FP&A",
+      "company": "QIMA",
+      "tier": "Big Corp",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-16T00:00:00+00:00",
+      "discoveredAt": "2026-11-28T13:48:40.915587+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn / Indeed VN",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4483528557",
+      "poster": null,
+      "aiSummary": [
+        "Verified Senior FP&A opening at QIMA in Vietnam.",
+        "Passed rule-based Anti-Sales & Broker keyword screening.",
+        "Review full role scope and requirements on the official application link."
+      ],
+      "qualifications": [
+        "Finance / Accounting / Economics",
+        "Excel & Financial Analysis",
+        "English Proficiency"
+      ],
+      "fullJd": "nan",
       "isSalesTrap": false
     }
   ]
