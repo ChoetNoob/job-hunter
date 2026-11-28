@@ -143,22 +143,25 @@ GREENHOUSE_COMPANIES = [
 ]
 
 VIETNAMWORKS_QUERIES = [
-    "Finance Intern", "Audit Intern", "Business Intern", "Account Intern",
-    "Account Executive", "Account Management", "Business Analyst", "Business Operations",
-    "FP&A", "Corporate Finance", "Investment Analyst", "Financial Analyst",
-    "Thực tập sinh Tài chính", "Thực tập sinh Kiểm toán", "Thực tập sinh Kinh doanh",
-    "Management Trainee", "Commercial Intern"
+    "Intern", "Internship", "Business Intern", "Account Intern", "Commercial Intern",
+    "Finance Intern", "Audit Intern", "FP&A Intern", "Operations Intern",
+    "Investment Intern", "Marketing Intern", "Management Trainee",
+    "Thực tập sinh", "Thực tập sinh Kinh doanh", "Thực tập sinh Tài chính",
+    "Thực tập sinh Kiểm toán", "Quản trị viên tập sự"
 ]
 
-# Mandatory role/seniority markers so service pages (e.g. "Financial Statement Audit") are NEVER treated as jobs
-ROLE_SENIORITY_KEYWORDS = [
-    "intern", "trainee", "fresh", "graduate", "apprentice",
-    "analyst", "associate", "specialist", "officer", "executive",
-    "coordinator", "assistant", "advisor", "consultant", "auditor",
-    "accountant", "controller", "manager", "lead", "head", "director",
-    "vp", "vice president", "staff", "senior", "junior", "expert",
-    "thực tập", "chuyên viên", "nhân viên", "trợ lý", "kế toán",
-    "kiểm toán viên", "trưởng nhóm", "trưởng phòng", "quản lý", "giám đốc"
+# Strictly require Intern / Trainee / Fresher markers in the job title
+INTERN_REQUIRED_KEYWORDS = [
+    "intern", "internship", "trainee", "fresh", "graduate",
+    "u-fresh", "apprentice", "co-op", "coop",
+    "thực tập", "thực tập sinh", "tập sự", "tts"
+]
+
+# Reject any senior/experienced leadership titles even if combined with other terms
+SENIOR_EXCLUDE_KEYWORDS = [
+    "senior", "sr.", "sr ", "manager", "director", "head of", "lead",
+    "supervisor", "chief", "vp ", "vice president", "principal",
+    "trưởng phòng", "trưởng nhóm", "quản lý", "giám đốc"
 ]
 
 
@@ -289,11 +292,13 @@ def send_telegram_alert(job: dict):
 
 
 def has_valid_job_title(title: str) -> bool:
-    """Ensures the entry is an actual job requisition rather than a service/PR article."""
+    """Strictly ensures the role is an Intern / Trainee / Fresher position only."""
     t = (title or "").strip().lower()
     if len(t) < 4 or len(t) > 160:
         return False
-    return any(kw in t for kw in ROLE_SENIORITY_KEYWORDS)
+    if any(s in t for s in SENIOR_EXCLUDE_KEYWORDS):
+        return False
+    return any(kw in t for kw in INTERN_REQUIRED_KEYWORDS)
 
 
 def is_tech_or_data_role(title: str) -> bool:
@@ -360,10 +365,8 @@ def classify_tier(company: str) -> str:
 
 
 def classify_category(title: str, tier: str) -> str:
-    """Maps job title into target functional tracks."""
+    """Maps verified internship/trainee titles into target functional departments."""
     t = (title or "").lower()
-    if any(k in t for k in ["intern", "trainee", "fresh", "graduate", "thực tập", "u-fresh"]):
-        return "MNC_INTERN"
     if any(k in t for k in ["account", "business", "commercial", "strategy", "operations", "client", "partner", "kinh doanh", "vận hành"]):
         return "BIZ_ACCOUNT"
     if any(k in t for k in ["audit", "assurance", "kiểm toán", "tax", "thuế", "sox", "internal control"]):
@@ -376,18 +379,10 @@ def classify_category(title: str, tier: str) -> str:
 
 
 def is_relevant_target(title: str, company: str, tier: str) -> bool:
-    """Checks if job matches Intern, Business, Account, Finance, Audit, IB, or Banking tracks."""
+    """Accepts only non-tech Intern / Trainee roles across Business, Account, Finance & MNC tracks."""
     if not has_valid_job_title(title) or is_tech_or_data_role(title):
         return False
-    t = title.lower()
-    target_domains = [
-        "intern", "trainee", "fresh", "graduate", "thực tập",
-        "business", "account", "commercial", "strategy", "operations", "project",
-        "finance", "financial", "fp&a", "accounting", "accountant", "audit", "auditor",
-        "tax", "treasury", "risk", "investment", "equity", "valuation", "advisory",
-        "banking", "credit", "analyst", "tài chính", "kế toán", "kiểm toán", "phân tích"
-    ]
-    return any(d in t for d in target_domains)
+    return True
 
 
 def is_sales_or_broker(title: str, description: str) -> bool:
@@ -725,8 +720,8 @@ def run_scraper():
 
     if scrape_jobs is not None:
         for query in [
-            "Finance Intern", "Audit Intern", "Business Intern", "Account Intern",
-            "Account Management", "Business Analyst", "Corporate Finance", "FP&A"
+            "Intern", "Business Intern", "Account Intern", "Commercial Intern",
+            "Finance Intern", "Audit Intern", "Management Trainee", "Thực tập sinh"
         ]:
             try:
                 df = scrape_jobs(
