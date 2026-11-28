@@ -68,9 +68,9 @@
                     <div>
                         <div class="flex items-center gap-2">
                             <h1 class="font-bold text-base sm:text-lg tracking-tight text-white">VN Finance & MNC Radar</h1>
-                            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono font-medium bg-slate-800 text-slate-300 border border-slate-700">v2.5 LIVE-JSON</span>
+                            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono font-medium bg-slate-800 text-slate-300 border border-slate-700">v2.6 INTERN-ONLY</span>
                         </div>
-                        <p class="text-[11px] text-slate-400 hidden sm:block">Vietnam Corporate Finance • Audit • MNC Internships • Zero-Sales Terminal</p>
+                        <p class="text-[11px] text-slate-400 hidden sm:block">Vietnam Internships & Trainee Only • Business • Account • Finance • Zero-Sales Terminal</p>
                     </div>
                 </div>
 
@@ -105,25 +105,25 @@
         <div class="bg-navy-950/90 border-t border-slate-800/80">
             <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Active Verified Roles</span>
+                    <span class="text-slate-400">Active Internships</span>
                     <span id="stat-total" class="font-mono font-bold text-sm text-white">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Internships & MT</span>
+                    <span class="text-slate-400">Business & Account</span>
                     <span id="stat-mnc" class="font-mono font-bold text-sm text-sky-400">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Business & Account</span>
+                    <span class="text-slate-400">Finance & FP&A</span>
                     <span id="stat-audit" class="font-mono font-bold text-amber-400 text-sm">0</span>
                 </div>
                 <div class="flex items-center justify-between bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
-                    <span class="text-slate-400">Finance & Audit</span>
+                    <span class="text-slate-400">Audit / IB / Banking</span>
                     <span id="stat-finance" class="font-mono font-bold text-sm text-emerald-400">0</span>
                 </div>
-                <div class="col-span-2 sm:col-span-1 flex items-center justify-between bg-rose-950/30 px-3 py-1.5 rounded-lg border border-rose-900/50" title="Sales, RM, Broker & Tech/Dev roles dropped">
+                <div class="col-span-2 sm:col-span-1 flex items-center justify-between bg-rose-950/30 px-3 py-1.5 rounded-lg border border-rose-900/50" title="Non-Intern, Sales, RM & Tech/Dev roles dropped">
                     <span class="text-rose-300 flex items-center gap-1.5">
                         <i data-lucide="shield-ban" class="w-3.5 h-3.5 text-rose-400"></i>
-                        Blocked Traps / Tech
+                        Blocked Non-Intern / Traps
                     </span>
                     <span id="stat-blocked" class="font-mono font-bold text-sm text-rose-400">0</span>
                 </div>
@@ -486,13 +486,23 @@
         ];
 
         const CATEGORIES = [
-            { id: "ALL", label: "All Target Roles", icon: "layers" },
-            { id: "MNC_INTERN", label: "Internships & Trainee (All)", icon: "globe" },
-            { id: "BIZ_ACCOUNT", label: "Business & Account Management", icon: "briefcase" },
-            { id: "AUDIT", label: "Audit & Assurance (Big4+)", icon: "file-check-2" },
-            { id: "CORP_FIN", label: "Corporate Finance / FP&A", icon: "pie-chart" },
+            { id: "ALL", label: "All Internships & Trainee", icon: "layers" },
+            { id: "BIZ_ACCOUNT", label: "Business & Account Intern", icon: "briefcase" },
+            { id: "CORP_FIN", label: "Corporate Finance / FP&A Intern", icon: "pie-chart" },
+            { id: "AUDIT", label: "Audit & Tax Intern (Big4+)", icon: "file-check-2" },
             { id: "IB_FUNDS", label: "IB / Equity Research / Funds", icon: "trending-up" },
             { id: "RISK_BANKING", label: "Risk / Treasury / Banking", icon: "landmark" }
+        ];
+
+        const INTERN_REQUIRED_MARKERS = [
+            "intern", "internship", "trainee", "fresh", "graduate",
+            "u-fresh", "apprentice", "co-op", "coop", "thực tập", "tập sự", "tts"
+        ];
+
+        const SENIOR_ROLE_BLOCKLIST = [
+            "senior", "sr.", "sr ", "manager", "director", "head of", "lead",
+            "supervisor", "chief", "vp ", "vice president", "principal",
+            "trưởng phòng", "trưởng nhóm", "quản lý", "giám đốc"
         ];
 
         const TECH_DATA_BLOCKLIST = [
@@ -589,28 +599,27 @@
             const c = name.toLowerCase();
             let bg = "bg-slate-800 text-white";
             let label = name.split(/[\s&()/-]+/).filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase() || "VN";
+        function isInternRoleTitle(title) {
+            const t = (title || "").toLowerCase();
+            const hasIntern = INTERN_REQUIRED_MARKERS.some(m => t.includes(m));
+            const hasSenior = SENIOR_ROLE_BLOCKLIST.some(s => t.includes(s));
+            return hasIntern && !hasSenior;
+        }
 
-            if (c.includes("ey") || c.includes("ernst")) { bg = "bg-zinc-900 text-yellow-400 border border-yellow-400/40"; label = "EY"; }
-            else if (c.includes("pwc")) { bg = "bg-orange-600 text-white"; label = "PwC"; }
-            else if (c.includes("deloitte")) { bg = "bg-neutral-900 text-lime-400"; label = "D."; }
-            else if (c.includes("kpmg")) { bg = "bg-blue-900 text-white"; label = "KPMG"; }
-            else if (c.includes("unilever")) { bg = "bg-blue-600 text-white"; label = "U"; }
-            else if (c.includes("hsbc")) { bg = "bg-red-600 text-white"; label = "HSBC"; }
-            else if (c.includes("shopee")) { bg = "bg-orange-500 text-white"; label = "S"; }
-            else if (c.includes("grab")) { bg = "bg-emerald-600 text-white"; label = "Grab"; }
-            else if (c.includes("nestl")) { bg = "bg-sky-700 text-white"; label = "N"; }
-            else if (c.includes("vietcap")) { bg = "bg-indigo-900 text-emerald-300"; label = "VC"; }
-            else if (c.includes("ssi")) { bg = "bg-red-700 text-white"; label = "SSI"; }
-            else if (c.includes("dragon")) { bg = "bg-emerald-800 text-amber-300"; label = "DC"; }
-            else if (c.includes("vinacapital")) { bg = "bg-teal-900 text-white"; label = "VC"; }
-            else if (c.includes("techcombank")) { bg = "bg-red-600 text-white"; label = "TCB"; }
-            else if (c.includes("momo")) { bg = "bg-pink-600 text-white"; label = "MoMo"; }
-
-            return `<div class="${sizeClass} rounded-xl ${bg} flex items-center justify-center font-mono font-bold text-xs shrink-0 shadow-xs select-none">${label}</div>`;
+        function resolveInternCategory(job) {
+            const t = (job.title || "").toLowerCase();
+            if (job.category && job.category !== "MNC_INTERN" && job.category !== "ALL") return job.category;
+            if (["account", "business", "commercial", "strategy", "operations", "client", "partner", "kinh doanh", "vận hành"].some(k => t.includes(k))) return "BIZ_ACCOUNT";
+            if (["audit", "assurance", "kiểm toán", "tax", "thuế", "sox", "internal control"].some(k => t.includes(k))) return "AUDIT";
+            if (["investment", "equity", "research", "m&a", "private equity", "venture", "portfolio", "fund", "valuation", "deal advisory"].some(k => t.includes(k))) return "IB_FUNDS";
+            if (["risk", "treasury", "credit", "compliance", "aml", "banking", "liquidity", "quản trị rủi ro"].some(k => t.includes(k))) return "RISK_BANKING";
+            return "CORP_FIN";
         }
 
         function isBlockedByAntiSales(job) {
             const titleLower = (job.title || "").toLowerCase();
+            // Strictly enforce Intern / Trainee / Fresher roles only
+            if (!isInternRoleTitle(titleLower)) return true;
             // Always drop Tech / Dev / Data roles
             if (TECH_DATA_BLOCKLIST.some(tk => titleLower.includes(tk))) return true;
 
@@ -621,14 +630,15 @@
         }
 
         function computeFitScore(job) {
-            let score = 62;
+            let score = 68;
             const t = (job.title || "").toLowerCase();
-            if (job.category === "MNC_INTERN" || t.includes("intern") || t.includes("trainee") || t.includes("thực tập")) score += 16;
-            if (job.category === "BIZ_ACCOUNT" || t.includes("business") || t.includes("account") || t.includes("commercial")) score += 12;
+            const cat = resolveInternCategory(job);
+            if (cat === "BIZ_ACCOUNT" || t.includes("business") || t.includes("account") || t.includes("commercial")) score += 14;
+            if (t.includes("intern") || t.includes("trainee") || t.includes("thực tập")) score += 6;
             if (job.location === "Hà Nội" || job.location === "TP. HCM") score += 6;
-            if (job.sourceType === "OFFICIAL") score += 7;
-            if (job.altUrl) score += 3;
-            if (job.minutesAgo <= 1440) score += 4;
+            if (job.sourceType === "OFFICIAL") score += 6;
+            if (job.altUrl) score += 2;
+            if (job.minutesAgo <= 1440) score += 3;
             return Math.min(99, score);
         }
 
@@ -649,7 +659,7 @@
                 if (state.statusTab === "APPLIED" && !isApplied) return false;
                 if (state.statusTab === "HIDDEN" && !isHidden) return false;
 
-                if (state.selectedCategory !== "ALL" && job.category !== state.selectedCategory) return false;
+                if (state.selectedCategory !== "ALL" && resolveInternCategory(job) !== state.selectedCategory) return false;
                 if (state.selectedLocation !== "ALL" && job.location !== state.selectedLocation) return false;
                 if (state.selectedSource !== "ALL" && job.sourceType !== state.selectedSource) return false;
 
@@ -693,10 +703,10 @@
             document.getElementById("count-hidden").textContent = unblocked.filter(j => state.hiddenIds.includes(j.id)).length;
 
             document.getElementById("stat-total").textContent = activeFeed.length;
-            document.getElementById("stat-mnc").textContent = activeFeed.filter(j => j.category === "MNC_INTERN").length;
-            document.getElementById("stat-audit").textContent = activeFeed.filter(j => j.category === "BIZ_ACCOUNT").length;
-            document.getElementById("stat-finance").textContent = activeFeed.filter(j => ["AUDIT", "CORP_FIN", "IB_FUNDS", "RISK_BANKING"].includes(j.category)).length;
-            document.getElementById("stat-blocked").textContent = state.blockedCount;
+            document.getElementById("stat-mnc").textContent = activeFeed.filter(j => resolveInternCategory(j) === "BIZ_ACCOUNT").length;
+            document.getElementById("stat-audit").textContent = activeFeed.filter(j => resolveInternCategory(j) === "CORP_FIN").length;
+            document.getElementById("stat-finance").textContent = activeFeed.filter(j => ["AUDIT", "IB_FUNDS", "RISK_BANKING"].includes(resolveInternCategory(j))).length;
+            document.getElementById("stat-blocked").textContent = state.blockedCount + (state.jobs.length - unblocked.length);
             document.getElementById("portal-count-badge").textContent = state.portals.length;
 
             // Location counters
@@ -723,7 +733,7 @@
             const unblocked = state.jobs.filter(j => !isBlockedByAntiSales(j) && !state.hiddenIds.includes(j.id));
 
             container.innerHTML = CATEGORIES.map(cat => {
-                const count = cat.id === "ALL" ? unblocked.length : unblocked.filter(j => j.category === cat.id).length;
+                const count = cat.id === "ALL" ? unblocked.length : unblocked.filter(j => resolveInternCategory(j) === cat.id).length;
                 const isSelected = state.selectedCategory === cat.id;
 
                 return `
@@ -991,7 +1001,7 @@
 
         function buildOutreachPitch(job) {
             const skills = (job.qualifications || []).slice(0, 2).join(" & ") || "analytical & business execution";
-            return `Dear ${job.company} Talent Acquisition Team,\n\nI am writing to express my strong interest in the ${job.title} position (${job.location}) listed on ${job.sourceName}. With hands-on foundation in ${skills} and a strong focus on structured business operations and commercial analysis, I am excited about the opportunity to contribute immediately to ${job.company}.\n\nI have attached my CV for your review and would welcome the chance to discuss how I can support your team.\n\nBest regards,\n[Your Name] | [Phone / LinkedIn]`;
+            return `Dear ${job.company} Talent Acquisition Team,\n\nI am writing to apply for the ${job.title} internship/trainee opportunity (${job.location}) listed on ${job.sourceName}. With a strong academic foundation in ${skills} and hands-on analytical skills, I am eager to support your team in driving structured business operations and commercial insights at ${job.company}.\n\nI have attached my CV and academic transcript for your review, and would welcome the opportunity to discuss how I can contribute immediately.\n\nBest regards,\n[Your Name] | [University / Graduation Year] | [Phone]`;
         }
 
         function copyOutreachPitch() {
