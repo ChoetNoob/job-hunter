@@ -1,10 +1,151 @@
 {
-  "lastUpdated": "2026-12-04T18:02:19.427535+00:00",
-  "newThisRun": 29,
+  "lastUpdated": "2026-12-05T00:55:15.116825+00:00",
+  "newThisRun": 23,
   "prunedClosed": 0,
-  "blockedThisRun": 16,
+  "blockedThisRun": 11,
   "portalsMonitored": 109,
   "jobs": [
+    {
+      "id": "VN-4BECDF",
+      "title": "CÔNG TY CỔ PHẦN GIẢI PHÁP CENVI TUYỂN DỤNG THỰC TẬP SINH KẾ TOÁN",
+      "company": "Trường Đại học Đại Nam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-12-05T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497708024",
+      "altUrl": "https://www.linkedin.com/jobs/view/4496907680",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Verified CÔNG TY CỔ PHẦN GIẢI PHÁP CENVI TUYỂN DỤNG THỰC TẬP SINH KẾ TOÁN requisition at Trường Đại học Đại Nam with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-942ADF",
+      "title": "Recruitment Intern - Remote 100% - HR26",
+      "company": "Công Ty TNHH Nguyễn An Nam",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-12-04T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=148062cda7af54ed",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "Duration / Commitment: 02 tháng (verified from JD text).",
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Market & Biz Analysis"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Tìm kiếm và tiếp cận ứng viên tiềm năng cho các dự án tuyển dụng số lượng lớn (Mass)\n\ntừ Khách hàng/Đối tác.  \n\n* Xây dựng nội dung, đăng tin và phủ sóng thương hiệu tuyển dụng trên các nền tảng\n\nOnline (Facebook, Threads, TikTok, LinkedIn, Zalo...) lẫn các kênh Offline.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian, Remote\n\n**Quyền lợi được hưởng:**\n\n* Hỗ trợ mộc thực tập và nhận xét quá trình làm việc sau 02 tháng (dành cho thực tập\n\nsinh hoàn thành tốt KPI và báo cáo công việc theo quy định).  \n\n* Thưởng hoa hồng trung bình 1.500.000 VNĐ/ ứng viên nhận việc và làm đủ thời\n\ngian quy định (mức thưởng tùy theo từng dự án và vị trí).\n\n**Yêu cầu bằng cấp (tối thiểu):** Không yêu cầu bằng cấp\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 3, năm 4 hoặc mới tốt nghiệp các trường Đại học/Cao đẳng có nhu cầu\n\nlấy kinh nghiệm thực chiến hoặc đi thực tập.  \n\n* Có thái độ chủ động, tinh thần trách nhiệm cao, định hướng làm việc rõ ràng theo kết\n\nquả.  \n\n* Nhanh nhạy với các nền tảng mạng xã hội (đặc biệt là Threads, TikTok, Facebook\n\nGroups).  \n\n* Tác phong làm việc chuyên nghiệp, giữ gìn uy tín và thương hiệu của công ty khi làm\n\nviệc với ứng viên.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Tuyển Dụng\n\n  \nKhông yêu cầu bằng cấp\n  \nDưới 1 năm",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-FDB9A0",
+      "title": "Intern - Digital Commerce",
+      "company": "Haleon",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-12-04T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=12baf7474b1b1b3c",
+      "altUrl": "https://www.linkedin.com/jobs/view/4497515755",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Affiliate Management - TikTok & Shopee (60%) * Support affiliate performance management across TikTok Shop and Shopee by tracking key KPIs and identifying optimization opportunities.",
+        "* Monitor and optimize content volume, creator productivity and sales contribution.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Excel / Modeling",
+        "PowerBI / Tableau",
+        "Stakeholder / Client Mgmt",
+        "Market & Biz Analysis"
+      ],
+      "fullJd": "Welcome to Haleon. We’re a purpose-driven, world-class consumer company putting everyday health in the hands of millions. In just three years since our launch, we’ve grown, evolved and are now entering an exciting new chapter – one filled with bold ambitions and enormous opportunity.\n  \n  \nOur trusted portfolio of brands – including Sensodyne®, Panadol®, Advil®, Voltaren®, Theraflu®, Otrivin®, and Centrum® – lead in resilient and growing categories. What sets us apart is our unique blend of deep human understanding and trusted science.\n  \n  \nNow it’s time to fully realise the full potential of our business and our people. We do this through our Win as One strategy. It puts our purpose – to deliver better everyday health with humanity – at the heart of everything we do. It unites us, inspires us, and challenges us to be better every day, driven by our agile, performance-focused culture.\n\n**Why Haleon?**\n\nHello. We’re Haleon. A new world-leading consumer health company. Shaped by all who join us. Together, we’re improving everyday health for billions of people. By growing and innovating our global portfolio of category-leading brands – including Sensodyne, Panadol, Advil, Voltaren, Theraflu, Otrivin, and Centrum – through a unique combination of deep human understanding and trusted science. What’s more, we’re achieving it in a company that we’re in control of. In an environment that we’re co-creating. And a culture that’s uniquely ours. Care to join us. It isn’t a question.\n\nThis is an exciting time to join us and help shape the future. It’s an opportunity to be part of something special.\n\n  \n\n**Title of Hiring Manager** : Digital Commerce Manager\n\n**Number of internship positions** : 1\n\n**Preferred Period of Internship Required** : January 2027 – June/July 2027\n\n**Preferred School/Course of Intern** : Bachelor's in Marketing, Business or equivalent\n\n  \n\n**Key Responsibilities:**\n\n1. Affiliate Management - TikTok & Shopee (60%)\n\n* Support affiliate performance management across TikTok Shop and Shopee by tracking key KPIs and identifying optimization opportunities.\n* Work closely with agencies to ensure daily operational excellence, including creator/KOL-KOC activation, product seeding, content delivery and campaign execution.\n* Monitor and optimize content volume, creator productivity and sales contribution.\nCoordinate with agencies and internal teams to ensure smooth execution of key campaigns and commercial moments.  \n\n  \n\n2. Livestream Operations - TikTok",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-8D1F51",
+      "title": "Accounting Intern (Robotics Workshop Hi-Tech Park Q9 HCM)",
+      "company": "ABB",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-12-04T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498521404",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=c07496b98fbf8a5e",
+      "altSource": "Indeed Vietnam",
+      "aiSummary": [
+        "Verified Accounting Intern (Robotics Workshop Hi-Tech Park Q9 HCM) requisition at ABB with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-9A9A12",
+      "title": "Accounting Intern",
+      "company": "BLH Talent Solutions",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-12-04T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497520090",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "Verified Accounting Intern requisition at BLH Talent Solutions with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
     {
       "id": "VN-203945",
       "title": "TA Intern",
@@ -63,34 +204,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-950386",
-      "title": "Intern - Digital Commerce",
-      "company": "Haleon",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-12-04T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497515755",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=12baf7474b1b1b3c",
-      "altSource": "Indeed Vietnam",
-      "aiSummary": [
-        "Verified Intern - Digital Commerce requisition at Haleon with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-EFED26",
       "title": "Business Development Intern",
       "company": "AIVISION",
@@ -119,34 +232,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-375F4E",
-      "title": "Accounting Intern",
-      "company": "Haskoning",
-      "tier": "MNC",
-      "category": "BIZ_ACCOUNT",
-      "location": "TP. HCM",
-      "postedAt": "2026-12-04T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488919973",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=fef382cd0332a8dc",
-      "altSource": "Indeed Vietnam",
-      "aiSummary": [
-        "Verified Accounting Intern requisition at Haskoning with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-B7DA32",
       "title": "Event Trainee",
       "company": "Marriott International",
@@ -155,7 +240,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -184,7 +269,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -212,7 +297,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -268,7 +353,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -316,36 +401,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-D72A40",
-      "title": "Accounting Intern (Robotics Workshop Hi-Tech Park Q9 HCM)",
-      "company": "ABB",
-      "tier": "MNC",
-      "category": "BIZ_ACCOUNT",
-      "location": "TP. HCM",
-      "postedAt": "2026-12-04T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=c07496b98fbf8a5e",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "You will also showcase your expertise by supporting ABB’s operations and enhancing personal education/employment opportunities.",
-        "The work model for the role is: on site This position is responsible for supporting Accounting team in documenting and other administrative tasks."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "English Fluency",
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we’ll give you what you need to make it happen. It won’t always be easy, growing takes grit. But at ABB, you’ll never run alone. Run what runs the world.\n\nThis role sits within ABB's Robotics business, a leading global robotics company. We're entering an exciting new chapter as we’ve announced the plan for SoftBank Group to acquire ABB Robotics. SoftBank is a globally recognized technology group and investor/operator focused on AI, robotics, and next-generation computing. By joining us now, you’ll be part of a pioneering team shaping the future of robotics—working alongside world-class experts in a fast-moving, innovation-driven environment.\n\nThis Position reports to:\n\nProcurement Team Leader\n\n**Your role and responsibilities (Mandatory)**  \n  \nIn this role, you will have the opportunity to gain vocational experience through a temporary work placement. Each day, you will acquire knowledge by performing tasks as directed. You will also showcase your expertise by supporting ABB’s operations and enhancing personal education/employment opportunities.  \n  \nThe work model for the role is: on site  \n  \nThis position is responsible for supporting Accounting team in documenting and other administrative tasks.\n\nYou will be mainly accountable for:\n\n* Filing data and document\n* Checking business – related transactions in terms of accuracy and supporting documents\n* Managing and recording those documents in reports on a daily basis\n* Supporting team in preparation of documentation for tax audit\n* Checking the validity and legality of accounting vouchers, traveling expenses and other businesses-related expenses\n* Other duties as assigned\n\n*Our team dynamics*\n\nYou will join a dynamic, talented, high performing team, where you will be able to thrive.\n\n**Qualifications for the role**\n\n  \n\nEducation:\n\nSenior Students or fresh graduates holding University degrees in Accounting/Finance/Economics or other related majors\n\nKnowledge & Skills\n\n* Accumulative GPA is minimum at 7.0/10 or 2.5/4.0\n* Ability to use Microsoft Excel Package (V-lookup, index, pivot table, etc)\n* Good analytical and conceptual skills\n* Good teamwork and interpersonal skills\n* Fluent in English and computer literacy\n* Passionate, fast learners with can-do attitude\n* Pay high attention to details and honest\n\n**More about us (Mandatory)**  \n  \nABB Robotics a",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-0CDF6E",
       "title": "Thực Tập Sinh Lễ Tân",
       "company": "Mercure Danang French Village Bana Hills",
@@ -354,7 +409,7 @@
       "location": "Vietnam",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -381,7 +436,7 @@
       "location": "Vietnam",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -466,7 +521,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-04T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -571,6 +626,34 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-8A6656",
+      "title": "Intern of Valuation and Feasibility Study",
+      "company": "Savills Vietnam",
+      "tier": "MNC",
+      "category": "IB_FUNDS",
+      "location": "Hà Nội",
+      "postedAt": "2026-12-03T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497338785",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=7d3001453c44da84",
+      "altSource": "Indeed Vietnam",
+      "aiSummary": [
+        "Verified Intern of Valuation and Feasibility Study requisition at Savills Vietnam with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-A023F3",
       "title": "Technical Engineering Intern - Memory Design Engineering Internship (19957)",
       "company": "Synopsys Inc",
@@ -635,7 +718,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -663,7 +746,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -690,7 +773,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -719,7 +802,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -747,7 +830,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -775,7 +858,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -803,7 +886,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -832,7 +915,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -861,7 +944,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -944,7 +1027,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1001,7 +1084,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -1029,7 +1112,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -1057,7 +1140,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -1085,7 +1168,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-03T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1218,6 +1301,33 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-6CB676",
+      "title": "AI Research & Development Intern",
+      "company": "Công ty Cổ phần Giải pháp Công nghệ Truyền thông Đa phương tiện Sáng kiến",
+      "tier": "MNC",
+      "category": "IB_FUNDS",
+      "location": "TP. HCM",
+      "postedAt": "2026-12-02T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=87bc06cbbf173ae2",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "* Review and analyze academic papers, research methodologies, and existing AI approaches.",
+        "* Collaborate with team members to translate research findings into practical AI solutions."
+      ],
+      "qualifications": [
+        "English Fluency"
+      ],
+      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Conduct research on emerging AI technologies, particularly Large Language Models (LLMs) and Generative AI.\n* Review and analyze academic papers, research methodologies, and existing AI approaches.\n* Conduct experiments, evaluate model performance, and propose potential improvements.\n* Document research methodologies, experimental results, and key findings.\n* Collaborate with team members to translate research findings into practical AI solutions.\n* Participate in the development, integration, and enhancement of existing AI projects.\n* Perform other tasks assigned by the Team Leader.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Internship certification with an official company stamp\n* Internship allowance provided\n* Clear guidance and support throughout the internship\n* Opportunity to work in a professional working environment.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Final-year students or fresh graduates majoring in Artificial Intelligence, Computer Science, Information Technology, Software Engineering, or related fields.\n* Strong interest in AI research with a research-oriented mindset.\n* Experience in AI-related research projects, preferably at university research labs or under the supervision of academic researchers.\n* Ability to read, understand, and analyze academic research papers.\n* Practical experience with LLMs or Generative AI is a big plus.\n* Good English communication and technical reading skills.\n* Strong logical and analytical thinking, with a proactive and willing-to-learn attitude.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Dữ Liệu - AI - Học Máy\n\n  \nĐại Học\n  \nKhông yêu cầu",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-2898AF",
       "title": "Business Development Intern (Eng/Korean/Japanese)",
       "company": "GEM Corporation",
@@ -1246,35 +1356,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-78A65D",
-      "title": "Accounting Trainee",
-      "company": "Marriott International",
-      "tier": "MNC",
-      "category": "BIZ_ACCOUNT",
-      "location": "TP. HCM",
-      "postedAt": "2026-12-02T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=5affe4484f7c654d",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=82dfd0d45db35c1c",
-      "altSource": "Indeed Vietnam",
-      "aiSummary": [
-        "By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation.",
-        "Verified Accounting Trainee requisition at Marriott International with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "**Additional Information**  \n**Job Number**26157412  \n**Job Category**Management Development Programs/Interns  \n**Location**Corner Hai Ba Trung street & Le Duan boulevard, Ben Nghe Ward, District 01, Ho Chi Minh City 700000, Vietnam  \n**Schedule**Full Time  \n**Located Remotely?**N  \n**Position Type** Non-Management  \n\nBuild upon your classroom studies through our Hotel Internship Program opportunities. You will learn first-hand about a hotel's operations. Our Hotel Internship Program allows you to truly experience the industry from the ground up, where our founders and many of our leaders began. You will get immersed in Marriott's culture and business and find your true calling in the travel industry. Our internships are typically available in many different areas of the hotel. By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation. Here�s to exploring, kickstarting your dream career, and joining us on your journey!\n\nTo be considered for an internship, you must be a current college or university student. Want to join us? Apply now!\n\nMarriott International is the world�s largest hotel company, with more brands, more hotels and more opportunities for associates to grow and succeed. We believe a great career is a journey of discovery and exploration. So, we ask, where will your journey take you?\n\nmarriotthotelinternship\n\n*At Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law.*\n\nMarriott Hotels strive to elevate the art of hospitality, innovating at every opportunity while keeping the comfort of the oh-so-familiar all around the globe. As a host with Marriott Hotels, you will help keep the promise of \"Wonderful Hospitality. Always.\" by delivering thoughtful, heartfelt, forward-thinking service that upholds and builds upon this living legacy. With the name that's synonymous with hospitality the world over, we are proud to welcome you to explore a career with Marriott Hotels. In joining Marriott Hotels, you join a portfolio of brands with Marriott Intern",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-AAF2A2",
       "title": "Thực Tập Sinh Thu Mua - Purchasing Intern",
       "company": "Công ty TNHH Mega Lifesciences Vietnam",
@@ -1283,7 +1364,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-02T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1311,7 +1392,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-02T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1388,36 +1469,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-5E9699",
-      "title": "Intern of Valuation and Feasibility Study",
-      "company": "Savills",
-      "tier": "MNC",
-      "category": "IB_FUNDS",
-      "location": "Hà Nội",
-      "postedAt": "2026-12-02T00:00:00+00:00",
-      "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=7d3001453c44da84",
-      "altUrl": "https://www.linkedin.com/jobs/view/4497600859",
-      "altSource": "LinkedIn Vietnam",
-      "aiSummary": [
-        "Duration / Commitment: 4 months (verified from JD text).",
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "**MULTIPLE TASKS INCLUDE:** * Support market studies."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "English Fluency",
-        "Stakeholder / Client Mgmt",
-        "Market & Biz Analysis"
-      ],
-      "fullJd": "**DEPARTMENT OVERVIEW:** The primary value is minimizing risk while maximizing returns for our clients.\n\n**MULTIPLE TASKS INCLUDE:**\n\n* Support market studies. Collate information and develop financial modelling.\n* In-depth due diligence analysis and market advisory.\n* Assess project viability or property value.\n* Manage reports, data, outtakes and highest and best use development recommendations.\n* Interact with various cultures and clients at all levels.\n\n**INTERNS' DUTIES:**\n\n* Gather required information via calls, internet search, and other sources.\n* Draft and/or translate reports when required.\n* Prepare financial models under team supervision.\n* Support and assist project administration.\n\n**REQUIREMENTS:**\n\n* Final-year students or recent graduates\n* Detail-oriented, dynamic, and commercially minded individuals\n* Good grades and active extracurriculars are an advantage\n* Preferably from backgrounds in business, finance, or economics - though applicants from all disciplines are welcome\n* Proficient in English\n* Able to intern fulltime (4 months)\n\n**Working location:** Savills Office, 21/F, West Tower, Lotte Center, 54 Lieu Giai, Ba Dinh, Hanoi.\n\n**Working time:** Monday to Friday.\n\nOur benefits reflect our commitment to helping our interns be the best versions of themselves. We invest in our intern health, well-being, and professional development. Benefits include:\n\n* Monthly allowance VND 2,000,000/ full month\n* Parking fee (covered by company)\n* On-job training and weekly training\n* Certificate after internship\n* Opportunity to be promoted to full-time position.\n\n***If you are interested in this position, please send your CV to email Careers@Savills.com.vn***",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-F0E437",
       "title": "VN - ICS - Admin & Reporting Intern",
       "company": "Deloitte",
@@ -1426,7 +1477,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-02T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1538,7 +1589,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-02T00:00:00+00:00",
       "discoveredAt": "2026-12-02T15:05:57.728731+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1568,7 +1619,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-02T00:00:00+00:00",
       "discoveredAt": "2026-12-02T15:05:57.728731+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -1577,34 +1628,6 @@
       "altSource": null,
       "aiSummary": [
         "Verified Quality Assurance Intern (Food) requisition at LOTTE Mart Vietnam with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-FEA9A0",
-      "title": "CÔNG TY CỔ PHẦN GIẢI PHÁP CENVI TUYỂN DỤNG THỰC TẬP SINH KẾ TOÁN",
-      "company": "Trường Đại học Đại Nam",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-12-02T00:00:00+00:00",
-      "discoveredAt": "2026-12-02T15:05:57.728731+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496907680",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Verified CÔNG TY CỔ PHẦN GIẢI PHÁP CENVI TUYỂN DỤNG THỰC TẬP SINH KẾ TOÁN requisition at Trường Đại học Đại Nam with 0% B2C/brokerage sales quota.",
         "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
       ],
       "qualifications": [
@@ -1822,7 +1845,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1851,7 +1874,7 @@
       "location": "Vietnam",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -1936,7 +1959,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-03T17:16:44.156491+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -1992,7 +2015,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-02T15:05:57.728731+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -2076,7 +2099,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2103,7 +2126,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2130,7 +2153,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2159,7 +2182,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2188,7 +2211,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2216,7 +2239,7 @@
       "location": "Vietnam",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2300,7 +2323,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-12-01T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2415,7 +2438,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2532,7 +2555,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-12-01T01:41:49.591547+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2562,7 +2585,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-12-01T01:41:49.591547+00:00",
-      "lastSeenAt": "2026-12-01T01:41:49.591547+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -2619,7 +2642,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-11-30T12:00:02.508816+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -2704,7 +2727,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-11-30T12:00:02.508816+00:00",
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -2748,6 +2771,34 @@
         "Excel / Modeling"
       ],
       "fullJd": "**Giới thiệu về Công ty Cổ phần Thương mại và Du lịch Tầm Nhìn Việt**\n\nCông ty Cổ phần Thương mại và Du lịch Tầm Nhìn Việt (Viet Vision Travel) được thành lập ngày 02/01/2007 với các lĩnh vực Inbound, Nội địa & Outbound.\n\nThị trường khách hàng mục tiêu là các công ty du lịch trên toàn thế giới và số lượng khách hàng trên toàn cầu muốn được tổ chức các chuyến đi bởi một công ty tại Việt Nam.\n\nVăn hóa doanh nghiệp và các chính sách rõ ràng, chuyên nghiệp, xoay quanh quyền lợi của nhân viên công ty.\n\n**MÔ TẢ CÔNG VIỆC \\_ Thực tập sinh/CTV Điều hành**\n\n* Lưu và hệ thống file thông tin giá của các NCC lên hệ thống server\n* Nhập liệu/ Update hệ thống giá All in One cho từng thị trường\n* Xin hợp đồng với NCC\n* Hỗ trợ lưu hồ sơ, dữ liệu về Hợp đồng/ giá với NCC\n\n**Yêu cầu**\n\n* Ưu tiên sinh viên chuyên ngành: Quản trị dịch vụ Du lịch và lữ hành\n* Cẩn thận, chỉn chu khi xử lý số liệu\n* Chăm chỉ và trung thực\n* Xử lý thông tin nhanh nhạy.\n* Kỹ năng văn phòng thành thạo (Word, Excel, Power Point)\n\n**Quyền lợi**Thu nhập: Lương cứng: 25,000 VNĐ/giờ + bonus (nếu có) theo chính sách công ty.\n\n**Hỗ trợ tiện ích**:\n\n* Ăn trưa tại công ty với bếp ăn đa dạng thực đơn (ngày ngày đi làm full ngày)\n* Trang bị đầy đủ các thiết bị làm việc, sử dụng phần mềm hỗ trợ hiện đại.\n\n**Phát triển kỹ năng và sự nghiệp**:\n\n* Làm việc trong môi trường năng động, chuyên nghiệp và hiện đại.\n* Cơ hội trở thành nhân viên chính thức và thăng tiến trong lĩnh vực du lịch.\n* Được tham gia các khóa đào tạo chuyên môn/kỹ năng trong và ngoài công ty.\n\n**Văn hóa doanh nghiệp**:\n\n* Trải nghiệm môi trường làm việc với văn hóa doanh nghiệp hiện đại và các hoạt động nội bộ thú vị.\n* Đi khảo sát các điểm du lịch miễn phí…\n\n**Địa điểm làm việc**\n\n* Hà Nội: 31B Văn Miếu, Phường Văn Miếu- Quốc Tử Giám, TP Hà Nội\n\n**Thời gian làm việc**\n\n* Thứ 2 - Thứ 6 (từ 08:30 đến 17:30)\n* Thứ 7 làm cách tuần\n* CTV/TTS đảm bảo tối thiểu làm 20h/tuần theo các ca 4 hoặc 8 tiếng\n\nLoại hình công việc: Bán thời gian, Thực tập\n\nMục lương: 2.500.000₫ - 5.000.000₫ một tháng\n\nĐịa điểm việc làm: Làm việc trực tiếp",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-7BEC9A",
+      "title": "[Hanoi] Quality Management (Fresh Graduates | Fresh Speed Up 2026)",
+      "company": "B. Braun Group",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-28T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487397309",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=ef42094cd9e3ba6a",
+      "altSource": "Indeed Vietnam",
+      "aiSummary": [
+        "Verified [Hanoi] Quality Management (Fresh Graduates | Fresh Speed Up 2026) requisition at B. Braun Group with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
       "isSalesTrap": false
     },
     {
@@ -2861,7 +2912,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Hỗ trợ kiểm tra, đối chiếu chứng từ, hóa đơn, báo cáo doanh thu hằng ngày và lưu trữ hồ sơ kế toán theo quy định.\n* Hỗ trợ công tác kiểm kê định kỳ hàng hóa, vật tư, thực phẩm/đồ uống và các công việc hành chính liên quan đến tài chính.\n* Phối hợp với các bộ phận vận hành để rà soát thông tin phục vụ báo cáo theo hướng dẫn của quản lý.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Trải nghiệm quy trình chuẩn quốc tế, đào tạo bài bản từ Giám sát/Quản lý.\n* Cấp Chứng nhận thực tập & ưu tiên tuyển dụng chính thức.\n* Hỗ trợ cơm ca, đồng phục & môi trường thân thiện.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên đang theo học hoặc mới tốt nghiệp các chuyên ngành liên quan.\n* Cẩn thận, trung thực, chính xác với số liệu, thành thạo Excel và ham học hỏi.\n* Tiếng Anh giao tiếp tốt.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Kế Toán - Kế Toán Tổng Hợp,Kế Toán Thuế - Kế Toán Chi Phí,Tài Chính Kế Toán\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-6908EA",
@@ -3057,7 +3108,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-B84B5D",
@@ -3113,7 +3164,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-D7D9D1",
@@ -3169,7 +3220,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-47A66E",
@@ -3252,7 +3303,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-4BC5B5",
@@ -3307,7 +3358,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-6B05C4",
@@ -3335,7 +3386,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-49D4AA",
@@ -3446,7 +3497,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Hỗ trợ kiểm toán viên thực hiện các công việc trong quá trình kiểm toán báo cáo tài chính.\n* Thu thập, kiểm tra và đối chiếu chứng từ, sổ sách kế toán theo hướng dẫn.\n* Hỗ trợ tổng hợp số liệu, lập và hoàn thiện hồ sơ kiểm toán.\n* Tham gia các công việc khác theo sự phân công của người hướng dẫn.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Được đào tạo nghiệp vụ kiểm toán và tài chính chuyên nghiệp.\n* Có cơ hội trải nghiệm môi trường làm việc thực tế, năng động cùng các chuyên gia.\n* Được hỗ trợ lương thực tập, phụ cấp và công tác phí.\n* Có cơ hội vận dụng kiến thức chuyên ngành vào thực tế, tích lũy kinh nghiệm và phát triển năng lực chuyên môn.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên chuyên ngành Kế toán, Kiểm toán, Tài chính hoặc các ngành liên quan.\n* Có kiến thức cơ bản về kế toán, kiểm toán và tài chính doanh nghiệp.\n* Cẩn thận, trung thực, có tinh thần trách nhiệm và ham học hỏi.\n* Có khả năng làm việc nhóm và tuân thủ hướng dẫn.\n* Chủ động trong công việc, sẵn sàng học hỏi và thích nghi với môi trường làm việc thực tế.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Tài Chính Kế Toán\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-6FF7C6",
@@ -3530,7 +3581,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-175D37",
@@ -3558,7 +3609,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-CB6445",
@@ -3612,7 +3663,7 @@
       ],
       "fullJd": "Official posting for [INTERNSHIP 2027] - Tax Intern at HEINEKEN Vietnam.",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-43148A",
@@ -3903,6 +3954,34 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-6A3ACB",
+      "title": "Finance Intern",
+      "company": "Siemens",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Hà Nội",
+      "postedAt": "2026-11-27T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486790165",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=f699ab68d13a472b",
+      "altSource": "Indeed Vietnam",
+      "aiSummary": [
+        "Verified Finance Intern requisition at Siemens with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-BD1DB4",
       "title": "THỰC TẬP SINH KINH DOANH",
       "company": "NEWGEN INVEST",
@@ -4024,7 +4103,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-27T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4210,7 +4289,7 @@
       ],
       "fullJd": "JOB TITLE: Business Analyst Intern\n\n**Company** : STS\n\n**Working Partners** : Internal\n\n**Deadline** : 31-01-2027\n\n**Level** : Intern/ Trainee\n\n**Location** : Ha Noi\n\n**Number of Headcount** : 2\n\n**Number of direct reports** : 2\n\nJOB DESCRIPTION\n\n* Tham gia tìm hiểu nghiệp vụ, thu thập và phân tích yêu cầu từ khách hàng/PM\n* Hỗ trợ viết tài liệu BA: BRD, FRD, Use Case, User Story\n* Phối hợp với team Dev/Test để làm rõ yêu cầu và hỗ trợ triển khai\n* Hỗ trợ check test case theo yêu cầu.\n* Tham gia họp dự án, ghi nhận và tổng hợp thông tin\n* Học quy trình phát triển phần mềm và vai trò BA trong dự án thực tế\n\nJOB REQUIREMENT\n\n* Sinh viên **mới ra trường hoặc sắp tốt nghiệp** các ngành: CNTT, Hệ thống thông tin, Kinh tế, QTKD hoặc liên quan\n  \n\n* **Không yêu cầu kinh nghiệm** – sẽ được đào tạo\n* Tư duy logic, cẩn thận, có khả năng phân tích và tổng hợp thông tin\n* Kỹ năng giao tiếp, làm việc nhóm tốt\n* Có thể làm việc **fulltime ( tối thiểu 4 ngày/tuần)**\n\nWHAT WE OFFER\n\n* **Trợ cấp thực tập: 3.000.000 VNĐ/tháng**\n* Được đào tạo bài bản về **Business Analyst** trong dự án thực tế\n* Môi trường làm việc trẻ trung, hỗ trợ nhiệt tình\n* Nâng cao kỹ năng nghiệp vụ & định hướng nghề nghiệp rõ ràng\n\n  \n\nABOUT US\n\nAt STS, our dedicated and experienced management and technology professionals serve clients in local markets to realize their key business aspirations and solve their most pressing business problems. We are strategically positioned to offer a full range of services and solutions, including Consultant, Technology Services and Sofware Solutions. STS has in fact had operations in Vietnam since 2002.\n  \n  \nIn 2008, STS joined Openasia Group and acquired VTAL, the distributor for telecommunication equipment and solution. Both companies were very successful and respected in their own right. In response to dynamic local market demand for the application and adaptation of international best practice management and technology, for local market conditions, Openasia combined STS with VTAL.\n  \n  \nSTS has a strong presence in Vietnam with offices in Hanoi and Ho Chi Minh City. We employ more than a 40 consultants, with rich IT knowledge and deep experience in a range of industries and service/solution areas.\n\nLevel\n\nIntern/ Trainee\n\nTYPE\n\nInternship\n\nCAREER\n\nIT\n\nDeadline\n\n31-01-2027",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-147B21",
@@ -4304,7 +4383,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-29T12:21:12.156281+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4331,7 +4410,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -4359,7 +4438,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4387,7 +4466,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4417,7 +4496,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4445,7 +4524,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4474,7 +4553,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-26T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4520,7 +4599,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Assist in conducting keyword research and competitive analysis to identify SEO opportunities.\n* Support the implementation of on-page and off-page SEO strategies, including content optimization, link building, and technical SEO improvements.\n* Help monitor and report on website performance and SEO metrics using tools like Google Analytics 4 and Google Search Console.\n* Collaborate with the content team to ensure SEO best practices are integrated into content creation and marketing strategies.\n* Participate in SEO audits and contribute to recommendations for optimizing website structure, content and user experience.\n* Stay updated with the latest SEO trends, algorithms, and best practices to suggest improvements and innovations.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Opportunity to advance to a full-time position.\n* Collaborative and open working culture.\n* Opportunity to work with a growing, talented, and driven startup team.\n* Opportunities for growth as the company expands.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Currently pursuing a degree in Marketing, Communications, Information Technology, or a related field.\n* Good English proficiency\n* A strong interest in SEO and digital marketing, with a desire to learn and grow in this field.\n* Basic understanding of SEO principles, techniques, and tools is preferred.\n* Excellent analytical, organizational and communication skills.\n* Excellent written and verbal communication skills\n* Ability to work independently and as part of a team in a fast-paced environment.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing,Sáng Tạo Nội Dung\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-21192B",
@@ -4551,59 +4630,57 @@
       "lastSeenAt": "2026-11-28T15:59:34.277336+00:00"
     },
     {
-      "id": "VN-4DCA24",
-      "title": "Taste The Future Management Trainee - Trade Marketing (Category Planning & Activation)",
-      "company": "Mondelēz International",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-25T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494659914",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=de694d123a2a0c8d",
-      "altSource": "Indeed Vietnam",
-      "aiSummary": [
-        "Verified Taste The Future Management Trainee - Trade Marketing (Category Planning & Activation) requisition at Mondelēz International with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-9AC656",
+      "id": "VN-CD2378",
       "title": "Taste The Future Management Trainee - Marketing",
       "company": "Mondelēz International",
       "tier": "MNC",
       "category": "CORP_FIN",
       "location": "TP. HCM",
       "postedAt": "2026-11-25T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494666710",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=b7739a1c5d95d826",
-      "altSource": "Indeed Vietnam",
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=b7739a1c5d95d826",
+      "altUrl": "https://www.linkedin.com/jobs/view/4494666710",
+      "altSource": "LinkedIn Vietnam",
       "aiSummary": [
-        "Verified Taste The Future Management Trainee - Marketing requisition at Mondelēz International with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+        "Duration / Commitment: 12 months (verified from JD text).",
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "We will ensure you are given the support you need to be at your best and enable you to be yourself and bring passion and personality."
       ],
       "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
+        "English Fluency"
       ],
-      "fullJd": "nan",
+      "fullJd": "**Job Description**\n-------------------\n\n**Are You Ready to Make It Happen at Mondelēz International?**\n\n**Join our Mission to Lead the Future of Snacking. Make It Matter.**\n\nAs an organization we are committed to developing the next generation of Makers and Bakers. Joining us at an early career stage in our fast paced and ever changing environment will enable you to do more, learn more and grow more. You will be encouraged to step outside your comfort zone– you may even surprise yourself! We will ensure you are given the support you need to be at your best and enable you to be yourself and bring passion and personality. Here you can lean in and speak up and bring your own flavor.\n\nInterested candidates must fill out the application form for further processing.\n\n**MONDELĒZ TASTE THE FUTURE MANAGEMENT TRAINEE 2027 IS NOW OPEN!** #YouMakeMDLZExceptional\n\nMeet **Taste The Future Management Trainee 2027** - Mondelēz International’s flagship early-career program designed to empower future leaders.\n\nIn just 12 months, you'll take ownership of real business projects, learn directly from inspiring leaders, and fast-track your career with one of the world's leading snacking companies.\n\nDon't just start a career - craft an exceptional one!\n\n**Apply now:**https://forms.cloud.microsoft/r/3Tpv6ryv6r\n\n**Application deadline:** 11:59 PM | 16 December 2026\n\n**Explore the program:**https://mdlzvntalentacquisition.my.canva.site/information-mondelez-ttf-mt-2027\n\n**OUR OPPORTUNITIES:**\n\n* Human Resources | HCMC\n* Sales, Trade Marketing (Category Planning & Activation), Marketing | HCMC\n* Manufacturing | HCM & HN Plants\n\n**12 MONTHS - EXCEPTIONAL GROWTH:**\n\n* **Fast-track your growth:** Craft your own career path through a 12-month journey of in-depth functional rotations and hands-on learning aligned with global standards. Post-program, your development continues through diverse roles across the business to master end-to-end business acumen and accelerate your path to leadership.\n* **Make a real impact:** Take ownership of meaningful business projects with opportunities to collaborate with talents across Southeast Asia.\n* **Learn from the best:** Gain hands-on coaching, mentorship, and guidance from Mondelēz's senior leaders.\n* **Grow beyond limits:** Unlock competitive rewards and accelerated career opportunities.\n\n**GAME-CHANGER DNA:**\n\nYou are a fresh graduate with less than 2 years of work experience, or a final-year student who will graduate in 2027 (GPA\n\n* 7.0/10.0)\n* Y",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-B77045",
+      "title": "Taste The Future Management Trainee - Trade Marketing (Category Planning & Activation)",
+      "company": "Mondelēz International",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-25T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=de694d123a2a0c8d",
+      "altUrl": "https://www.linkedin.com/jobs/view/4494659914",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Duration / Commitment: 12 months (verified from JD text).",
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "We will ensure you are given the support you need to be at your best and enable you to be yourself and bring passion and personality."
+      ],
+      "qualifications": [
+        "English Fluency"
+      ],
+      "fullJd": "**Job Description**\n-------------------\n\n**Are You Ready to Make It Happen at Mondelēz International?**\n\n**Join our Mission to Lead the Future of Snacking. Make It Matter.**\n\nAs an organization we are committed to developing the next generation of Makers and Bakers. Joining us at an early career stage in our fast paced and ever changing environment will enable you to do more, learn more and grow more. You will be encouraged to step outside your comfort zone– you may even surprise yourself! We will ensure you are given the support you need to be at your best and enable you to be yourself and bring passion and personality. Here you can lean in and speak up and bring your own flavor.\n\nInterested candidates must fill out the application form for further processing.\n\n**MONDELĒZ TASTE THE FUTURE MANAGEMENT TRAINEE 2027 IS NOW OPEN!** #YouMakeMDLZExceptional\n\nMeet **Taste The Future Management Trainee 2027** - Mondelēz International’s flagship early-career program designed to empower future leaders.\n\nIn just 12 months, you'll take ownership of real business projects, learn directly from inspiring leaders, and fast-track your career with one of the world's leading snacking companies.\n\nDon't just start a career - craft an exceptional one!\n\n**Apply now:**\n\n**Application deadline:** 11:59 PM | 16 December 2026\n\n**Explore the program:**\n\n**OUR OPPORTUNITIES:**\n\n* Human Resources | HCMC\n* Sales, Trade Marketing (Category Planning & Activation), Marketing | HCMC\n* Manufacturing | HCM & HN Plants\n\n**12 MONTHS - EXCEPTIONAL GROWTH:**\n\n* **Fast-track your growth:** Craft your own career path through a 12-month journey of in-depth functional rotations and hands-on learning aligned with global standards. Post-program, your development continues through diverse roles across the business to master end-to-end business acumen and accelerate your path to leadership.\n* **Make a real impact:** Take ownership of meaningful business projects with opportunities to collaborate with talents across Southeast Asia.\n* **Learn from the best:** Gain hands-on coaching, mentorship, and guidance from Mondelēz's senior leaders.\n* **Grow beyond limits:** Unlock competitive rewards and accelerated career opportunities.\n\n**GAME-CHANGER DNA:**\n\nYou are a fresh graduate with less than 2 years of work experience, or a final-year student who will graduate in 2027 (GPA\n\n* 7.0/10.0)\n* You are proficient in English and ready to work full-time from March 2027\n* You bring a growth mindset, agility, resilien",
       "isSalesTrap": false
     },
     {
@@ -4615,7 +4692,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-25T00:00:00+00:00",
       "discoveredAt": "2026-11-30T12:00:02.508816+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4782,7 +4859,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-25T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4809,7 +4886,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-25T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4836,7 +4913,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-25T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4863,7 +4940,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-25T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -4910,7 +4987,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 4 triệu VNĐ)\n\n* Daily Return Audit: Reconcile \"Returned at\" status between the internal system and WMS to categorize Not Received Returns (NRT), damaged/lost items, and items eligible for resale.\n* Deadline-based Order Filtering: Filter orders according to marketplace deadlines ($D-1 / D / D+1$), prioritizing orders approaching claim expiration.\n* Warehouse (WH) Coordination: Coordinate with warehouses to retrieve evidence (photos, QC videos) and send email requests for supplementation if current evidence fails to meet standards or SLAs.\n* Claim Ticket Creation: Create claim tickets on Shopee and TikTok Seller Centers with complete supporting evidence and clear reasoning.\n* 24-Hour Follow-up: Review responses from chatbots or marketplace platforms, file appeals via forms for unjustified rejections, and close tickets for valid cases.\n* Ticket Tracker Maintenance: Accurately update ticket trackers (status, closing reason, compensation value) for reporting purposes.\n* Process Improvement: Propose process improvements, such as categorizing frequent evidence-related errors by warehouse location.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* **Internship allowance: 3.600.000 gross**\n* Internship certificate\n* Free parking lot\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* 3rd or 4th-year students, or fresh graduates majoring in Logistics/Supply Chain, Economics, Business Administration, E-commerce, or related fields.\n* Proficient in Excel/Google Sheets: filters, VLOOKUP/XLOOKUP, and basic PivotTables.\n* Meticulous, detail-oriented, able to handle a high volume of repetitive tasks, and work well under daily deadline pressure.\n* Clear communication skills via email and chat when working with warehouses and external partners.\n* **Preferred qualifications:** Experience using Shopee/TikTok Seller Center, background in customer service or e-commerce operations, and good English reading comprehension.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-9C3767",
@@ -4921,7 +4998,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-24T00:00:00+00:00",
       "discoveredAt": "2026-11-28T17:12:39.440994+00:00",
-      "lastSeenAt": "2026-11-30T12:00:02.508816+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -4977,7 +5054,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5033,7 +5110,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5062,7 +5139,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5319,7 +5396,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5348,7 +5425,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5375,7 +5452,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5402,7 +5479,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5430,7 +5507,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-23T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5563,7 +5640,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-1B4084",
@@ -5591,7 +5668,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Support brand communication and relationship management.\n* Coordinate with internal MCN teams (Planning, Livestream, Account, etc.) to support campaign and livestream execution.\n* Follow up on project progress and assist in handling issues between brands and internal teams.\n* Support pricing, budget, and partnership deal coordination with brands.\n* Assist in tracking campaign performance, preparing reports, and updating market trends in livestream/e-commerce.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Work in a very motivated & open working environment.\n* Participate in company projects\n* Internship allowance.\n* Team Building, Company trip, bonding activities.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Final-year students or fresh graduates in Marketing, Business Administration, Economics, or related fields.\n* Experience working with brands, agencies, or in e-commerce/livestream is a plus.\n* Good communication skills and the ability to work with multiple stakeholders.\n* Proactive, responsible, and attentive to work details and follow-ups.\n* Able to multitask and handle issues in a timely manner.\n* Good English communication skills are an advantage.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Phát Triển Kinh Doanh\n\n  \nĐại Học\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-B394BF",
@@ -5630,7 +5707,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5715,7 +5792,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5770,7 +5847,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5799,7 +5876,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5829,7 +5906,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5886,7 +5963,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5914,7 +5991,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-20T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -5972,7 +6049,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-19T00:00:00+00:00",
       "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -5981,34 +6058,6 @@
       "altSource": "LinkedIn Vietnam",
       "aiSummary": [
         "Verified [Internship] Accounting Intern requisition at ACCA Careers with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-F908AD",
-      "title": "Business Analyst Intern",
-      "company": "Chợ Tốt",
-      "tier": "MNC",
-      "category": "BIZ_ACCOUNT",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-19T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492135517",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=e353ac8069f52f80",
-      "altSource": "Indeed Vietnam",
-      "aiSummary": [
-        "Verified Business Analyst Intern requisition at Chợ Tốt with 0% B2C/brokerage sales quota.",
         "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
       ],
       "qualifications": [
@@ -6200,7 +6249,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-19T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -6228,7 +6277,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-19T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -6284,7 +6333,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-19T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6313,7 +6362,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-19T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6358,7 +6407,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-3958A6",
@@ -6369,7 +6418,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-12-01T18:06:28.644564+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6399,7 +6448,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-11-28T17:12:39.440994+00:00",
-      "lastSeenAt": "2026-12-02T15:05:57.728731+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -6455,7 +6504,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6511,7 +6560,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6539,7 +6588,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6680,7 +6729,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-18T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6727,7 +6776,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Hỗ trợ tiếp nhận thông tin, yêu cầu và thắc mắc từ khách hàng.\n* Theo dõi tiến độ thực hiện dự án và phối hợp chặt chẽ với các bộ phận liên quan để triển khai công việc đúng hạn.\n* Địa chỉ: 93/12B Nguyễn Thị Tú, Bình Tân, TP.HCM\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* **Hình thức:** Thực tập trực tiếp tại doanh nghiệp (Không hưởng lương).\n* **Thời gian làm việc:** Thứ 2 – Thứ 6 (8:00 - 17:00) & Thứ 7 (8:00 - 12:00) – Có thể đăng ký buổi làm tuỳ theo lịch học của sinh viên.\n* **Quyền lợi chung:**\n  + Được hướng dẫn và tiếp cận công việc thực tế, tích lũy kinh nghiệm trong môi trường doanh nghiệp.\n  + Được **hỗ trợ xác nhận thực tập**, ký hồ sơ và đóng dấu tròn doanh nghiệp sau khi hoàn thành các yêu cầu thực tập để hoàn thành chương trình học.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Cẩn thận, kỹ năng lắng nghe và giao tiếp tốt.\n* Có khả năng tổ chức công việc và điều phối nhóm.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-54EE4D",
@@ -6758,6 +6807,64 @@
       "lastSeenAt": "2026-12-03T17:16:44.156491+00:00"
     },
     {
+      "id": "VN-277208",
+      "title": "Business Analyst Intern",
+      "company": "Chợ Tốt",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-17T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=e353ac8069f52f80",
+      "altUrl": "https://www.linkedin.com/jobs/view/4492135517",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "Set up and monitor campaign tracking - and say clearly when something did not work.",
+        "* Support the team's weekly and monthly reporting cadence, plus the ad-hoc analysis that comes with running two large verticals."
+      ],
+      "qualifications": [
+        "Excel / Modeling",
+        "PowerBI / Tableau",
+        "Market & Biz Analysis"
+      ],
+      "fullJd": "**Company Description**\n-----------------------\n\nCarousell Group is the leading recommerce group in Greater Southeast Asia on a mission to inspire the world to start selling, and to make secondhand the first choice. Founded in August 2012 in Singapore, the Group has a leading presence in eight markets under the brands Carousell, Cho Tot, Laku6, Mudah.my, OneKyat, Ox Street, and Refash, serving tens of millions of monthly active users. Carousell is backed by leading investors including Telenor Group, Rakuten Ventures, Naver, STIC Investments and Sequoia Capital India.\n  \nAs a team of passionate individuals working together to solve meaningful problems, there is so much more for you to discover in a career with Carousell. Our culture is made up of hiring, developing, and promoting people who embody our values of solving problems for our users; having a mission-first mindset; being relentlessly resourceful; caring deeply; and staying humble to constantly improve. Together as an organisation, we make magic happen.\n\n**Job Description**\n-------------------\n\n**RESPONSIBILITIES**\n\n* Grow listings and listers from external sources. Support seller acquisition from competitor platforms and social channels - build and refresh seller lead lists, dedupe them against previous batches, hand them to Commercial for onboarding campaigns, and track the funnel from lead to first listing to active lister.\n\n* Win back churned and dormant sellers. Use data analysis skills to identify churned and at-risk listers, size the opportunity by segment (dealer vs. C2C, category, region), and help design and measure reactivation campaigns - comms, promotions, free quota - together with Marketing and Commercial.\n\n* Partner with Product on supply growth projects. Be the analyst on initiatives such as Social Ads (onboarding sellers found on social platforms) and the category tree revamp: define success metrics, prepare baselines, size the impact, and read out results after launch.\n\n* Measure what we launch. Set up and monitor campaign tracking - and say clearly when something did not work.\n\n* Build reusable reports, not one-off pulls. Write SQL, maintain Dataform tables and dashboards so recurring supply reporting runs on its own.\n\n* Operate at AI-native leverage. Use AI tools and automation every day to shorten the time from question to insight - and document what you build so the next person can reuse it.\n\n* Support the team's weekly and monthly reporting cadence, plus the ad-hoc analysis t",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-83DA84",
+      "title": "Accounting Trainee",
+      "company": "Marriott International",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-17T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=82dfd0d45db35c1c",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=5affe4484f7c654d",
+      "altSource": "Indeed Vietnam",
+      "aiSummary": [
+        "By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation.",
+        "Verified Accounting Trainee requisition at Marriott International with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "**Additional Information**  \n**Job Number**26150590  \n**Job Category**Management Development Programs/Interns  \n**Location**3C Ton Duc Thang Street, District 1, Ho Chi Minh City 0, Vietnam  \n**Schedule**Full Time  \n**Located Remotely?**N  \n**Position Type** Non-Management  \n\nBuild upon your classroom studies through our Hotel Internship Program opportunities. You will learn first-hand about a hotel's operations. Our Hotel Internship Program allows you to truly experience the industry from the ground up, where our founders and many of our leaders began. You will get immersed in Marriott's culture and business and find your true calling in the travel industry. Our internships are typically available in many different areas of the hotel. By gaining hands-on experience in the exciting world of hotel management, you�ll be better prepared to pursue opportunities post graduation. Here�s to exploring, kickstarting your dream career, and joining us on your journey!\n\nTo be considered for an internship, you must be a current college or university student. Want to join us? Apply now!\n\nMarriott International is the world�s largest hotel company, with more brands, more hotels and more opportunities for associates to grow and succeed. We believe a great career is a journey of discovery and exploration. So, we ask, where will your journey take you?\n\nmarriotthotelinternship\n\n*At Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law.*\n\nAt Le Méridien, we are inspired by the era of glamorous travel, celebrating each culture through the distinctly European spirit of savouring the good life. Our guests are curious and creative, cosmopolitan culture seekers that appreciate moments of connection and slowing down to savour the destination. We provide authentic, chic and memorable service along with experiences that inspire guests to savour the good life. We’re looking for curious and creative people to join our team. If you appreciate connecting with like-minded guests and have a deep desire to create memorable experiences, we invite you to explore career op",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-322E52",
       "title": "Tessellation Global Management Trainee 2027",
       "company": "Tessellation Group",
@@ -6766,7 +6873,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-17T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:21:02.743224+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -6906,7 +7013,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-17T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6936,7 +7043,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-17T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6965,7 +7072,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-17T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -6986,6 +7093,35 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-105FD3",
+      "title": "[Internship] Logistics Cost Clearance Intern",
+      "company": "Bosch",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-16T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=d617a9411a2a319b",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "* Prepare monthly reports per supervisor’s request.",
+        "Verified [Internship] Logistics Cost Clearance Intern requisition at Bosch with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Excel / Modeling",
+        "English Fluency",
+        "SAP / ERP"
+      ],
+      "fullJd": "**Company Description**\n\n***The Bosch Group is a leading global supplier of technology and services, in the areas of automotive and industrial technology, consumer goods as well as building technology.***\n\n*Bosch established its first representative office in Ho Chi Minh City in 1994. Since 2007, Bosch has expanded its footprint in Vietnam where it has branch offices in Hanoi and Da Nang, as well as a Powertrain Solutions plant in the Dong Nai province to manufacture pushbelts for continuously variable transmissions (CVT) in automobiles. In addition, Bosch operates Bosch Global Software Technologies Vietnam (BGSV) as well as an automotive R&D center for mobility solutions in Ho Chi Minh City. As of December 31 2023, Bosch employed approximately 6,300 associates in Vietnam. Bosch has diversified businesses in Vietnam. Today, all four Bosch business sectors, namely Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology have operations in the country.* *Bosch Vietnam is currently active with many business divisions: Mobility Aftermarket, Drive and Control Technology, Power Tools, Building Technology, Two-Wheeler and Powersports and Sales Original Equipment, AquaEasy, Home Appliances and Supply Chain Consulting.*\n\n*Additional information is available online at:* *https://www.bosch.com.vn/**,* *https://www.linkedin.com/company/bosch-vietnam* *and* *https://www.facebook.com/OfficialBoschVietnam*\n\n **Job Description**  \n\n* Verify logistics invoice content from factual or from price verification perspective.\n* Process invoice for payment on time.\n* Maintain monthly billing report for domestic transport and wareshousing\n* Update monthly master data for systems maintenance.\n* Prepare monthly reports per supervisor’s request.\n* Any other task assigned by the direct superior from time to time\n\n  \n**Qualifications**  \n\n* Students with dynamic experience in school/social activities will have a big advantage\n* Mandatory English language proficiency\n* Proficiency in Word, Excel, and PowerPoint\n* Strong communication and English language skills\n* Proactive and hardworking with independent work capability\n* Can-do attitude with eagerness to learn and develop\n* Availability for regular working hours: 8:00 AM – 5:00 PM\n\n  \n**Additional Information**  \n\n* Be entrusted with your own area of responsibility\n* Receive competitive internship allowances\n* Join department’s outing activities\n* Having 01 paid leave per month\n* Lunch allowance, pa",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-8F792A",
       "title": "MANAGEMENT TRAINEE - FERTILIZER BUSINESS | English or Chinese",
       "company": "Brightstar Viet Nam",
@@ -6994,7 +7130,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:21:02.743224+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7021,7 +7157,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7049,7 +7185,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -7077,7 +7213,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7133,7 +7269,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7191,7 +7327,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-16T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7295,7 +7431,35 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Đến 1 triệu VNĐ)\n\n* Hỗ trợ xây dựng **Content Calendar** và triển khai nội dung trên Facebook, Instagram, TikTok.\n* Research **trend, insight, đối thủ** và đề xuất ý tưởng content.\n* Hỗ trợ viết caption, social copy và chuẩn bị brief cho Designer/Video Editor.\n* Hỗ trợ quản lý lịch đăng tải và kiểm tra nội dung trước khi đăng.\n* Theo dõi các chỉ số cơ bản: **Reach, Engagement, Views, Followers...**\n* Hỗ trợ báo cáo và đánh giá hiệu quả nội dung.\n* Phối hợp với team **Content, Design, Media, Account** trong quá trình triển khai dự án.\n* Thực hiện các công việc Social Media khác theo hướng dẫn của team.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Có phụ cấp hỗ trợ 3 - 6 triệu (theo năng lực)\n* Được đào tạo thực tế về **Social Media & Content Marketing**.\n* Tham gia trực tiếp các dự án với nhiều thương hiệu/ngành hàng.\n* Được hướng dẫn bởi team có kinh nghiệm trong môi trường Agency.\n* Có cơ hội phát triển thành **Social Media Executive** sau kỳ Internship.\n* Hỗ trợ xác nhận thực tập và các quyền lợi khác theo chính sách công ty.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 2–4 hoặc mới tốt nghiệp các ngành **Marketing, Truyền thông, Quản trị kinh doanh...**\n* Yêu thích **Social Media, Content và Marketing**.\n* Nhạy bén với trend, mạng xã hội và hành vi người dùng.\n* Có khả năng viết và diễn đạt tốt.\n* Chủ động, ham học hỏi, có trách nhiệm và đảm bảo deadline.\n* Biết Canva/CapCut hoặc các công cụ AI là lợi thế.\n* **Chưa có kinh nghiệm vẫn có thể ứng tuyển.**\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Quảng Cáo - Sáng Tạo\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
+    },
+    {
+      "id": "VN-A085AE",
+      "title": "Accounting Intern",
+      "company": "HASKONING",
+      "tier": "MNC",
+      "category": "BIZ_ACCOUNT",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-13T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "INDEED",
+      "sourceName": "Indeed Vietnam",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=fef382cd0332a8dc",
+      "altUrl": "https://www.linkedin.com/jobs/view/4488919973",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Duration / Commitment: 6 months (verified from JD text).",
+        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
+        "**What will you do** -------------------- * Support the auditing and tax finalization period."
+      ],
+      "qualifications": [
+        "English Fluency",
+        "Stakeholder / Client Mgmt"
+      ],
+      "fullJd": "InternshipCorporateFinanceStudent\n\n* Ho Chi Minh City\n\nWe are looking for a part time Accounting Intern based in Ho Chi Minh City, Viet Nam. This person is ready to apply knowledge of financial terms and principles to an authentic real-world experience. The intern will assist with a wide range of duties, including supporting the payment activities, filing documents, preparing simple financial reports, sorting taxation supporting documents and learning about varied accounting activities. This is an exciting opportunity for any student pursuing a career in finance. The intern reports to the Resident Controller.\n\n**What will you do**\n--------------------\n\n* Support the auditing and tax finalization period.\n* Conducting clerical duties including documents filing.\n* Perform other ad-hoc tasks and reports as required by the direct supervisor.\n\n**Where you will work**\n-----------------------\n\nAt Haskoning, you will join an independent, employee-owned international consultancy that combines engineering, design, and consultancy services with software and technology. Our mission, \"Enhancing Society Together,\" drives us to create a positive impact on the world.\n\nWe offer purpose-driven and challenging work in diverse international projects, leveraging our 140+ years of expertise. With over 6,800 employees in more than 25 countries, we work together to turn challenges into opportunities and make a real impact on society. We collaborate with leading clients in markets such as infrastructure, climate resilience, renewable energy, decarbonisation of industry, and sustainable mobility.\n\n**What you bring**\n------------------\n\n* 2- 4th year students of bachelor’s degree in Accounting/ Audit/ Finance\n* Can commit to intern in 6 months and at least 3 days / week\n* Proficient in Microsoft Office\n* Basic understanding of accounting principles and Vietnamese Tax regulations\n* Attention to detail, careful, well-organized\n* Good English skills (reading and writing)\n\n**What we offer you**\n---------------------\n\n* Attractive internship allowance\n* Gaining hands-on experience in Accounting/Tax\n* An international, professional, collaborative environment\n* Opportunities to work with experts from disciplines\n\n**Are you our new colleague?**\n------------------------------\n\nThen we would like to meet you! Click on the apply button and upload your English resume. After receiving your application, we will contact you as soon as possible.\n\nThe application process then consists of two intervie",
+      "isSalesTrap": false
     },
     {
       "id": "VN-BB240D",
@@ -7306,7 +7470,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-13T00:00:00+00:00",
       "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7335,7 +7499,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-13T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7364,7 +7528,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-13T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7394,7 +7558,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-13T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7424,7 +7588,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-13T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7475,6 +7639,34 @@
       "isSalesTrap": false
     },
     {
+      "id": "VN-A78E36",
+      "title": "Volcafe Trainee - Production",
+      "company": "Volcafe",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "TP. HCM",
+      "postedAt": "2026-11-12T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490099538",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "Verified Volcafe Trainee - Production requisition at Volcafe with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
       "id": "VN-7DB1BF",
       "title": "Laboratory Intern (Sample Control/Client Services)",
       "company": "QIMA",
@@ -7512,7 +7704,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-12T00:00:00+00:00",
       "discoveredAt": "2026-11-28T17:12:39.440994+00:00",
-      "lastSeenAt": "2026-12-02T15:05:57.728731+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -7598,7 +7790,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-12T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -7643,7 +7835,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 4 triệu VNĐ)\n\n* Hỗ trợ tiếp nhận yêu cầu, chăm sóc khách hàng và theo dõi tiến độ dự án.\n* Liên hệ, phối hợp với KOL/KOC, Influencer và các đối tác.\n* Hỗ trợ chuẩn bị proposal, báo giá, hợp đồng, booking và báo cáo dự án.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Phụ cấp: 3.000.000 – 4.000.000 VNĐ/tháng.\n* Được đào tạo trong quá trình làm việc.\n* Được phát triển trong lĩnh vực Account, Marketing và quản lý dự án.\n\n**Yêu cầu bằng cấp (tối thiểu):** Không yêu cầu bằng cấp\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm cuối hoặc tốt nghiệp các ngành Marketing, Truyền thông, Quản trị kinh doanh hoặc liên quan.\n* Không yêu cầu kinh nghiệm.\n* Chủ động, cẩn thận, có kỹ năng giao tiếp và tổ chức công việc tốt.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nKhông yêu cầu bằng cấp\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-02375D",
@@ -7671,7 +7863,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 2 - 2 triệu VNĐ)\n\n* Be responsible for building and strengthening relationships with clients, as well as understanding their requirements and objectives to give meaningful recommendations.\n* Act as the main contact point between client and internal team, respond quickly to problems that arise throughout projects, and provide appropriate client consultation.\n* Support in managing the entire campaign and collaborate closely with other teams to ensure that the project achieves KPIs on schedule, within budget and with good quality.\n* Prepare daily, weekly and monthly reports to review campaign progress for the client and the internal team.\n* Assist in planning for P&L (monthly and quarterly P&L), monitor and ensure team’s delivery of the planned P&L target.\n* Support in doing paperwork, following contracts, contract terminations and payment process.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Highly motivated in the working environment.\n* Training about categories: FMCG, Ecommerce, Fintech, Classified, OTA, Beauty, Education,...\n* Training algorithm in all digital channels: Google, Facebook, Zalo, LinkedIn, TikTok, DSP,...\n* Opportunity to become an official employee.\n* Regular team bonding and company gatherings (team lunch, company dinner,...).\n* Allowance: 2 million/month.\n\n**Yêu cầu bằng cấp (tối thiểu):** Không yêu cầu bằng cấp\n\n**Yêu cầu công việc:**\n\n* No experience requirements.\n* Full-time Internship\n* A Plus to have knowledge of Marketing/Digital Marketing.\n* Excellent management skills and ability to multi-task.\n* Superior Problem-Solving and Negotiation Skills.\n* Excellent customer service abilities.\n* Good presentation skills.\n* Skills in researching, analyzing & synthesizing data.\n* Logical and critical thinking.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing\n\n  \nKhông yêu cầu bằng cấp\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-516D81",
@@ -7699,26 +7891,54 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 1 - 2 triệu VNĐ)\n\n* Nghiên cứu thị trường, khách hàng, sản phẩm/dịch vụ, xu hướng marketing, hoạt động marketing của khách hiện tại & tiềm năng; đề xuất insight/giải pháp.\n* Triển khai chiến dịch: Hỗ trợ triển khai một số dịch vụ, làm báo cáo. Hỗ trợ quản lý tiến độ công việc.\n* Hỗ trợ chung team Account: Hỗ trợ chuẩn bị proposal, slide thuyết trình, giao tiếp internal/ external (book meeting, recap).\n* Follow triển khai (KPI, Timeline, Hạng mục, Điều khoản, Thanh toán).\n* Giám sát tiến độ thanh toán/công nợ và report tới Acc.\n* ERP + Giấy Tờ.\n* Chịu trách nhiệm về tính chuẩn xác của HĐ ERP sau khi booking đã được confirm.\n* Tương tác với Account và R3.1 hoàn thành các văn bản bản mềm/cứng (HĐ, Bbnt, Báo cáo tổng kết…), hoá đơn,.. theo quy định.\n* Theo dõi tiến độ bản cứng.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Trợ cấp thực tập, hỗ trợ chi phí gửi xe, hỗ trợ dấu mộc thực tập.\n* Được tham gia học hỏi & phát triển, hướng dẫn bởi những Mentor dày dặn kinh nghiệm.\n* Làm việc trong môi trường chuyên nghiệp, uy tín, nằm trong top tập đoàn hàng đầu về Digital Marketing tại Đông Nam Á, Top 10 doanh nghiệp công nghệ 4.0 của Việt Nam, Top 500 doanh nghiệp tăng trưởng nhanh nhất Việt Nam từ 2018 – 2024.\n* Đồng nghiệp trẻ trung, năng động, giàu kinh nghiệm, máu lửa công việc & nhiệt huyết.\n* Được đào tạo/ tham gia đào tạo thường xuyên và trau dồi kỹ năng tương tác, quản lý công việc trong môi trường công sở để có thể đáp ứng kinh nghiệm chuyên môn kịp thời, nắm bắt xu thế thị trường.\n* Career Path minh bạch, nhiều cơ hội thăng tiến, phát triển kỹ năng chuyên sâu trong công việc.\n* Môi trường làm việc Open, không gian mở, nhiều góc làm việc cũng như họp nhóm.\n* Có cơ hội trở thành nhân viên chính thức sau quá trình thực tập nếu năng lực phù hợp.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 3–4 hoặc mới tốt nghiệp chuyên ngành Marketing, Kinh doanh hoặc tương đương.\n* Có kỹ năng nghiên cứu, làm slide, trình bày, tổng hợp.\n* Hiểu biết cơ bản về digital marketing/ads là lợi thế.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing\n\n  \nĐại Học\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
-      "id": "VN-66BB60",
+      "id": "VN-9359E6",
       "title": "Nestlé Vietnam Management Trainee",
       "company": "Nestlé",
       "tier": "MNC",
       "category": "CORP_FIN",
       "location": "TP. HCM",
       "postedAt": "2026-11-11T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489000285",
-      "altUrl": "https://www.linkedin.com/jobs/view/4489937684",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4489937684",
+      "altUrl": "https://www.linkedin.com/jobs/view/4489000285",
       "altSource": "LinkedIn Vietnam",
       "aiSummary": [
         "Verified Nestlé Vietnam Management Trainee requisition at Nestlé with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-1118D8",
+      "title": "Young Talent Trainee - Connectivity & Products",
+      "company": "SGS",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-11T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487894896",
+      "altUrl": null,
+      "altSource": null,
+      "aiSummary": [
+        "Verified Young Talent Trainee - Connectivity & Products requisition at SGS with 0% B2C/brokerage sales quota.",
         "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
       ],
       "qualifications": [
@@ -7794,7 +8014,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-11T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7851,7 +8071,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-11T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7881,7 +8101,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-11T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -7954,7 +8174,7 @@
       ],
       "fullJd": "**We are looking for a highly organized and detail-oriented Account Intern to support our client projects, timelines, and relationships in a fast-paced digital environment.**\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n  \n\n**What You Will Do**\n--------------------\n\n* Assist the account team in smooth and on-time project development and execution.\n* Support in writing client briefs, proposal development, and work with internal teams to produce the best outputs.\n* Support the account team to create and manage project scope and timelines, implementing any necessary processes and procedures.\n* Meet and communicate consistently with internal and external teams to manage timelines, assets, progress, and client deliverables.\n* Responsible for building & maintaining relationships with third-party suppliers to make sure input products meet desired quality & are delivered within deadlines.\n* Work with other internal departments such as social media/production department/media, to streamline processes and improve efficiency.\n\n**Who Are You**\n---------------\n\n* Fresh graduates or students in final year.\n* Good command of English and Vietnamese.\n* Digitally-savvy with a good understanding of digital marketing.\n* Ability to multi-task in a fast-paced environment.\n* Result-oriented mind with a passion for work.\n* Detail-oriented, well-organized, and with a good sense of responsibility.\n* Be able to work full-time and commit for at least 3 months.\n\n**Why You'll Love It**\n----------------------\n\n* Allowance: 5,000,000 VND/month\n* Good chance to explore new trends in the digital market\n* Opportunity to learn and work with the most advanced advertising technology platforms\n* Chance to convert to a full-time position\n* Work in a professional, active, international and dynamic environment",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-B842EE",
@@ -8049,7 +8269,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-10T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8078,7 +8298,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-10T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -8106,7 +8326,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-10T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8136,7 +8356,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-10T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8166,7 +8386,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-10T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8213,23 +8433,51 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
-      "id": "VN-B6DD54",
-      "title": "Thực Tập Sinh Data & Analytics Office làm việc tại Đồng Nai",
+      "id": "VN-07C273",
+      "title": "Young Talent Trainee – Health & Nutrition",
+      "company": "SGS",
+      "tier": "MNC",
+      "category": "CORP_FIN",
+      "location": "Vietnam",
+      "postedAt": "2026-11-09T00:00:00+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
+      "minutesAgo": 1,
+      "sourceType": "LINKEDIN",
+      "sourceName": "LinkedIn Vietnam",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487126410",
+      "altUrl": "https://www.linkedin.com/jobs/view/4487128234",
+      "altSource": "LinkedIn Vietnam",
+      "aiSummary": [
+        "Verified Young Talent Trainee – Health & Nutrition requisition at SGS with 0% B2C/brokerage sales quota.",
+        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
+      ],
+      "qualifications": [
+        "Analytical Thinking",
+        "MS Office / Excel",
+        "Business Communication"
+      ],
+      "fullJd": "nan",
+      "isSalesTrap": false
+    },
+    {
+      "id": "VN-876ADD",
+      "title": "Thực Tập Sinh Data & Analytics Office làm việc tại Đồng Tháp",
       "company": "Công Ty TNHH Au- Avago",
       "tier": "MNC",
       "category": "CORP_FIN",
       "location": "Vietnam",
       "postedAt": "2026-11-09T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T18:02:19.427535+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "discoveredAt": "2026-12-05T00:55:15.116825+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=f387ecead9085685",
-      "altUrl": "https://vn.indeed.com/viewjob?jk=81092e3aff4736dd",
+      "applyUrl": "https://vn.indeed.com/viewjob?jk=81092e3aff4736dd",
+      "altUrl": "https://vn.indeed.com/viewjob?jk=f387ecead9085685",
       "altSource": "Indeed Vietnam",
       "aiSummary": [
         "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
@@ -8242,34 +8490,6 @@
         "Business Communication"
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\n* Thu thập và phân tích dữ liệu để xác định xu hướng của khách hàng và nghiên cứu thị trường, đối thủ cạnh tranh trong các lĩnh vực như financial services, real estate services,...\n* Thực hiện phân tích dữ liệu từ các nguồn khác nhau để trích xuất thông tin quan trọng. Sử dụng các công cụ phân tích dữ liệu để đưa ra các hiểu biết quan trọng.\n* Đảm bảo rằng thông tin được trình bày một cách dễ hiểu và hữu ích cho quyết định kinh doanh.\n* Đóng góp vào quá trình tư duy chiến lược bằng cách cung cấp thông tin và phân tích dữ liệu hỗ trợ cho việc ra quyết định.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Hỗ trợ dấu mộc xác nhận thực tập, báo cáo thực tập, bài luận văn, chuyên đề, đồ án tốt nghiệp.\n* Cấp giấy chứng nhận, chứng chỉ thực tập khi hoàn thành chương trình.\n* Có nhân viên công ty hướng dẫn training trực tiếp truyền đạt kinh nghiệm khi làm việc thực tiễn, được áp dụng kiến thức học tại trường vào các dự án thực tế của công ty.\n* Nâng cao hồ sơ profile công việc, khi hoàn thành thực tập sẽ được công ty hỗ trợ làm người references cho TTS sau khi đi tìm việc ở các công ty khác. Làm việc được trải nghiệm trực tiếp với các lãnh đạo cấp cao của các công ty hàng tỷ đô la trên toàn cầu\n* Thời gian làm việc linh động, không gò bó, không ép buộc, không deadline, nghỉ lễ, tết đầy đủ theo quy định nhà nước và luật lao động.\n* Hiện chưa có chính sách hỗ trợ phụ cấp thực tập\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm 2 trở lên đến cử nhân tốt nghiệp đại học hoặc cao đẳng chuyên ngành liên quan đến dữ liệu, thống kê, kinh tế, hoặc các chuyên ngành tương tự.\n* Khả năng làm việc với thái độ tích cực và chủ động.\n* Khả năng phân tích và giải quyết vấn đề dựa vào dữ liệu, tư duy phản biện và bao quát vấn đề.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Dữ Liệu - AI - Học Máy\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-61859D",
-      "title": "Young Talent Trainee – Health & Nutrition",
-      "company": "SGS",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-09T00:00:00+00:00",
-      "discoveredAt": "2026-12-02T15:05:57.728731+00:00",
-      "lastSeenAt": "2026-12-02T15:05:57.728731+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487128234",
-      "altUrl": "https://www.linkedin.com/jobs/view/4487126410",
-      "altSource": "LinkedIn Vietnam",
-      "aiSummary": [
-        "Verified Young Talent Trainee – Health & Nutrition requisition at SGS with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
       "isSalesTrap": false
     },
     {
@@ -8365,7 +8585,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-09T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8394,7 +8614,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-09T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8423,7 +8643,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-09T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8452,7 +8672,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-09T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8497,7 +8717,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 6 - 8 triệu VNĐ)**ABOUT MISEN:**  \n**Misen** is a fast-growing cross-border e-commerce company founded in 2021.  \nWe design, build, and scale direct-to-consumer brands across high-growth global markets.  \nGuided by our **Build - Measure - Learn** culture, every teammate experiments fast, learns faster, and helps drive triple-digit annual growth.  \n-  \n**ABOUT THE ROLE:**  \nWe’re looking for a **Growth Marketing Intern (Creative & Product Research)** who’s curious, analytical, and passionate about global e-commerce.  \nYou’ll help the marketing and creative teams discover new product trends, analyze top-performing ads, and generate insights that drive our next \"winning products\" and ad campaigns on **Meta, Google** and **TikTok**.  \nThis is a hands-on internship designed for fast learners who want to understand how creativity, data, and marketing psychology come together to scale real e-commerce brands worldwide.  \n**What you’ll do:**\n\n* Research **trending products** and customer insights across global markets.\n* Analyze **top-performing ads** to identify key creative hooks and patterns.\n* Support the team in creating ad briefs and **product validation reports**.\n* Track campaign results and summarize **creative learnings** for future testing.\n* Collaborate with the **creative, media, and product** teams to spot new opportunities.\n* Keep up-to-date with **digital trends, viral content, and e-commerce innovation**.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Monthly allowance: 6 - 8M VND, depending on skills and contribution.\n* 1:1 mentorship from Senior Growth Marketer.\n* Hands-on experience with real ad campaigns and product research tools.\n* Opportunity to work on global markets and e-commerce brands.\n* Clear conversion path to Full-time Junior Growth Executive after internship.\n* Access to company’s Learning & Development sessions and creative workshops.\n* Modern, professional workplace with a young, dynamic team and engaging team activities.\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* **Final-year student** or **recent graduate,** preferably majoring in Marketing, Digital Marketing, E-commerce, or International Business.\n* Strong analytical mindset and curiosity about **consumer behavior**.\n* Good **English reading & writing** skills for research and documentation.\n* Passion for **social media platforms** (Meta, Google, TikTok) and online sh",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-8CB36D",
@@ -8525,7 +8745,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 2 - 2 triệu VNĐ)\n\n* Tham gia hỗ trợ tổ chức và vận hành Livestream.\n* Hỗ trợ xây dựng và vận hành gian hàng TikTok Shop của các đối tác công ty.\n* Tìm kiếm và trao đổi với các Nhãn hàng và Creators, triển khai các chiến dịch tiếp thị liên kết trên TikTok Shop.\n* Thu thập và tổng hợp dữ liệu liên quan đến TikTok Shop: creator, sản phẩm, nhãn hàng,...\n* Theo dõi và cập nhật xu hướng TikTok và TikTok Shop, đóng góp ý kiến, đề xuất các chiến lược tiếp thị mới.\n* Được đào tạo các kiến thức, quy định về TikTok và TikTok Shop để tư vấn cho Nhãn hàng và Creator hoạt động hiệu quả trên TikTok và TikTok Shop.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian, Bán thời gian\n\n**Quyền lợi được hưởng:**\n\n* Có trợ cấp thực tập: 2.000.000 đồng/\n* Cơ hội phát triển nghề nghiệp và đào tạo chuyên sâu, được tiếp cận nhiều nhãn hàng và nhà sáng tạo nội dung trên TikTok.\n* Được đào tạo nâng cao kỹ năng về quảng cáo và thương mại điện tử.\n* Hỗ trợ công cụ, tài nguyên để triển khai chiến dịch hiệu quả.\n* Môi trường làm việc năng động, sáng tạo và chuyên nghiệp.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Tham gia hỗ trợ tổ chức và vận hành Livestream.\n* Hỗ trợ xây dựng và vận hành gian hàng TikTok Shop của các đối tác công ty.\n* Tìm kiếm và trao đổi với các Nhãn hàng và Creators, triển khai các chiến dịch tiếp thị liên kết trên TikTok Shop.\n* Thu thập và tổng hợp dữ liệu liên quan đến TikTok Shop: creator, sản phẩm, nhãn hàng,...\n* Theo dõi và cập nhật xu hướng TikTok và TikTok Shop, đóng góp ý kiến, đề xuất các chiến lược tiếp thị mới.\n* Được đào tạo các kiến thức, quy định về TikTok và TikTok Shop để tư vấn cho Nhãn hàng và Creator hoạt động hiệu quả trên TikTok và TikTok Shop.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Digital Marketing,Sáng Tạo Nội Dung\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-28D3E9",
@@ -8553,37 +8773,7 @@
       ],
       "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 3 triệu VNĐ)\n\n* Research, identify, and reach out to TikTok KOLs/KOCs in the Vietnamese market.\n* Build and maintain influencer databases based on campaign and brand requirements.\n* Coordinate influencer collaborations, including communication, product sample delivery, content schedules, and campaign execution.\n* Review campaign briefs and influencer video content, providing feedback and revision requests when necessary.\n* Monitor content publishing schedules and maintain strong relationships with KOLs/KOCs.\n* Stay up to date with TikTok trends, viral content, and competitor activities.\n* Prepare daily reports on influencer performance and campaign progress.\n* Assist in managing social media comments and responding to user inquiries.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Performance bonuses for successful collaborations with influencers whose content achieves viral results.\n* Opportunity to participate in international marketing projects for leading Chinese beauty brands.\n* Professional training in TikTok Influencer Marketing and creator management.\n* Opportunity to become a full-time employee based on performance.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Able to communicate in **English or Chinese** for work-related tasks.\n* Active TikTok user with a strong interest in beauty and skincare content.\n* Basic understanding of Influencer Marketing is an advantage.\n* Strong communication, organizational, and interpersonal skills.\n* Detail-oriented, responsible, and able to work in a fast-paced environment.\n* Proficient in Google Sheets, Microsoft Excel, and other basic office applications.\n* Previous experience in TikTok Business Development, MCN operations, or KOL/KOC collaboration is a plus.\n* **Education Requirements:**\n  + Current university student or recent graduate.\n  + Preferred majors include Marketing, International Business, Communications, E-commerce, Chinese Language, or English Language.\n  + Candidates from leading universities in Vietnam are preferred.\n* **Preferred Qualifications:**\n  + Knowledge of the Vietnamese beauty and skincare market.\n  + Existing network of TikTok KOLs/KOCs.\n  + Experience operating a personal TikTok or Instagram account, or working as a content creator.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Hành Chính Tổng Hợp\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00"
-    },
-    {
-      "id": "VN-E6ADE5",
-      "title": "[Hanoi] Quality Management (Fresh Graduates | Fresh Speed Up 2026)",
-      "company": "BBraun Vietnam",
-      "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-07T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-11-28T15:59:34.277336+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=ef42094cd9e3ba6a",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "* Support to complete Complaint Reports: Weekly Report, MQR report, Quaterly Report * Documentation: Create/revise SOPs, IMS & Bdocs training, GDP training (fresh, re-fresh).",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "English Fluency",
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "Company: B.Braun Vietnam Co. Ltd.\n\nJob Posting Location: Hanoi City, Hà Nội, thủ đô, Vietnam\n\nFunctional Area: Quality\n\nWorking Model: Onsite\n\nRequisition ID: 14782\n\n*“It’s for whom sufficiently Self-motivated, Proactive and Determined candidates to start by own direction on career to pursue further learning and challenges in order to Be Greater at B. Braun Vietnam”*\n\n*B. Braun Vietnam (BBVN) Fresh Speed Up Winter 2026 is a professional training and on-the-job development program for final year student or fresh graduates with less than 1 year of working experience. This program develops young and willing-to-learn talents into the next generation of BBVN employees.*\n\n*Successful candidates will join a development stint with professional career and coaching plan within chosen department. There will be an assessment with department heads and HR to assess the performance and confirm you to become permanent employee of BBVN.\"*\n\n  \n\n**A/ JOB FUNCTIONS**\n\n**1. Documentation System Control**\n\n* Manage B.DoCS/IMS system: raise & fix system errors during working with BMI IT\n* Ensure document review/revision is implemented: Remind tasks of Periodic Document Review (Quaterly) & Divisonal Document Review (Monthly)\n* External Document Control: order external documents from library, identify, distribute, recall\n\n**2. Complaint Management Control**\n\n* Complaint of Exported products Coordinator: receive, update, follow tasks of each complaints in SAP; remind to ensure investigation completion in time frame\n* Complaint of Imported products Coordinator: handle, communicate, work as a contact point between the manufacturer and Sale Team\n\n**3. Others tasks: B.DoCS/IMS, GDP**\n\n* Documentation Report: Document Master List, Task List Report (Periodic document review, Divisional Document change).\n* Support to complete Complaint Reports: Weekly Report, MQR report, Quaterly Report\n* Documentation: Create/revise SOPs, IMS & Bdocs training, GDP training (fresh, re-fresh).\n* Complaint: Create/revise SOPs, training procedures for new comers/new accounts.\n* GDP walkabout\n* Registration documentation if any\n  \n\n**B/ WHAT IS WAITING FOR YOU?**\n\n* Formal training roadmap with opportunities to participate in real projects\n* Diversity in multinational working environment\n* European professional working style\n* Competitive salary, attractive health care package\n* Lunch & bus provided by company\n* Business and production activities in the health and healthcare industry - one of the sustainable ",
-      "isSalesTrap": false
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     },
     {
       "id": "VN-20E4BB",
@@ -8624,7 +8814,7 @@
       "location": "TP. HCM",
       "postedAt": "2026-11-06T00:00:00+00:00",
       "discoveredAt": "2026-11-28T17:12:39.440994+00:00",
-      "lastSeenAt": "2026-12-02T15:05:57.728731+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -8652,7 +8842,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-06T00:00:00+00:00",
       "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8731,36 +8921,6 @@
       "isSalesTrap": false
     },
     {
-      "id": "VN-314BD0",
-      "title": "Finance Intern",
-      "company": "Siemens",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-05T00:00:00+00:00",
-      "discoveredAt": "2026-12-04T09:14:20.229834+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=f699ab68d13a472b",
-      "altUrl": "https://www.linkedin.com/jobs/view/4486790165",
-      "altSource": "LinkedIn Vietnam",
-      "aiSummary": [
-        "**You’ll create impact by:** **Finance & Data Analytics** * Support Finance activities such as data collection, consolidation, validation, and reporting.",
-        "* Assist in analyzing financial and operational data to identify trends, exceptions, and improvement opportunities.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "PowerBI / Tableau",
-        "English Fluency",
-        "SAP / ERP"
-      ],
-      "fullJd": "We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.\n\n**You’ll create impact by:**\n\n**Finance & Data Analytics**\n\n* Support Finance activities such as data collection, consolidation, validation, and reporting.\n* Assist in analyzing financial and operational data to identify trends, exceptions, and improvement opportunities.\n* Develop and maintain Excel-based reports, dashboards, and analytical models.\n* Support forecasting, revenue analysis, order tracking, and other Finance projects when required.\n* Help improve data quality and standardize existing reporting processes.\n\n**AI, Automation & Digitalization**\n\n* Support the identification of repetitive Finance processes that can be automated or digitalized.\n* Develop simple automation solutions using tools such as Power Automate, Power Query, Power Apps, and Excel.\n* Support the development and testing of AI and Microsoft Copilot use cases for Finance.\n* Experiment with AI for tasks such as document processing, data extraction, information search, analysis, and report preparation.\n* Help document AI/automation solutions and create simple user guides or training materials.\n* Support internal AI and digitalization activities, workshops, demos, and knowledge-sharing sessions.\n\n**Your defining qualities:**\n\n* Currently pursuing a Bachelor’s or Master’s degree in Finance, Accounting, Data Science, Business Analytics, Computer Science, Information Systems, or a related field.\n* Preferably in the last semester\n* Has interest in combining Finance, Data Analytics, Artificial Intelligence, and Process Automation\n* Good communication skills, English would be an advantage\n* Willing to do the full time internship\n* Willing to collaborate and have good interpersonal skills.\n\n**In return, we offer you:**\n\n* Attractive pocket money\n* Values-driven work culture with inclusive workplace policies and practices that prioritize diversity and inclusion\n* Endless possibilities and opportunities for progression and learning\n\n**Recruitment Process:**\n\n* CV Screening\n* A session with our recruiter to understand your motivation & your past experiences\n* 1-3 Business Interviews\n* Offer Stage\n\n**Transform The Everyday with Us!**\n\nWe value your unique id",
-      "isSalesTrap": false
-    },
-    {
       "id": "VN-EC1D55",
       "title": "Thực tập sinh Kế toán",
       "company": "AP Saigon Petro JSC",
@@ -8769,7 +8929,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-05T00:00:00+00:00",
       "discoveredAt": "2026-11-30T12:00:02.508816+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "LINKEDIN",
       "sourceName": "LinkedIn Vietnam",
@@ -8797,7 +8957,7 @@
       "location": "Hà Nội",
       "postedAt": "2026-11-05T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8827,7 +8987,7 @@
       "location": "Vietnam",
       "postedAt": "2026-11-05T00:00:00+00:00",
       "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T18:02:19.427535+00:00",
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00",
       "minutesAgo": 1,
       "sourceType": "INDEED",
       "sourceName": "Indeed Vietnam",
@@ -8872,404 +9032,7 @@
       ],
       "fullJd": "nan",
       "isSalesTrap": false,
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00"
-    },
-    {
-      "id": "VN-7816F0",
-      "title": "Tax Intern (VN26033)",
-      "company": "Acclime",
-      "tier": "MNC",
-      "category": "AUDIT",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:21:02.743224+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "LINKEDIN",
-      "sourceName": "LinkedIn Vietnam",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486375285",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Verified Tax Intern (VN26033) requisition at Acclime with 0% B2C/brokerage sales quota.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "nan",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-12B65A",
-      "title": "Purchasing Intern",
-      "company": "concung.com",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=7d828abf198d26f9",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "- Sinh viên năm 3,4 các ngành: Logistic và Quản lý chuỗi cung ứng, hoặc các ngành học khác liên quan.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Analytical Thinking",
-        "MS Office / Excel",
-        "Business Communication"
-      ],
-      "fullJd": "Giới thiệu\n\n*Con Cưng là hệ thống chuỗi siêu thị bán lẻ đa kênh lớn nhất dành cho Mẹ bầu và em bé với 600 siêu thị trên toàn Việt Nam vào năm 2021 và dự kiến sẽ đạt 1000 siêu thị cùng doanh thu 1 tỷ đô-la vào năm 2023. Tốc độ tăng trưởng doanh thu hàng năm của Con Cưng luôn đạt trên mức 70%.*\n\n*Với tầm nhìn mang lại những sản phẩm tốt nhất cho trẻ em Việt Nam, Con Cưng luôn đẩy mạnh đầu tư vào nghiên cứu và phát triển sản phẩm để thiết kế và cung cấp các mặt hàng phù hợp với giá cả và nhu cầu chất lượng của thị trường trong nước. Bên cạnh đó, lĩnh vực công nghệ cũng không ngừng được tập trung cải tiến để nâng cao hiệu quả quản lý mạng lưới và thúc đẩy tăng trưởng Thương mại điện tử nhờ vào đội ngũ nhân sự có chuyên môn, nghiên cứu và phát triển các tính năng công nghệ tự động, tân tiến.*\n\n*Con Cưng luôn chào đón những tài năng trẻ, thông minh, nhiệt huyết trở thành một Chiến Binh Hồng và đồng hành cùng xây dựng sự nghiệp của chính các bạn tại đại gia đình Con Cưng.*\n\nBạn sẽ làm gì?\n\n* Khai báo thông tin sản phẩm, Nhà cung cấp (NCC) và các điều kiện đặt hàng với NCC\n\n* Xử lý chứng từ mua hàng\n\n* Thực hiện báo cáo phân loại NCC, sản phẩm\n\n* Tổng hợp thông tin sản phẩm, cập nhật web bán hàng\n\n  \n  \n\nBạn cần có gì?\n\n- Sinh viên năm 3,4 các ngành: Logistic và Quản lý chuỗi cung ứng, hoặc các ngành học khác liên quan.\n\n- Thành thạo tin học văn phòng (Microsoft Office)\n\n- Có khả năng sắp xếp công việc hợp lý\n\n- Tinh thần làm việc với trách nhiệm cao và luôn chủ động trong công việc\n\n- Cẩn thận, tỉ mỉ, chịu được áp lực công việc cao\n\nQuyền lợi của bạn?\n\n- Cơ hội được đào tạo, trải nghiệm và phát triển trong lĩnh vực Logistic\n\n- Cơ hội được trở thành Nhân viên chính thức của Concung.com sau quá trình thực tập\n\n- Hỗ trợ trong quá trình thực tập: 3.000.000 – 4.000.000đ/tháng\n\n- Được tham gia hầu hết các hoạt động của công ty\n\nTìm hiểu thêm về Concung.com\n\n* Thời gian làm việc: Hành chính 8:30 – 17:30 thứ Hai – Sáu\n\n* Địa điểm làm việc: Con Cưng Super Center 09 Nguyễn Trãi, P. Bến Thành, Quận 1, TP. Hồ Chí Minh",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-DE578C",
-      "title": "[Young Talent Trainee] Connectivity & Products",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=d46d0fe79ebcabea",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nAs a Young Talent, you will embark on a structured three-year development journey built around the Learn – Perform – Lead framework. During the Learn Phase, you will develop a solid understanding of SGS's business, operations, culture, and technical foundations. In the Perform Phase, you will take on increasing responsibilities, contribute to business projects, and demonstrate your impact. In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nThe recruitment process will begin in November 2026, including CV screening, interviews, and a presentation assessment. Successful candidates will receive an offer and join the program in December 2026, where they will start their professional journey with SGS through structured learning, mentorship, and on-the-job development.\n\nYour responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyse data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the programme.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalisation initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the programme.\n\n**Chức vụ:** Thực ",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-9359CC",
-      "title": "[Young Talent Trainee] Connectivity & Products làm việc tại Hồ Chí Minh",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=d37a1161264fbf55",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nAs a Young Talent, you will embark on a structured three-year development journey built around the Learn – Perform – Lead framework. During the Learn Phase, you will develop a solid understanding of SGS's business, operations, culture, and technical foundations. In the Perform Phase, you will take on increasing responsibilities, contribute to business projects, and demonstrate your impact. In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nThe recruitment process will begin in November 2026, including CV screening, interviews, and a presentation assessment. Successful candidates will receive an offer and join the program in December 2026, where they will start their professional journey with SGS through structured learning, mentorship, and on-the-job development.\n\nYour responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyse data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the programme.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalisation initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the programme.\n\n**Chức vụ:** Thực ",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-170751",
-      "title": "[Young Talent Trainee] Agriculture",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=258dd59b83ac024e",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nAs a Young Talent, you will embark on a structured three-year development journey built around the Learn – Perform – Lead framework. During the Learn Phase, you will develop a solid understanding of SGS's business, operations, culture, and technical foundations. In the Perform Phase, you will take on increasing responsibilities, contribute to business projects, and demonstrate your impact. In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nThe recruitment process will begin in November 2026, including CV screening, interviews, and a presentation assessment. Successful candidates will receive an offer and join the program in December 2026, where they will start their professional journey with SGS through structured learning, mentorship, and on-the-job development.\n\nYour responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyse data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the programme.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalisation initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the programme.\n\n**Chức vụ:** Thực ",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-F246EB",
-      "title": "[Young Talent Trainee] Health & Nutrition làm việc tại Hồ Chí Minh",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=995c4478c9b4bd72",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "* **Lead Phase:** Strengthen leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "English Fluency",
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen their technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nThe program is structured into three development phases:\n\n* **Learn Phase:** Develop a solid understanding of SGS's business, operations, culture, and technical foundations.\n* **Perform Phase:** Take on increasing responsibilities, contribute to business projects, and demonstrate business impact.\n* **Lead Phase:** Strengthen leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nAs a Young Talent Trainee, your responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyze data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the program.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalization initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the program\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Structured three-year career development pathway following the Learn – Perform – Lead framework.\n* Technical training from industry experts.\n* Exposure to SGS operations, quality systems, and business processes.\n* Opportunities to lead projects and demonstrate business impact.\n* Leadership development focused on self-management, com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-C1BB41",
-      "title": "[Young Talent Trainee] Health & Nutrition",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-01T01:41:49.591547+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=cb96ba0fcd29587c",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "* **Lead Phase:** Strengthen leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "English Fluency",
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen their technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nThe program is structured into three development phases:\n\n* **Learn Phase:** Develop a solid understanding of SGS's business, operations, culture, and technical foundations.\n* **Perform Phase:** Take on increasing responsibilities, contribute to business projects, and demonstrate business impact.\n* **Lead Phase:** Strengthen leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nAs a Young Talent Trainee, your responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyze data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the program.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalization initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the program\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Structured three-year career development pathway following the Learn – Perform – Lead framework.\n* Technical training from industry experts.\n* Exposure to SGS operations, quality systems, and business processes.\n* Opportunities to lead projects and demonstrate business impact.\n* Leadership development focused on self-management, com",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-49C7C9",
-      "title": "[Young Talent Trainee] Minerals & Oil Gas Chemicals",
-      "company": "CÔNG TY SGS VIỆT NAM TRÁCH NHIỆM HỮU HẠN",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-01T01:41:49.591547+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=a2709c45f189d47d",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.",
-        "* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives."
-      ],
-      "qualifications": [
-        "SAP / ERP",
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: Thỏa thuận)\n\nSGS Young Talent Program is a structured three-year development journey designed to build a sustainable pipeline of future frontline leaders. Through the Learn – Perform – Lead framework, participants will strengthen technical expertise, develop business acumen, and gradually build leadership capabilities to become future Supervisors and Team Leaders within SGS.\n\nAs a Young Talent, you will embark on a structured three-year development journey built around the Learn – Perform – Lead framework. During the Learn Phase, you will develop a solid understanding of SGS's business, operations, culture, and technical foundations. In the Perform Phase, you will take on increasing responsibilities, contribute to business projects, and demonstrate your impact. In the Lead Phase, you will strengthen your leadership capabilities, take ownership of team outcomes, and prepare for future supervisory or managerial roles.\n\nThe recruitment process will begin in November 2026, including CV screening, interviews, and a presentation assessment. Successful candidates will receive an offer and join the program in December 2026, where they will start their professional journey with SGS through structured learning, mentorship, and on-the-job development.\n\nYour responsibilities may include:\n\n* Complete assigned learning and development activities while building knowledge of SGS operations, services, systems, and processes.\n* Support assigned functions in daily operational activities and contribute to project implementation and process improvement initiatives.\n* Analyse data and prepare reports, presentations, and other required documentation.\n* Participate in cross-functional exposure and job rotations as determined by the programme.\n* Collaborate with different teams to develop an understanding of business operations and customer requirements.\n* Contribute ideas and recommendations to improve productivity, quality, and customer satisfaction.\n* Participate in individual and group projects, including research, data collection, analysis, and presentation of project outcomes.\n* Support innovation and digitalisation initiatives across assigned projects and functions.\n* Meet established performance objectives and development milestones while complying with SGS policies, Quality, Health & Safety, and Compliance requirements.\n* Demonstrate professionalism, accountability, collaboration, and teamwork throughout the programme.\n\n**Chức vụ:** Thực ",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-0B6B57",
-      "title": "Thực tập sinh Warehouse Inventory (full-time/part-time)",
-      "company": "Công Ty TNHH Ashton Furniture Consolidation",
-      "tier": "MNC",
-      "category": "CORP_FIN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T16:15:37.257948+00:00",
-      "lastSeenAt": "2026-12-01T18:06:28.644564+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=69bf31439c63a5f1",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Experience Level: Early-career / Junior professional track (1–2+ yrs).",
-        "Hỗ trợ cập nhật giao dịch trên hệ thống, kiểm kê, đối chiếu số liệu và lập báo cáo; đồng thời phối hợp với các bộ phận kho để đảm bảo hoạt động vận hành diễn ra thuận lợi.",
-        "* Hỗ trợ theo dõi biến động tồn kho và kiểm tra các trường hợp chênh lệch số liệu."
-      ],
-      "qualifications": [
-        "English Fluency",
-        "SAP / ERP"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 4 - 4 triệu VNĐ)JOB SUMMARY MÔ TẢ CÔNG VIỆC Hỗ trợ đội ngũ Inventory trong các hoạt động kiểm soát tồn kho hằng ngày nhằm đảm bảo tính chính xác của hàng tồn kho, tính toàn vẹn của dữ liệu và tuân thủ các quy trình quản lý tồn kho. Hỗ trợ cập nhật giao dịch trên hệ thống, kiểm kê, đối chiếu số liệu và lập báo cáo; đồng thời phối hợp với các bộ phận kho để đảm bảo hoạt động vận hành diễn ra thuận lợi. SCOPE OF RESPONSIBILITY PHẠM VI CÔNG VIỆC\n\n* Hỗ trợ các hoạt động kiểm soát tồn kho hằng ngày và các công việc hành chính liên quan\n* Hỗ trợ duy trì tính chính xác của hàng tồn kho và dữ liệu trên hệ thống.\n* Hỗ trợ theo dõi biến động tồn kho và kiểm tra các trường hợp chênh lệch số liệu.\n* Hỗ trợ lập báo cáo tồn kho và quản lý hồ sơ, chứng từ liên quan.\n\nESSENTIAL DUTIES & RESPONSIBILITIES NHIỆM VỤ VÀ TRÁCH NHIỆM CHÍNH\n\n* Hỗ trợ cập nhật và duy trì dữ liệu tồn kho trên hệ thống ERP/WMS nhằm đảm bảo thông tin được ghi nhận chính xác.\n* Hỗ trợ theo dõi tình hình biến động tồn kho và các giao dịch kho hằng ngày.\n* Hỗ trợ thực hiện kiểm kê định kỳ, kiểm kê thực tế và đối chiếu số liệu tồn kho.\n* Thu thập và kiểm tra dữ liệu tồn kho, phát hiện các trường hợp chênh lệch và báo cáo cho người phụ trách để tiếp tục xác minh.\n* Hỗ trợ theo dõi tình trạng hàng tồn kho lâu ngày, hàng luân chuyển chậm và hàng lỗi thời.\n* Hỗ trợ lập và cập nhật báo cáo tồn kho, hồ sơ dữ liệu và các tài liệu liên quan theo phân công.\n* Phối hợp với Giám sát Kho, nhân viên Desk Clerk, bộ phận Hải quan và Tài chính – Kế toán để hỗ trợ các hoạt động liên quan đến tồn kho.\n* Thực hiện các công việc khác liên quan đến Inventory theo sự phân công của người phụ trách.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian, Bán thời gian\n\n**Quyền lợi được hưởng:**\n\n* Hỗ trợ chi phí thực tập 4.000.000 VNĐ/tháng.\n* Được hướng dẫn và tiếp cận quy trình vận hành kho thực tế.\n* Hỗ trợ sắp xếp thời gian linh hoạt theo lịch học.\n* Cơ hội được đánh giá năng lực và cân nhắc trở thành nhân viên chính thức.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sinh viên đang theo học Cao đẳng/Đại học chuyên ngành Logistics, Quản lý Chuỗi cung ứng, Kế toán, Quản trị Kinh doanh hoặc các ngành liên quan.\n* Không yêu cầu kinh nghiệm làm việc. Có kinh nghiệm trong lĩnh vực kiểm soát tồn kho hoặc vận hành kho là một lợi thế.\n* Cẩn thận, chú trọng tính chính xác và có tinh thần ham học hỏi.\n* Có khả năng phân tích, sắp xếp công việc và phối hợp tốt.\n* Ư",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-AC195B",
-      "title": "Finance Operations & Automation Intern Program",
-      "company": "CarePlus International Clinics",
-      "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=39afc2d222c3cdd6",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Duration / Commitment: 12 months (verified from JD text).",
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "* **Reporting and data** + Support the monthly reporting pack: P&L by clinic, balance sheet, cash flow and supplier purchasing reports."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "PowerBI / Tableau",
-        "English Fluency",
-        "SAP / ERP"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 5 - 8 triệu VNĐ)\n\n* ***About the role***\n  + You will help turn how Finance works into systems. You will map finance workflows end to end, build the automations and AI agents that run them, and keep an accountant or the Finance Director in control of every number that matters.\n  + Your work covers four areas: payments, tax, monthly reporting and bookkeeping, and sales contracts and invoicing. It connects the clinics, procurement, HR and Finance. This role suits someone who would rather fix a process once than redo it by hand every month.\n* ***What you will do***\n* **Finance workflow**\n  + Map how payments, tax filings, month-end close and sales invoicing actually run today, with the accountants and clinic staff who run them. Find where time, money and data leak.\n  + Turn each fix into a template, checklist, field rule or approval step that people actually use.\n  + Keep the core trackers current: payment schedule, sales contract register, invoicing and collection tracker, tax calendar.\n* **Reporting and data**\n  + Support the monthly reporting pack: P&L by clinic, balance sheet, cash flow and supplier purchasing reports.\n  + Consolidate bank statements across all accounts each month and match them to the books.\n  + Reconcile figures across clinics and entities, and trace every difference back to its source document.\n  + Keep audit and tax supporting files organized, consistently named and easy to retrieve.\n* **Automation and AI, with a human in control**\n  + Build and run automations and AI agents (Claude, Excel Power Query, Power Automate, Python) for recurring work such as bank statement mapping, reconciliations and report refresh.\n  + Ship each one with a named reviewer, a written acceptance rule (for example, totals tie to the ledger to the last dong) and a test log. Test it on past months before go-live.\n  + Log every correction and feed it back into the rules and the team playbook.\n* **Controls and the people we serve**\n  + Trace each workflow to where others feel it: suppliers paid on time, corporate clients invoiced correctly, clinics getting the numbers they need.\n  + Track a few measures (days to close, late payments, invoice errors, overdue receivables) and report what to fix first.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Real ownership: what you build runs our month-end from your 6-months Finance Operations & Automation Intern Program.\n* Direct work with ",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-BD28B5",
-      "title": "Business Development Intern",
-      "company": "Công Ty Cổ Phần Công Nghệ Arobid",
-      "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-12-04T09:14:20.229834+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=9e4757b7082635eb",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "Duration / Commitment: 3 tháng (verified from JD text).",
-        "Eligibility: Open to 3rd/4th-year undergraduates or recent graduates.",
-        "* Hỗ trợ doanh nghiệp tham gia B2B Marketplace, Digital TradeXpo và các hoạt động kết nối giao thương."
-      ],
-      "qualifications": [
-        "Excel / Modeling",
-        "English Fluency",
-        "SAP / ERP"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 3 - 5 triệu VNĐ)\n\nArobid tìm kiếm những bạn trẻ yêu thích B2B, Business Development và Digital Commerce, muốn trực tiếp tham gia kết nối doanh nghiệp, đối tác và chuỗi cung ứng trong nước & quốc tế:\n\n* Hỗ trợ tìm kiếm, kết nối và chăm sóc Buyers, Suppliers và Business Partners tiềm năng.\n* Tham gia chuẩn bị các buổi họp, theo dõi công việc và cập nhật thông tin đối tác trên CRM.\n* Hỗ trợ doanh nghiệp tham gia B2B Marketplace, Digital TradeXpo và các hoạt động kết nối giao thương.\n* Phối hợp với Marketing, Product, Operations và Business để triển khai các chương trình, sự kiện và hoạt động B2B.\n* Hỗ trợ research thị trường, ngành hàng và tìm kiếm các cơ hội Business Development mới.\n\n**Chức vụ:** Thực Tập Sinh\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* *Mentorship & Training: Được dẫn dắt và đà tạo bài bản bởi đội ngũ chuyên gia, lãnh đạo hàng đầu.*\n* *Dự án tầm vóc: Thực chiến công nghệ AI & Data qua các dự án lớn với đối tác, hiệp hội và cơ quan nhà nước quốc tế.*\n* *Lộ trình: Thực tập 3 tháng, cơ hội đánh giá lên nhân viên chính thức.*\n* *Trợ cấp: 3.000.000 - 5.000.000 VNĐ/tháng.*\n* *Thời gian: ưu tiên fulltime.*\n* *Môi trường: Văn phòng hiện đại, năng động; với trà, cà phê, bánh ngọt,... và tiện ích pantry.*\n\n**Yêu cầu bằng cấp (tối thiểu):** Đại Học\n\n**Yêu cầu công việc:**\n\n* Sinh viên năm cuối hoặc mới tốt nghiệp các ngành Kinh tế, Marketing, Thương mại, International Business, E-commerce hoặc liên quan.\n* Yêu thích B2B, Sales, Business Development hoặc Digital Commerce.\n* Chủ động, ham học hỏi, giao tiếp tốt và thích kết nối với mọi người.\n* Có khả năng tìm kiếm, tổng hợp thông tin và sử dụng cơ bản Excel/Google Workspace, PowerPoint.\n* Biết sử dụng AI tools như ChatGPT, Gemini... là một lợi thế.\n* Tiếng Anh giao tiếp.\n\n*Note: Công ty có cung cấp các tài khoản AI đặc thù cho mỗi phòng ban.*\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** Phát Triển Kinh Doanh\n\n  \nĐại Học\n  \nKhông yêu cầu",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-75E70C",
-      "title": "Fresh Graduated Accountant",
-      "company": "TRELLEBORG",
-      "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "Vietnam",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:59:34.277336+00:00",
-      "lastSeenAt": "2026-11-28T15:59:34.277336+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=1783f79e9cfaadec",
-      "altUrl": null,
-      "altSource": null,
-      "aiSummary": [
-        "* Prepare accounting vouchers and ensure proper supporting documentation.",
-        "* Prepare monthly management reports and financial statements.",
-        "Passed automated Anti-Sales, Anti-Broker & Anti-Tech/Dev screening."
-      ],
-      "qualifications": [
-        "Stakeholder / Client Mgmt"
-      ],
-      "fullJd": "Trelleborg is a world leader in engineered polymer solutions for almost every industry on the planet. And we are where we are because our talents brought us here. By specializing in the polymer engineering that makes innovation and application possible, Trelleborg works closely with leading industry brands to accelerate their performance, drive their business forward—and along the way, shape the industry and progress that will benefit humankind in the exciting years ahead. Our people are Shaping Industry from the Inside. Why don´t you join us?\n\nDo you want to experience new challenges and innovate the future of engineered polymer solutions? Accelerate your career with Trelleborg and start shaping industry from the inside.\n\n**About the Job**\n\nResponsible for managing daily accounting activities, ensuring accurate financial records, compliance with Vietnamese accounting and tax regulations, and providing timely financial information to support business operations and decision-making.\n\nKey Responsibilities\n\n* Record and verify all accounting transactions accurately and timely in accordance with Vietnamese Accounting Standards (VAS) and company policies.\n* Maintain general ledger, accounts payable, accounts receivable, fixed assets, and inventory accounting records.\n* Perform monthly, quarterly, and annual closing activities.\n* Reconcile bank statements, cash balances, and general ledger accounts.\n* Prepare accounting vouchers and ensure proper supporting documentation.\n* Prepare monthly management reports and financial statements.\n* Support budget preparation, forecasting, and variance analysis.\n* Provide financial data and analysis to management when required.\n* Assist in preparing group reporting packages according to corporate requirements.\n* Prepare and submit VAT, PIT, FCT and CIT declarations in compliance with local regulations.\n* Ensure timely tax payments and compliance with all statutory requirements.\n* Coordinate with tax authorities during inspections or audits.\n* Keep updated with changes in tax and accounting regulations.\n* Support internal and external audits by preparing required documents and explanations.\n* Ensure compliance with internal control procedures and company policies.\n* Identify process improvement opportunities to enhance accounting efficiency and accuracy.\n* Maintain proper filing and retention of accounting documents.\n* Assist in ad hoc finance projects and reporting assignments.\n* Perform other tasks assigned by Finance Manage",
-      "isSalesTrap": false
-    },
-    {
-      "id": "VN-6BC1E3",
-      "title": "Global Supply Management Intern",
-      "company": "Apple",
-      "tier": "MNC",
-      "category": "MNC_INTERN",
-      "location": "Hà Nội",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=cc172138b502979e",
-      "poster": null,
-      "aiSummary": [
-        "Verified Global Supply Management Intern opening at Apple in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "Summary\n  \n  \nApple is a place where extraordinary people gather to do their best work. Just be ready to dream big. The people here at Apple don’t just build products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it. Imaging what you could do here. At Apple, creative ideas have a way of becoming wonderful products, services, and customer experiences very quickly. Bring passion and dedication and there’s no telling what you could accomplish.\n  \n  \nDescription\n  \n  \nOur Brittles GSM (Global Supply Management) team is responsible for the sourcing, manufacturing development, execution and production of Apple's differentiated and unique mechanical parts using Brittle materials. Part of Apple's core business is the creation and development of our world-class mechanical / industrial designs and as such, the management of the supply chains is required to be equally unique, innovative and specialized. Due to the importance of this discipline in the definition of Apple's brand, this business group must innovate not only our products, but also the very business processes by which we accomplish our objectives. The complicated balance between the need to achieve ground breaking mechanical developments and business execution creates challenges that drive processes that require a bridge from engineering risk to manufacturing capability to meet business needs. Individuals in this group support the following: - Supply management: Capacity planning, ramp & sustaining operation management to secure on time delivery to meet customer needs. - Cost management: Cost analysis, negotiation and execution of cost strategy to keep Apple’s cost competitiveness. - Program management: On site management of manufacturing partners to manage the NPI builds and drive ramp readiness. - Operation management: On site management of manufacturing partners to manage production planning, execution and risk mitigation. - Cross-functional support: Collaboration with Apple's industrial design, product development and operations teams across the supply chain.\n  \n  \nMinimum Qualifications  \n  \n  \n\n* Currently pursuing a Bachelor's or Master's degree.\n* Business or engineering background with interest/passion in manufacturing operation",
-      "isSalesTrap": false,
-      "lastSeenAt": "2026-12-03T17:16:44.156491+00:00"
-    },
-    {
-      "id": "VN-69635C",
-      "title": "[Fresher/Nhân Viên] Tư Vấn Triển Khai Phần Mềm Website (Business Analyst/Công Nghệ Thông Tin) - Hồ Chí Minh - Được Đào Tạo",
-      "company": "jobsgo recruit",
-      "tier": "Big Corp",
-      "category": "MNC_INTERN",
-      "location": "TP. HCM",
-      "postedAt": "2026-11-04T00:00:00+00:00",
-      "discoveredAt": "2026-11-28T15:33:32.574904+00:00",
-      "minutesAgo": 1,
-      "sourceType": "INDEED",
-      "sourceName": "Indeed Vietnam",
-      "applyUrl": "https://vn.indeed.com/viewjob?jk=6c382ffebe58d8df",
-      "poster": null,
-      "aiSummary": [
-        "Verified [Fresher/Nhân Viên] Tư Vấn Triển Khai Phần Mềm Website (Business Analyst/Công Nghệ Thông Tin) - Hồ Chí Minh - Được Đào Tạo opening at jobsgo recruit in Vietnam.",
-        "Passed rule-based Anti-Sales & Broker keyword screening.",
-        "Review full role scope and requirements on the official application link."
-      ],
-      "qualifications": [
-        "Finance / Accounting / Economics",
-        "Excel & Financial Analysis",
-        "English Proficiency"
-      ],
-      "fullJd": "**Mô tả công việc:**\n\n(Mức lương: 7 - 20 triệu VNĐ)\n\n* Tiếp nhận thông tin khách hàng.\n* Tư vấn triển khai phần mềm Website cho khách hàng.\n* Triển khai về bố cục, màu sắc, chức năng,... của Website.\n* Lên ý tưởng và Demo Website cho khách hàng.\n* Tương tác bộ phận kỹ thuật giúp khách hàng có trang Website hoàn chỉnh.\n* Test Website trước khi bàn giao cho khách hàng.\n* Hỗ trợ quản lý trang Website của khách hàng.\n* Các công việc khác theo sắp xếp của công ty.\n\n**Chức vụ:** Nhân Viên/Chuyên Viên\n\n**Hình thức làm việc:** Toàn thời gian\n\n**Quyền lợi được hưởng:**\n\n* Thu nhập 7.000.000đ - 20.000.000đ (Lương Cơ Bản + thưởng).\n* Được đào tạo khi vào làm việc.\n* Thưởng hiệu suất, teambuilding, party, lễ, tết, sinh nhật,...\n* Cơ hội thăng tiến và phát triển nếu làm tốt.\n* Được hưởng đầy đủ chính sách phúc lợi của công ty.\n* Được làm việc trong môi trường lớn.\n\n**Yêu cầu bằng cấp (tối thiểu):** Cao Đẳng\n\n**Yêu cầu công việc:**\n\n* Sẵn sàng đi làm.\n* Làm việc full time giờ hành chính.\n* Không ngại học hỏi và cải thiện bản thân.\n* Tinh thần trách nhiệm trong công việc.\n\n**Yêu cầu giới tính:** Nam/Nữ\n\n**Ngành nghề:** DevOps - Cloud,Phân Tích Nghiệp Vụ (BA),Quản Lý Sản Phẩm IT,Triển Khai Giải Pháp IT\n\n  \nCao Đẳng\n  \nKhông yêu cầu",
-      "isSalesTrap": false,
-      "lastSeenAt": "2026-11-28T15:59:34.277336+00:00"
+      "lastSeenAt": "2026-12-05T00:55:15.116825+00:00"
     }
   ]
 }
